@@ -1,0 +1,57 @@
+{
+ "STATUS":200,
+ "MESSAGEID":"M181000I",
+ "MESSAGE":"Successfully completed",
+ "DATE":"2026-11-28T5:03:25.832+09:00",
+ "DB":"OT",
+ "RESULTSET":[
+{
+ "SERIES_CODE":"",
+ "NAME_OF_TIME_SERIES":"Indices of Aggregated Sales(real, seasonally adjusted)(through October 2009)",
+ "UNIT":"",
+ "FREQUENCY":"",
+ "CATEGORY":"",
+ "LAYER1":1,
+ "LAYER2":0,
+ "LAYER3":0,
+ "LAYER4":0,
+ "LAYER5":0,
+ "START_OF_THE_TIME_SERIES":"",
+ "END_OF_THE_TIME_SERIES":"",
+ "LAST_UPDATE":"",
+ "NOTES":""
+}
+,{
+ "SERIES_CODE":"CS18011ASA",
+ "NAME_OF_TIME_SERIES":"(Discontinued)Indices of Aggregated Sales(real, seasonally adjusted)/Including the effects of the increase in the number of stores(through October 2009)",
+ "UNIT":"CY2005=100",
+ "FREQUENCY":"MONTHLY",
+ "CATEGORY":"Indices of Aggregated Sales(real, seasonally adjusted)",
+ "LAYER1":1,
+ "LAYER2":1,
+ "LAYER3":0,
+ "LAYER4":0,
+ "LAYER5":0,
+ "START_OF_THE_TIME_SERIES":"199304",
+ "END_OF_THE_TIME_SERIES":"200910",
+ "LAST_UPDATE":"20171229",
+ "NOTES":""
+}
+,{
+ "SERIES_CODE":"CS18011ASB",
+ "NAME_OF_TIME_SERIES":"(Discontinued)Indices of Aggregated Sales(real, seasonally adjusted)/Excluding the effects of the increase in the number of stores(through October 2009)",
+ "UNIT":"CY2005=100",
+ "FREQUENCY":"MONTHLY",
+ "CATEGORY":"Indices of Aggregated Sales(real, seasonally adjusted)",
+ "LAYER1":1,
+ "LAYER2":2,
+ "LAYER3":0,
+ "LAYER4":0,
+ "LAYER5":0,
+ "START_OF_THE_TIME_SERIES":"199304",
+ "END_OF_THE_TIME_SERIES":"200910",
+ "LAST_UPDATE":"20171229",
+ "NOTES":""
+}
+ ]
+}

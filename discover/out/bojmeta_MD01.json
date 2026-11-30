@@ -1,0 +1,249 @@
+{
+ "STATUS":200,
+ "MESSAGEID":"M181000I",
+ "MESSAGE":"Successfully completed",
+ "DATE":"2026-11-28T5:02:48.349+09:00",
+ "DB":"MD01",
+ "RESULTSET":[
+{
+ "SERIES_CODE":"",
+ "NAME_OF_TIME_SERIES":"Monetary Base/Average Amounts Outstanding",
+ "UNIT":"",
+ "FREQUENCY":"",
+ "CATEGORY":"",
+ "LAYER1":1,
+ "LAYER2":0,
+ "LAYER3":0,
+ "LAYER4":0,
+ "LAYER5":0,
+ "START_OF_THE_TIME_SERIES":"",
+ "END_OF_THE_TIME_SERIES":"",
+ "LAST_UPDATE":"",
+ "NOTES":""
+}
+,{
+ "SERIES_CODE":"MABS1AN11",
+ "NAME_OF_TIME_SERIES":"Monetary Base/Average Amounts Outstanding",
+ "UNIT":"100 million yen",
+ "FREQUENCY":"MONTHLY",
+ "CATEGORY":"Monetary Base",
+ "LAYER1":1,
+ "LAYER2":1,
+ "LAYER3":0,
+ "LAYER4":0,
+ "LAYER5":0,
+ "START_OF_THE_TIME_SERIES":"197001",
+ "END_OF_THE_TIME_SERIES":"202610",
+ "LAST_UPDATE":"20261104",
+ "NOTES":""
+}
+,{
+ "SERIES_CODE":"MABS1AN11@",
+ "NAME_OF_TIME_SERIES":"Monetary Base/Average Amounts Outstanding/Year-on-year change",
+ "UNIT":"%",
+ "FREQUENCY":"MONTHLY",
+ "CATEGORY":"Monetary Base",
+ "LAYER1":1,
+ "LAYER2":2,
+ "LAYER3":0,
+ "LAYER4":0,
+ "LAYER5":0,
+ "START_OF_THE_TIME_SERIES":"197101",
+ "END_OF_THE_TIME_SERIES":"202610",
+ "LAST_UPDATE":"20261104",
+ "NOTES":""
+}
+,{
+ "SERIES_CODE":"MABS2AN116",
+ "NAME_OF_TIME_SERIES":"Monetary Base/Banknotes in Circulation/Average Amounts Outstanding",
+ "UNIT":"100 million yen",
+ "FREQUENCY":"MONTHLY",
+ "CATEGORY":"Monetary Base",
+ "LAYER1":1,
+ "LAYER2":3,
+ "LAYER3":0,
+ "LAYER4":0,
+ "LAYER5":0,
+ "START_OF_THE_TIME_SERIES":"197001",
+ "END_OF_THE_TIME_SERIES":"202610",
+ "LAST_UPDATE":"20261104",
+ "NOTES":""
+}
+,{
+ "SERIES_CODE":"MABS2AN116@",
+ "NAME_OF_TIME_SERIES":"Monetary Base/Banknotes in Circulation/Average Amounts Outstanding/Year-on-year change",
+ "UNIT":"%",
+ "FREQUENCY":"MONTHLY",
+ "CATEGORY":"Monetary Base",
+ "LAYER1":1,
+ "LAYER2":4,
+ "LAYER3":0,
+ "LAYER4":0,
+ "LAYER5":0,
+ "START_OF_THE_TIME_SERIES":"197101",
+ "END_OF_THE_TIME_SERIES":"202610",
+ "LAST_UPDATE":"20261104",
+ "NOTES":""
+}
+,{
+ "SERIES_CODE":"MABS2AN117",
+ "NAME_OF_TIME_SERIES":"Monetary Base/Coins in Circulation/Average Amounts Outstanding",
+ "UNIT":"100 million yen",
+ "FREQUENCY":"MONTHLY",
+ "CATEGORY":"Monetary Base",
+ "LAYER1":1,
+ "LAYER2":5,
+ "LAYER3":0,
+ "LAYER4":0,
+ "LAYER5":0,
+ "START_OF_THE_TIME_SERIES":"197001",
+ "END_OF_THE_TIME_SERIES":"202610",
+ "LAST_UPDATE":"20261104",
+ "NOTES":""
+}
+,{
+ "SERIES_CODE":"MABS2AN117@",
+ "NAME_OF_TIME_SERIES":"Monetary Base/Coins in Circulation/Average Amounts Outstanding/Year-on-year change",
+ "UNIT":"%",
+ "FREQUENCY":"MONTHLY",
+ "CATEGORY":"Monetary Base",
+ "LAYER1":1,
+ "LAYER2":6,
+ "LAYER3":0,
+ "LAYER4":0,
+ "LAYER5":0,
+ "START_OF_THE_TIME_SERIES":"197101",
+ "END_OF_THE_TIME_SERIES":"202610",
+ "LAST_UPDATE":"20261104",
+ "NOTES":""
+}
+,{
+ "SERIES_CODE":"MABS1AN113",
+ "NAME_OF_TIME_SERIES":"Monetary Base/Current Account Balances/Average Amounts Outstanding",
+ "UNIT":"100 million yen",
+ "FREQUENCY":"MONTHLY",
+ "CATEGORY":"Monetary Base",
+ "LAYER1":1,
+ "LAYER2":7,
+ "LAYER3":0,
+ "LAYER4":0,
+ "LAYER5":0,
+ "START_OF_THE_TIME_SERIES":"198104",
+ "END_OF_THE_TIME_SERIES":"202610",
+ "LAST_UPDATE":"20261104",
+ "NOTES":""
+}
+,{
+ "SERIES_CODE":"MABS1AN113@",
+ "NAME_OF_TIME_SERIES":"Monetary Base/Current Account Balances/Average Amounts Outstanding/Year-on-year change",
+ "UNIT":"%",
+ "FREQUENCY":"MONTHLY",
+ "CATEGORY":"Monetary Base",
+ "LAYER1":1,
+ "LAYER2":8,
+ "LAYER3":0,
+ "LAYER4":0,
+ "LAYER5":0,
+ "START_OF_THE_TIME_SERIES":"198204",
+ "END_OF_THE_TIME_SERIES":"202610",
+ "LAST_UPDATE":"20261104",
+ "NOTES":""
+}
+,{
+ "SERIES_CODE":"MABS1AN1131",
+ "NAME_OF_TIME_SERIES":"(Discontinued) Reference/Monetary Base/Current Account Balances excluding the Deposit of the Japan Post/Average Amounts Outstanding(through September 2007)",
+ "UNIT":"100 million yen",
+ "FREQUENCY":"MONTHLY",
+ "CATEGORY":"Monetary Base",
+ "LAYER1":1,
+ "LAYER2":9,
+ "LAYER3":0,
+ "LAYER4":0,
+ "LAYER5":0,
+ "START_OF_THE_TIME_SERIES":"198104",
+ "END_OF_THE_TIME_SERIES":"200709",
+ "LAST_UPDATE":"20171229",
+ "NOTES":""
+}
+,{
+ "SERIES_CODE":"MABS1AN114",
+ "NAME_OF_TIME_SERIES":"Monetary Base/Reserve Balances/Average Amounts Outstanding",
+ "UNIT":"100 million yen",
+ "FREQUENCY":"MONTHLY",
+ "CATEGORY":"Monetary Base",
+ "LAYER1":1,
+ "LAYER2":10,
+ "LAYER3":0,
+ "LAYER4":0,
+ "LAYER5":0,
+ "START_OF_THE_TIME_SERIES":"197001",
+ "END_OF_THE_TIME_SERIES":"202610",
+ "LAST_UPDATE":"20261104",
+ "NOTES":"See note(a)."
+}
+,{
+ "SERIES_CODE":"MABS1AA11X12",
+ "NAME_OF_TIME_SERIES":"Monetary Base/Seasonally Adjusted (X-12-ARIMA)/Average Amounts Outstanding",
+ "UNIT":"100 million yen",
+ "FREQUENCY":"MONTHLY",
+ "CATEGORY":"Monetary Base",
+ "LAYER1":1,
+ "LAYER2":11,
+ "LAYER3":0,
+ "LAYER4":0,
+ "LAYER5":0,
+ "START_OF_THE_TIME_SERIES":"197001",
+ "END_OF_THE_TIME_SERIES":"202610",
+ "LAST_UPDATE":"20261104",
+ "NOTES":"See note(b)."
+}
+,{
+ "SERIES_CODE":"MABS1AN12",
+ "NAME_OF_TIME_SERIES":"Monetary Base(Reserve Requirement Rate Change Adjusted)/Average Amounts Outstanding",
+ "UNIT":"100 million yen",
+ "FREQUENCY":"MONTHLY",
+ "CATEGORY":"Monetary Base",
+ "LAYER1":1,
+ "LAYER2":12,
+ "LAYER3":0,
+ "LAYER4":0,
+ "LAYER5":0,
+ "START_OF_THE_TIME_SERIES":"197001",
+ "END_OF_THE_TIME_SERIES":"202610",
+ "LAST_UPDATE":"20261104",
+ "NOTES":""
+}
+,{
+ "SERIES_CODE":"MABS1AN125",
+ "NAME_OF_TIME_SERIES":"Monetary Base(Reserve Requirement Rate Change Adjusted)/Reserve Balances(Reserve Requirement Rate Change Adjusted)/Average Amounts Outstanding",
+ "UNIT":"100 million yen",
+ "FREQUENCY":"MONTHLY",
+ "CATEGORY":"Monetary Base",
+ "LAYER1":1,
+ "LAYER2":13,
+ "LAYER3":0,
+ "LAYER4":0,
+ "LAYER5":0,
+ "START_OF_THE_TIME_SERIES":"197001",
+ "END_OF_THE_TIME_SERIES":"202610",
+ "LAST_UPDATE":"20261104",
+ "NOTES":""
+}
+,{
+ "SERIES_CODE":"MABS1AA12X12",
+ "NAME_OF_TIME_SERIES":"Monetary Base(Reserve Requirement Rate Change Adjusted)/Seasonally Adjusted (X-12-ARIMA)/Average Amounts Outstanding",
+ "UNIT":"100 million yen",
+ "FREQUENCY":"MONTHLY",
+ "CATEGORY":"Monetary Base",
+ "LAYER1":1,
+ "LAYER2":14,
+ "LAYER3":0,
+ "LAYER4":0,
+ "LAYER5":0,
+ "START_OF_THE_TIME_SERIES":"197001",
+ "END_OF_THE_TIME_SERIES":"202610",
+ "LAST_UPDATE":"20261104",
+ "NOTES":"See note(b)."
+}
+ ]
+}

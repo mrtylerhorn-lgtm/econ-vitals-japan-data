@@ -1,0 +1,217 @@
+{
+ "STATUS":200,
+ "MESSAGEID":"M181000I",
+ "MESSAGE":"Successfully completed",
+ "DATE":"2026-11-28T5:02:11.366+09:00",
+ "DB":"FM03",
+ "RESULTSET":[
+{
+ "SERIES_CODE":"",
+ "NAME_OF_TIME_SERIES":"Certificates of Deposit Outstanding",
+ "UNIT":"",
+ "FREQUENCY":"",
+ "CATEGORY":"",
+ "LAYER1":1,
+ "LAYER2":0,
+ "LAYER3":0,
+ "LAYER4":0,
+ "LAYER5":0,
+ "START_OF_THE_TIME_SERIES":"",
+ "END_OF_THE_TIME_SERIES":"",
+ "LAST_UPDATE":"",
+ "NOTES":""
+}
+,{
+ "SERIES_CODE":"STTAK_STTA2CD1TL4",
+ "NAME_OF_TIME_SERIES":"Certificates of Deposit Outstanding/Average Amounts Outstanding",
+ "UNIT":"100 million yen",
+ "FREQUENCY":"MONTHLY",
+ "CATEGORY":"Certificates of Deposit Outstanding",
+ "LAYER1":1,
+ "LAYER2":1,
+ "LAYER3":0,
+ "LAYER4":0,
+ "LAYER5":0,
+ "START_OF_THE_TIME_SERIES":"197905",
+ "END_OF_THE_TIME_SERIES":"202609",
+ "LAST_UPDATE":"20261105",
+ "NOTES":""
+}
+,{
+ "SERIES_CODE":"STTEK_STTE2CDTL13",
+ "NAME_OF_TIME_SERIES":"Certificates of Deposit Outstanding/Amounts Outstanding",
+ "UNIT":"100 million yen",
+ "FREQUENCY":"MONTHLY",
+ "CATEGORY":"Certificates of Deposit Outstanding",
+ "LAYER1":1,
+ "LAYER2":2,
+ "LAYER3":0,
+ "LAYER4":0,
+ "LAYER5":0,
+ "START_OF_THE_TIME_SERIES":"197905",
+ "END_OF_THE_TIME_SERIES":"202609",
+ "LAST_UPDATE":"20261105",
+ "NOTES":""
+}
+,{
+ "SERIES_CODE":"STTEK_STTE2CDDB13",
+ "NAME_OF_TIME_SERIES":"Certificates of Deposit Outstanding/Domestically Licensed Banks",
+ "UNIT":"100 million yen",
+ "FREQUENCY":"MONTHLY",
+ "CATEGORY":"Certificates of Deposit Outstanding",
+ "LAYER1":1,
+ "LAYER2":3,
+ "LAYER3":0,
+ "LAYER4":0,
+ "LAYER5":0,
+ "START_OF_THE_TIME_SERIES":"199401",
+ "END_OF_THE_TIME_SERIES":"202609",
+ "LAST_UPDATE":"20261105",
+ "NOTES":"See note(a)."
+}
+,{
+ "SERIES_CODE":"STTEK_STTE2CDCB13",
+ "NAME_OF_TIME_SERIES":"Certificates of Deposit Outstanding/_City Banks",
+ "UNIT":"100 million yen",
+ "FREQUENCY":"MONTHLY",
+ "CATEGORY":"Certificates of Deposit Outstanding",
+ "LAYER1":1,
+ "LAYER2":4,
+ "LAYER3":0,
+ "LAYER4":0,
+ "LAYER5":0,
+ "START_OF_THE_TIME_SERIES":"197905",
+ "END_OF_THE_TIME_SERIES":"202609",
+ "LAST_UPDATE":"20261105",
+ "NOTES":""
+}
+,{
+ "SERIES_CODE":"STTEK_STTE2CDRB13",
+ "NAME_OF_TIME_SERIES":"Certificates of Deposit Outstanding/_Regional Banks",
+ "UNIT":"100 million yen",
+ "FREQUENCY":"MONTHLY",
+ "CATEGORY":"Certificates of Deposit Outstanding",
+ "LAYER1":1,
+ "LAYER2":5,
+ "LAYER3":0,
+ "LAYER4":0,
+ "LAYER5":0,
+ "START_OF_THE_TIME_SERIES":"197905",
+ "END_OF_THE_TIME_SERIES":"202609",
+ "LAST_UPDATE":"20261105",
+ "NOTES":""
+}
+,{
+ "SERIES_CODE":"STTEK_STTE2CDMB13",
+ "NAME_OF_TIME_SERIES":"Certificates of Deposit Outstanding/_Regional Banks II",
+ "UNIT":"100 million yen",
+ "FREQUENCY":"MONTHLY",
+ "CATEGORY":"Certificates of Deposit Outstanding",
+ "LAYER1":1,
+ "LAYER2":6,
+ "LAYER3":0,
+ "LAYER4":0,
+ "LAYER5":0,
+ "START_OF_THE_TIME_SERIES":"197905",
+ "END_OF_THE_TIME_SERIES":"202609",
+ "LAST_UPDATE":"20261105",
+ "NOTES":"See note(b)."
+}
+,{
+ "SERIES_CODE":"STTEK_STTE2CDTD13",
+ "NAME_OF_TIME_SERIES":"(Discontinued)Certificates of Deposit Outstanding/_Trust Banks (through September 2000)",
+ "UNIT":"100 million yen",
+ "FREQUENCY":"MONTHLY",
+ "CATEGORY":"Certificates of Deposit Outstanding",
+ "LAYER1":1,
+ "LAYER2":7,
+ "LAYER3":0,
+ "LAYER4":0,
+ "LAYER5":0,
+ "START_OF_THE_TIME_SERIES":"199401",
+ "END_OF_THE_TIME_SERIES":"200009",
+ "LAST_UPDATE":"20171229",
+ "NOTES":""
+}
+,{
+ "SERIES_CODE":"STTEK_STTE2CDLB13",
+ "NAME_OF_TIME_SERIES":"(Discontinued)Certificates of Deposit Outstanding/_Long-term Credit Banks (through September 2000)",
+ "UNIT":"100 million yen",
+ "FREQUENCY":"MONTHLY",
+ "CATEGORY":"Certificates of Deposit Outstanding",
+ "LAYER1":1,
+ "LAYER2":8,
+ "LAYER3":0,
+ "LAYER4":0,
+ "LAYER5":0,
+ "START_OF_THE_TIME_SERIES":"197905",
+ "END_OF_THE_TIME_SERIES":"200009",
+ "LAST_UPDATE":"20171229",
+ "NOTES":""
+}
+,{
+ "SERIES_CODE":"STTEK_STTE2CDFB13",
+ "NAME_OF_TIME_SERIES":"Certificates of Deposit Outstanding/Foreign Banks",
+ "UNIT":"100 million yen",
+ "FREQUENCY":"MONTHLY",
+ "CATEGORY":"Certificates of Deposit Outstanding",
+ "LAYER1":1,
+ "LAYER2":9,
+ "LAYER3":0,
+ "LAYER4":0,
+ "LAYER5":0,
+ "START_OF_THE_TIME_SERIES":"197905",
+ "END_OF_THE_TIME_SERIES":"202609",
+ "LAST_UPDATE":"20261105",
+ "NOTES":""
+}
+,{
+ "SERIES_CODE":"STTEK_STTE2CDCR13",
+ "NAME_OF_TIME_SERIES":"Certificates of Deposit Outstanding/Shinkin Banks",
+ "UNIT":"100 million yen",
+ "FREQUENCY":"MONTHLY",
+ "CATEGORY":"Certificates of Deposit Outstanding",
+ "LAYER1":1,
+ "LAYER2":10,
+ "LAYER3":0,
+ "LAYER4":0,
+ "LAYER5":0,
+ "START_OF_THE_TIME_SERIES":"197905",
+ "END_OF_THE_TIME_SERIES":"202609",
+ "LAST_UPDATE":"20261105",
+ "NOTES":""
+}
+,{
+ "SERIES_CODE":"STTEK_STTE2CDOT13",
+ "NAME_OF_TIME_SERIES":"Certificates of Deposit Outstanding/Others",
+ "UNIT":"100 million yen",
+ "FREQUENCY":"MONTHLY",
+ "CATEGORY":"Certificates of Deposit Outstanding",
+ "LAYER1":1,
+ "LAYER2":11,
+ "LAYER3":0,
+ "LAYER4":0,
+ "LAYER5":0,
+ "START_OF_THE_TIME_SERIES":"197905",
+ "END_OF_THE_TIME_SERIES":"202609",
+ "LAST_UPDATE":"20261105",
+ "NOTES":""
+}
+,{
+ "SERIES_CODE":"STTVK_STTVCD2TL",
+ "NAME_OF_TIME_SERIES":"(Discontinued)Certificates of Deposit Outstanding/(Memo)Total Value of Transactions during the Period(through March 2013)",
+ "UNIT":"100 million yen",
+ "FREQUENCY":"MONTHLY",
+ "CATEGORY":"Certificates of Deposit Outstanding",
+ "LAYER1":1,
+ "LAYER2":12,
+ "LAYER3":0,
+ "LAYER4":0,
+ "LAYER5":0,
+ "START_OF_THE_TIME_SERIES":"198501",
+ "END_OF_THE_TIME_SERIES":"201303",
+ "LAST_UPDATE":"20171229",
+ "NOTES":"See note(c)."
+}
+ ]
+}

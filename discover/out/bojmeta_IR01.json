@@ -1,0 +1,57 @@
+{
+ "STATUS":200,
+ "MESSAGEID":"M181000I",
+ "MESSAGE":"Successfully completed",
+ "DATE":"2026-11-30T9:00:17.371+09:00",
+ "DB":"IR01",
+ "RESULTSET":[
+{
+ "SERIES_CODE":"",
+ "NAME_OF_TIME_SERIES":"The Basic Discount Rates and Basic Loan Rates (Previously Indicated as Official Discount Rates)",
+ "UNIT":"",
+ "FREQUENCY":"",
+ "CATEGORY":"",
+ "LAYER1":1,
+ "LAYER2":0,
+ "LAYER3":0,
+ "LAYER4":0,
+ "LAYER5":0,
+ "START_OF_THE_TIME_SERIES":"",
+ "END_OF_THE_TIME_SERIES":"",
+ "LAST_UPDATE":"",
+ "NOTES":""
+}
+,{
+ "SERIES_CODE":"MADR1Z@D",
+ "NAME_OF_TIME_SERIES":"The Basic Discount Rate and Basic Loan Rate",
+ "UNIT":"Percent per annum",
+ "FREQUENCY":"DAILY",
+ "CATEGORY":"The Basic Discount Rates and Basic Loan Rates",
+ "LAYER1":1,
+ "LAYER2":1,
+ "LAYER3":0,
+ "LAYER4":0,
+ "LAYER5":0,
+ "START_OF_THE_TIME_SERIES":"18821011",
+ "END_OF_THE_TIME_SERIES":"20261126",
+ "LAST_UPDATE":"20261130",
+ "NOTES":""
+}
+,{
+ "SERIES_CODE":"MADR1M",
+ "NAME_OF_TIME_SERIES":"The Basic Discount Rate and Basic Loan Rate",
+ "UNIT":"Percent per annum",
+ "FREQUENCY":"MONTHLY",
+ "CATEGORY":"The Basic Discount Rates and Basic Loan Rates",
+ "LAYER1":1,
+ "LAYER2":2,
+ "LAYER3":0,
+ "LAYER4":0,
+ "LAYER5":0,
+ "START_OF_THE_TIME_SERIES":"188210",
+ "END_OF_THE_TIME_SERIES":"202610",
+ "LAST_UPDATE":"20261104",
+ "NOTES":""
+}
+ ]
+}

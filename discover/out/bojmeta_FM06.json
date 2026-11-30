@@ -1,0 +1,265 @@
+{
+ "STATUS":200,
+ "MESSAGEID":"M181000I",
+ "MESSAGE":"Successfully completed",
+ "DATE":"2026-11-28T5:02:13.482+09:00",
+ "DB":"FM06",
+ "RESULTSET":[
+{
+ "SERIES_CODE":"",
+ "NAME_OF_TIME_SERIES":"Trading of Interest-bearing Government Bonds by Purchaser(Interest-bearing Government Bonds)",
+ "UNIT":"",
+ "FREQUENCY":"",
+ "CATEGORY":"",
+ "LAYER1":1,
+ "LAYER2":0,
+ "LAYER3":0,
+ "LAYER4":0,
+ "LAYER5":0,
+ "START_OF_THE_TIME_SERIES":"",
+ "END_OF_THE_TIME_SERIES":"",
+ "LAST_UPDATE":"",
+ "NOTES":""
+}
+,{
+ "SERIES_CODE":"SMTPIB",
+ "NAME_OF_TIME_SERIES":"Interest-bearing Government Bonds",
+ "UNIT":"100 million yen",
+ "FREQUENCY":"MONTHLY",
+ "CATEGORY":"Trading of Interest-bearing Government Bonds by Purchaser(Interest-bearing Government Bonds)",
+ "LAYER1":1,
+ "LAYER2":1,
+ "LAYER3":0,
+ "LAYER4":0,
+ "LAYER5":0,
+ "START_OF_THE_TIME_SERIES":"197901",
+ "END_OF_THE_TIME_SERIES":"202610",
+ "LAST_UPDATE":"20261110",
+ "NOTES":""
+}
+,{
+ "SERIES_CODE":"SMTPIB1",
+ "NAME_OF_TIME_SERIES":"(Discontinued)Syndicate Underwriting/Subtotal(a) (through March 2006)",
+ "UNIT":"100 million yen",
+ "FREQUENCY":"MONTHLY",
+ "CATEGORY":"Trading of Interest-bearing Government Bonds by Purchaser(Interest-bearing Government Bonds)",
+ "LAYER1":1,
+ "LAYER2":2,
+ "LAYER3":0,
+ "LAYER4":0,
+ "LAYER5":0,
+ "START_OF_THE_TIME_SERIES":"197901",
+ "END_OF_THE_TIME_SERIES":"200603",
+ "LAST_UPDATE":"20171229",
+ "NOTES":"See note(a)."
+}
+,{
+ "SERIES_CODE":"SMTPIB111",
+ "NAME_OF_TIME_SERIES":"(Discontinued)Syndicate Underwriting/Domestically Licensed Banks (through March 2006)",
+ "UNIT":"100 million yen",
+ "FREQUENCY":"MONTHLY",
+ "CATEGORY":"Trading of Interest-bearing Government Bonds by Purchaser(Interest-bearing Government Bonds)",
+ "LAYER1":1,
+ "LAYER2":3,
+ "LAYER3":0,
+ "LAYER4":0,
+ "LAYER5":0,
+ "START_OF_THE_TIME_SERIES":"198104",
+ "END_OF_THE_TIME_SERIES":"200603",
+ "LAST_UPDATE":"20171229",
+ "NOTES":""
+}
+,{
+ "SERIES_CODE":"SMTPIB112",
+ "NAME_OF_TIME_SERIES":"(Discontinued)Syndicate Underwriting/Domestically Licensed Banks/City Banks (through March 2006)",
+ "UNIT":"100 million yen",
+ "FREQUENCY":"MONTHLY",
+ "CATEGORY":"Trading of Interest-bearing Government Bonds by Purchaser(Interest-bearing Government Bonds)",
+ "LAYER1":1,
+ "LAYER2":4,
+ "LAYER3":0,
+ "LAYER4":0,
+ "LAYER5":0,
+ "START_OF_THE_TIME_SERIES":"198104",
+ "END_OF_THE_TIME_SERIES":"200603",
+ "LAST_UPDATE":"20171229",
+ "NOTES":""
+}
+,{
+ "SERIES_CODE":"SMTPIB12",
+ "NAME_OF_TIME_SERIES":"(Discontinued)Syndicate Underwriting/Domestically Licensed Banks/Regional Banks (through March 2006)",
+ "UNIT":"100 million yen",
+ "FREQUENCY":"MONTHLY",
+ "CATEGORY":"Trading of Interest-bearing Government Bonds by Purchaser(Interest-bearing Government Bonds)",
+ "LAYER1":1,
+ "LAYER2":5,
+ "LAYER3":0,
+ "LAYER4":0,
+ "LAYER5":0,
+ "START_OF_THE_TIME_SERIES":"197901",
+ "END_OF_THE_TIME_SERIES":"200603",
+ "LAST_UPDATE":"20171229",
+ "NOTES":""
+}
+,{
+ "SERIES_CODE":"SMTPIB13",
+ "NAME_OF_TIME_SERIES":"(Discontinued)Syndicate Underwriting/Domestically Licensed Banks/Regional Banks II(b) (through March 2006)",
+ "UNIT":"100 million yen",
+ "FREQUENCY":"MONTHLY",
+ "CATEGORY":"Trading of Interest-bearing Government Bonds by Purchaser(Interest-bearing Government Bonds)",
+ "LAYER1":1,
+ "LAYER2":6,
+ "LAYER3":0,
+ "LAYER4":0,
+ "LAYER5":0,
+ "START_OF_THE_TIME_SERIES":"197901",
+ "END_OF_THE_TIME_SERIES":"200603",
+ "LAST_UPDATE":"20171229",
+ "NOTES":"See note(b)."
+}
+,{
+ "SERIES_CODE":"SMTPIB14",
+ "NAME_OF_TIME_SERIES":"(Discontinued)Syndicate Underwriting/Domestically Licensed Banks/Trust Banks (through September 2000)",
+ "UNIT":"100 million yen",
+ "FREQUENCY":"MONTHLY",
+ "CATEGORY":"Trading of Interest-bearing Government Bonds by Purchaser(Interest-bearing Government Bonds)",
+ "LAYER1":1,
+ "LAYER2":7,
+ "LAYER3":0,
+ "LAYER4":0,
+ "LAYER5":0,
+ "START_OF_THE_TIME_SERIES":"197901",
+ "END_OF_THE_TIME_SERIES":"200009",
+ "LAST_UPDATE":"20171229",
+ "NOTES":""
+}
+,{
+ "SERIES_CODE":"SMTPIB15",
+ "NAME_OF_TIME_SERIES":"(Discontinued)Syndicate Underwriting/Shinkin Banks (through March 2006)",
+ "UNIT":"100 million yen",
+ "FREQUENCY":"MONTHLY",
+ "CATEGORY":"Trading of Interest-bearing Government Bonds by Purchaser(Interest-bearing Government Bonds)",
+ "LAYER1":1,
+ "LAYER2":8,
+ "LAYER3":0,
+ "LAYER4":0,
+ "LAYER5":0,
+ "START_OF_THE_TIME_SERIES":"197901",
+ "END_OF_THE_TIME_SERIES":"200603",
+ "LAST_UPDATE":"20171229",
+ "NOTES":""
+}
+,{
+ "SERIES_CODE":"SMTPIB16",
+ "NAME_OF_TIME_SERIES":"(Discontinued)Syndicate Underwriting/Norinchukin Bank and Agricultural Cooperatives (through March 2006)",
+ "UNIT":"100 million yen",
+ "FREQUENCY":"MONTHLY",
+ "CATEGORY":"Trading of Interest-bearing Government Bonds by Purchaser(Interest-bearing Government Bonds)",
+ "LAYER1":1,
+ "LAYER2":9,
+ "LAYER3":0,
+ "LAYER4":0,
+ "LAYER5":0,
+ "START_OF_THE_TIME_SERIES":"197901",
+ "END_OF_THE_TIME_SERIES":"200603",
+ "LAST_UPDATE":"20171229",
+ "NOTES":""
+}
+,{
+ "SERIES_CODE":"SMTPIB17",
+ "NAME_OF_TIME_SERIES":"(Discontinued)Syndicate Underwriting/Insurance Companies (through March 2006)",
+ "UNIT":"100 million yen",
+ "FREQUENCY":"MONTHLY",
+ "CATEGORY":"Trading of Interest-bearing Government Bonds by Purchaser(Interest-bearing Government Bonds)",
+ "LAYER1":1,
+ "LAYER2":10,
+ "LAYER3":0,
+ "LAYER4":0,
+ "LAYER5":0,
+ "START_OF_THE_TIME_SERIES":"197901",
+ "END_OF_THE_TIME_SERIES":"200603",
+ "LAST_UPDATE":"20171229",
+ "NOTES":""
+}
+,{
+ "SERIES_CODE":"SMTPIB18",
+ "NAME_OF_TIME_SERIES":"(Discontinued)Syndicate Underwriting/Securities Companies (through March 2006)",
+ "UNIT":"100 million yen",
+ "FREQUENCY":"MONTHLY",
+ "CATEGORY":"Trading of Interest-bearing Government Bonds by Purchaser(Interest-bearing Government Bonds)",
+ "LAYER1":1,
+ "LAYER2":11,
+ "LAYER3":0,
+ "LAYER4":0,
+ "LAYER5":0,
+ "START_OF_THE_TIME_SERIES":"198201",
+ "END_OF_THE_TIME_SERIES":"200603",
+ "LAST_UPDATE":"20171229",
+ "NOTES":""
+}
+,{
+ "SERIES_CODE":"SMTPIB10",
+ "NAME_OF_TIME_SERIES":"(Discontinued)Syndicate Underwriting/Others(c) (through March 2006)",
+ "UNIT":"100 million yen",
+ "FREQUENCY":"MONTHLY",
+ "CATEGORY":"Trading of Interest-bearing Government Bonds by Purchaser(Interest-bearing Government Bonds)",
+ "LAYER1":1,
+ "LAYER2":12,
+ "LAYER3":0,
+ "LAYER4":0,
+ "LAYER5":0,
+ "START_OF_THE_TIME_SERIES":"198404",
+ "END_OF_THE_TIME_SERIES":"200603",
+ "LAST_UPDATE":"20171229",
+ "NOTES":"See note(c)."
+}
+,{
+ "SERIES_CODE":"SMTPIB19",
+ "NAME_OF_TIME_SERIES":"(Discontinued)Syndicate Underwriting/Sold to Others(Through January 2004)",
+ "UNIT":"100 million yen",
+ "FREQUENCY":"MONTHLY",
+ "CATEGORY":"Trading of Interest-bearing Government Bonds by Purchaser(Interest-bearing Government Bonds)",
+ "LAYER1":1,
+ "LAYER2":13,
+ "LAYER3":0,
+ "LAYER4":0,
+ "LAYER5":0,
+ "START_OF_THE_TIME_SERIES":"198201",
+ "END_OF_THE_TIME_SERIES":"200401",
+ "LAST_UPDATE":"20171229",
+ "NOTES":""
+}
+,{
+ "SERIES_CODE":"SMTPIB2",
+ "NAME_OF_TIME_SERIES":"Financial Institutions etc./Public Auction",
+ "UNIT":"100 million yen",
+ "FREQUENCY":"MONTHLY",
+ "CATEGORY":"Trading of Interest-bearing Government Bonds by Purchaser(Interest-bearing Government Bonds)",
+ "LAYER1":1,
+ "LAYER2":14,
+ "LAYER3":0,
+ "LAYER4":0,
+ "LAYER5":0,
+ "START_OF_THE_TIME_SERIES":"198005",
+ "END_OF_THE_TIME_SERIES":"202610",
+ "LAST_UPDATE":"20261110",
+ "NOTES":""
+}
+,{
+ "SERIES_CODE":"SMTP@01",
+ "NAME_OF_TIME_SERIES":"(Discontinued)Fiscal Loan Fund and Others (through March 2008)",
+ "UNIT":"100 million yen",
+ "FREQUENCY":"MONTHLY",
+ "CATEGORY":"Trading of Interest-bearing Government Bonds by Purchaser(Interest-bearing Government Bonds)",
+ "LAYER1":1,
+ "LAYER2":15,
+ "LAYER3":0,
+ "LAYER4":0,
+ "LAYER5":0,
+ "START_OF_THE_TIME_SERIES":"198005",
+ "END_OF_THE_TIME_SERIES":"200803",
+ "LAST_UPDATE":"20171229",
+ "NOTES":""
+}
+ ]
+}

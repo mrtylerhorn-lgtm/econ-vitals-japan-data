@@ -1,0 +1,89 @@
+{
+ "STATUS":200,
+ "MESSAGEID":"M181000I",
+ "MESSAGE":"Successfully completed",
+ "DATE":"2026-11-30T9:00:18.425+09:00",
+ "DB":"LA04",
+ "RESULTSET":[
+{
+ "SERIES_CODE":"",
+ "NAME_OF_TIME_SERIES":"Commitment Lines Extended by Japanese Banks",
+ "UNIT":"",
+ "FREQUENCY":"",
+ "CATEGORY":"",
+ "LAYER1":1,
+ "LAYER2":0,
+ "LAYER3":0,
+ "LAYER4":0,
+ "LAYER5":0,
+ "START_OF_THE_TIME_SERIES":"",
+ "END_OF_THE_TIME_SERIES":"",
+ "LAST_UPDATE":"",
+ "NOTES":""
+}
+,{
+ "SERIES_CODE":"DLCM02",
+ "NAME_OF_TIME_SERIES":"Commitment Lines/Number of corporate clients with commitment line contracts",
+ "UNIT":"Number of corporate clients",
+ "FREQUENCY":"MONTHLY",
+ "CATEGORY":"Commitment Lines Extended by Japanese Banks",
+ "LAYER1":1,
+ "LAYER2":1,
+ "LAYER3":0,
+ "LAYER4":0,
+ "LAYER5":0,
+ "START_OF_THE_TIME_SERIES":"200101",
+ "END_OF_THE_TIME_SERIES":"202610",
+ "LAST_UPDATE":"20261130",
+ "NOTES":""
+}
+,{
+ "SERIES_CODE":"DLCM01",
+ "NAME_OF_TIME_SERIES":"Commitment Lines/Amounts outstanding of commitment lines contracts",
+ "UNIT":"100 million yen",
+ "FREQUENCY":"MONTHLY",
+ "CATEGORY":"Commitment Lines Extended by Japanese Banks",
+ "LAYER1":1,
+ "LAYER2":2,
+ "LAYER3":0,
+ "LAYER4":0,
+ "LAYER5":0,
+ "START_OF_THE_TIME_SERIES":"200101",
+ "END_OF_THE_TIME_SERIES":"202610",
+ "LAST_UPDATE":"20261130",
+ "NOTES":""
+}
+,{
+ "SERIES_CODE":"DLCM04",
+ "NAME_OF_TIME_SERIES":"Commitment Lines/Number of corporate clients using a commitment line",
+ "UNIT":"Number of corporate clients",
+ "FREQUENCY":"MONTHLY",
+ "CATEGORY":"Commitment Lines Extended by Japanese Banks",
+ "LAYER1":1,
+ "LAYER2":3,
+ "LAYER3":0,
+ "LAYER4":0,
+ "LAYER5":0,
+ "START_OF_THE_TIME_SERIES":"200101",
+ "END_OF_THE_TIME_SERIES":"202610",
+ "LAST_UPDATE":"20261130",
+ "NOTES":""
+}
+,{
+ "SERIES_CODE":"DLCM03",
+ "NAME_OF_TIME_SERIES":"Commitment Lines/Amounts outstanding of commitment lines contracts",
+ "UNIT":"100 million yen",
+ "FREQUENCY":"MONTHLY",
+ "CATEGORY":"Commitment Lines Extended by Japanese Banks",
+ "LAYER1":1,
+ "LAYER2":4,
+ "LAYER3":0,
+ "LAYER4":0,
+ "LAYER5":0,
+ "START_OF_THE_TIME_SERIES":"200101",
+ "END_OF_THE_TIME_SERIES":"202610",
+ "LAST_UPDATE":"20261130",
+ "NOTES":""
+}
+ ]
+}

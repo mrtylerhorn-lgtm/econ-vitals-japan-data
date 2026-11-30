@@ -1,0 +1,89 @@
+{
+ "STATUS":200,
+ "MESSAGEID":"M181000I",
+ "MESSAGE":"Successfully completed",
+ "DATE":"2026-11-28T5:02:14.429+09:00",
+ "DB":"FM09",
+ "RESULTSET":[
+{
+ "SERIES_CODE":"",
+ "NAME_OF_TIME_SERIES":"Effective Exchange Rate",
+ "UNIT":"",
+ "FREQUENCY":"",
+ "CATEGORY":"",
+ "LAYER1":1,
+ "LAYER2":0,
+ "LAYER3":0,
+ "LAYER4":0,
+ "LAYER5":0,
+ "START_OF_THE_TIME_SERIES":"",
+ "END_OF_THE_TIME_SERIES":"",
+ "LAST_UPDATE":"",
+ "NOTES":""
+}
+,{
+ "SERIES_CODE":"FX180110001",
+ "NAME_OF_TIME_SERIES":"Nominal Effective Exchange Rate",
+ "UNIT":"CY 2020=100",
+ "FREQUENCY":"MONTHLY",
+ "CATEGORY":"Effective Exchange Rate",
+ "LAYER1":1,
+ "LAYER2":1,
+ "LAYER3":0,
+ "LAYER4":0,
+ "LAYER5":0,
+ "START_OF_THE_TIME_SERIES":"197001",
+ "END_OF_THE_TIME_SERIES":"202610",
+ "LAST_UPDATE":"20261124",
+ "NOTES":""
+}
+,{
+ "SERIES_CODE":"FX180110002",
+ "NAME_OF_TIME_SERIES":"Real Effective Exchange Rate",
+ "UNIT":"CY 2020=100",
+ "FREQUENCY":"MONTHLY",
+ "CATEGORY":"Effective Exchange Rate",
+ "LAYER1":1,
+ "LAYER2":2,
+ "LAYER3":0,
+ "LAYER4":0,
+ "LAYER5":0,
+ "START_OF_THE_TIME_SERIES":"197001",
+ "END_OF_THE_TIME_SERIES":"202610",
+ "LAST_UPDATE":"20261124",
+ "NOTES":""
+}
+,{
+ "SERIES_CODE":"FXCP7JP",
+ "NAME_OF_TIME_SERIES":"(Discontinued)Nominal/Effective Exchange Rates (through January 2010)",
+ "UNIT":"March 1973=100",
+ "FREQUENCY":"MONTHLY",
+ "CATEGORY":"Effective Exchange Rate",
+ "LAYER1":1,
+ "LAYER2":3,
+ "LAYER3":0,
+ "LAYER4":0,
+ "LAYER5":0,
+ "START_OF_THE_TIME_SERIES":"197001",
+ "END_OF_THE_TIME_SERIES":"201001",
+ "LAST_UPDATE":"20171229",
+ "NOTES":""
+}
+,{
+ "SERIES_CODE":"FXCP8JP",
+ "NAME_OF_TIME_SERIES":"(Discontinued)Real/Effective Exchange Rates (through January 2010)",
+ "UNIT":"March 1973=100",
+ "FREQUENCY":"MONTHLY",
+ "CATEGORY":"Effective Exchange Rate",
+ "LAYER1":1,
+ "LAYER2":4,
+ "LAYER3":0,
+ "LAYER4":0,
+ "LAYER5":0,
+ "START_OF_THE_TIME_SERIES":"197001",
+ "END_OF_THE_TIME_SERIES":"201001",
+ "LAST_UPDATE":"20171229",
+ "NOTES":""
+}
+ ]
+}

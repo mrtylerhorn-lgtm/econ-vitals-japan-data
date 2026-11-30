@@ -1,0 +1,105 @@
+{
+ "STATUS":200,
+ "MESSAGEID":"M181000I",
+ "MESSAGE":"Successfully completed",
+ "DATE":"2026-11-28T5:02:52.664+09:00",
+ "DB":"MD07",
+ "RESULTSET":[
+{
+ "SERIES_CODE":"",
+ "NAME_OF_TIME_SERIES":"Reserves",
+ "UNIT":"",
+ "FREQUENCY":"",
+ "CATEGORY":"",
+ "LAYER1":1,
+ "LAYER2":0,
+ "LAYER3":0,
+ "LAYER4":0,
+ "LAYER5":0,
+ "START_OF_THE_TIME_SERIES":"",
+ "END_OF_THE_TIME_SERIES":"",
+ "LAST_UPDATE":"",
+ "NOTES":""
+}
+,{
+ "SERIES_CODE":"MAREM3",
+ "NAME_OF_TIME_SERIES":"Required Reserves(Average Outstanding)",
+ "UNIT":"100 million yen",
+ "FREQUENCY":"MONTHLY",
+ "CATEGORY":"Reserves",
+ "LAYER1":1,
+ "LAYER2":1,
+ "LAYER3":0,
+ "LAYER4":0,
+ "LAYER5":0,
+ "START_OF_THE_TIME_SERIES":"195909",
+ "END_OF_THE_TIME_SERIES":"202609",
+ "LAST_UPDATE":"20261124",
+ "NOTES":""
+}
+,{
+ "SERIES_CODE":"MAREM1",
+ "NAME_OF_TIME_SERIES":"Reserves/Average Outstanding(a)",
+ "UNIT":"100 million yen",
+ "FREQUENCY":"MONTHLY",
+ "CATEGORY":"Reserves",
+ "LAYER1":1,
+ "LAYER2":2,
+ "LAYER3":0,
+ "LAYER4":0,
+ "LAYER5":0,
+ "START_OF_THE_TIME_SERIES":"195909",
+ "END_OF_THE_TIME_SERIES":"202609",
+ "LAST_UPDATE":"20261124",
+ "NOTES":"See note(a)."
+}
+,{
+ "SERIES_CODE":"MAREM2",
+ "NAME_OF_TIME_SERIES":"Reserves/Outstanding at End of Period",
+ "UNIT":"100 million yen",
+ "FREQUENCY":"MONTHLY",
+ "CATEGORY":"Reserves",
+ "LAYER1":1,
+ "LAYER2":3,
+ "LAYER3":0,
+ "LAYER4":0,
+ "LAYER5":0,
+ "START_OF_THE_TIME_SERIES":"199201",
+ "END_OF_THE_TIME_SERIES":"202610",
+ "LAST_UPDATE":"20261104",
+ "NOTES":""
+}
+,{
+ "SERIES_CODE":"MAREM4",
+ "NAME_OF_TIME_SERIES":"Average Effective Reserve Requirement Ratio(b) %",
+ "UNIT":"%",
+ "FREQUENCY":"MONTHLY",
+ "CATEGORY":"Reserves",
+ "LAYER1":1,
+ "LAYER2":4,
+ "LAYER3":0,
+ "LAYER4":0,
+ "LAYER5":0,
+ "START_OF_THE_TIME_SERIES":"198010",
+ "END_OF_THE_TIME_SERIES":"202609",
+ "LAST_UPDATE":"20261124",
+ "NOTES":"See note(b)."
+}
+,{
+ "SERIES_CODE":"MAREM5",
+ "NAME_OF_TIME_SERIES":"Average Effective Reserve Requirement Ratio/Reserve Requirement Ratio on Deposit Liabilities(c) %",
+ "UNIT":"%",
+ "FREQUENCY":"MONTHLY",
+ "CATEGORY":"Reserves",
+ "LAYER1":1,
+ "LAYER2":5,
+ "LAYER3":0,
+ "LAYER4":0,
+ "LAYER5":0,
+ "START_OF_THE_TIME_SERIES":"198010",
+ "END_OF_THE_TIME_SERIES":"202609",
+ "LAST_UPDATE":"20261124",
+ "NOTES":"See note(c)."
+}
+ ]
+}

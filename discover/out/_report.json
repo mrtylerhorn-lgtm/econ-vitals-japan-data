@@ -1,0 +1,228 @@
+{
+ "bojmeta_FF.json": {
+  "status": 200,
+  "bytes": 16814231
+ },
+ "bojmeta_CO.json": {
+  "status": 200,
+  "bytes": 25000000
+ },
+ "bojmeta_BS01.json": {
+  "status": 200,
+  "bytes": 16250
+ },
+ "bojmeta_BS02.json": {
+  "status": 200,
+  "bytes": 681578
+ },
+ "bojmeta_IR01.json": {
+  "status": 200,
+  "bytes": 1289
+ },
+ "bojmeta_IR02.json": {
+  "status": 200,
+  "bytes": 53119
+ },
+ "bojmeta_IR03.json": {
+  "status": 200,
+  "bytes": 58617
+ },
+ "bojmeta_IR04.json": {
+  "status": 200,
+  "bytes": 28988
+ },
+ "bojmeta_FM01.json": {
+  "status": 200,
+  "bytes": 2346
+ },
+ "bojmeta_FM02.json": {
+  "status": 200,
+  "bytes": 25545
+ },
+ "bojmeta_FM03.json": {
+  "status": 200,
+  "bytes": 5433
+ },
+ "bojmeta_FM04.json": {
+  "status": 200,
+  "bytes": 98139
+ },
+ "bojmeta_FM05.json": {
+  "status": 200,
+  "bytes": 23321
+ },
+ "bojmeta_FM06.json": {
+  "status": 200,
+  "bytes": 7641
+ },
+ "bojmeta_FM07.json": {
+  "status": 200,
+  "bytes": 8288
+ },
+ "bojmeta_FM08.json": {
+  "status": 200,
+  "bytes": 25555
+ },
+ "bojmeta_FM09.json": {
+  "status": 200,
+  "bytes": 1925
+ },
+ "bojmeta_MD01.json": {
+  "status": 200,
+  "bytes": 6082
+ },
+ "bojmeta_MD02.json": {
+  "status": 200,
+  "bytes": 70973
+ },
+ "bojmeta_MD03.json": {
+  "status": 200,
+  "bytes": 54600
+ },
+ "bojmeta_MD04.json": {
+  "status": 200,
+  "bytes": 16854
+ },
+ "bojmeta_MD05.json": {
+  "status": 200,
+  "bytes": 7936
+ },
+ "bojmeta_MD06.json": {
+  "status": 200,
+  "bytes": 49151
+ },
+ "bojmeta_MD07.json": {
+  "status": 200,
+  "bytes": 2223
+ },
+ "bojmeta_MD08.json": {
+  "status": 200,
+  "bytes": 48121
+ },
+ "bojmeta_MD09.json": {
+  "status": 200,
+  "bytes": 58502
+ },
+ "bojmeta_MD10.json": {
+  "status": 200,
+  "bytes": 608996
+ },
+ "bojmeta_MD11.json": {
+  "status": 200,
+  "bytes": 399164
+ },
+ "bojmeta_MD12.json": {
+  "status": 200,
+  "bytes": 794848
+ },
+ "bojmeta_MD13.json": {
+  "status": 200,
+  "bytes": 16462
+ },
+ "bojmeta_MD14.json": {
+  "status": 200,
+  "bytes": 127342
+ },
+ "bojmeta_LA01.json": {
+  "status": 200,
+  "bytes": 1906107
+ },
+ "bojmeta_LA02.json": {
+  "status": 200,
+  "bytes": 3770
+ },
+ "bojmeta_LA03.json": {
+  "status": 200,
+  "bytes": 49119
+ },
+ "bojmeta_LA04.json": {
+  "status": 200,
+  "bytes": 2128
+ },
+ "bojmeta_LA05.json": {
+  "status": 200,
+  "bytes": 5643
+ },
+ "bojmeta_OB01.json": {
+  "status": 200,
+  "bytes": 23465
+ },
+ "bojmeta_OB02.json": {
+  "status": 200,
+  "bytes": 33141
+ },
+ "bojmeta_PR01.json": {
+  "status": 200,
+  "bytes": 14233406
+ },
+ "bojmeta_PR02.json": {
+  "status": 200,
+  "bytes": 1332843
+ },
+ "bojmeta_PR03.json": {
+  "status": 200,
+  "bytes": 14334514
+ },
+ "bojmeta_PR04.json": {
+  "status": 200,
+  "bytes": 101848
+ },
+ "bojmeta_BP01.json": {
+  "status": 200,
+  "bytes": 8675089
+ },
+ "bojmeta_BIS.json": {
+  "status": 200,
+  "bytes": 20713337
+ },
+ "bojmeta_DER.json": {
+  "status": 200,
+  "bytes": 1225477
+ },
+ "bojmeta_OT.json": {
+  "status": 200,
+  "bytes": 1494
+ },
+ "estat_indicators.json": {
+  "status": 200,
+  "bytes": 6873357
+ },
+ "cao_cycle_dates.html": {
+  "status": 200,
+  "bytes": 13824
+ },
+ "cao_cycle_dates_en.html": {
+  "status": 200,
+  "bytes": 9443
+ },
+ "mlit_ppi.html": {
+  "status": 200,
+  "bytes": 40098
+ },
+ "mof_ssc_hist.html": {
+  "status": 404
+ },
+ "mof_ssc_en.html": {
+  "status": 200,
+  "bytes": 11352
+ },
+ "mof_gbb.html": {
+  "status": 200,
+  "bytes": 23096
+ },
+ "mof_gbb_en.html": {
+  "status": 200,
+  "bytes": 18264
+ },
+ "boj_fsr.html": {
+  "status": 200,
+  "bytes": 51856
+ },
+ "jsda_stats.html": {
+  "status": 404
+ },
+ "nikkei_full_head.csv": {
+  "status": 200,
+  "bytes": 55490
+ }
+}

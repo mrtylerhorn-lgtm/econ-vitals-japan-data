@@ -1,0 +1,217 @@
+{
+ "STATUS":200,
+ "MESSAGEID":"M181000I",
+ "MESSAGE":"Successfully completed",
+ "DATE":"2026-11-28T5:02:48.105+09:00",
+ "DB":"LA05",
+ "RESULTSET":[
+{
+ "SERIES_CODE":"",
+ "NAME_OF_TIME_SERIES":"Senior Loan Officer Opinion Survey on Bank Lending Practices at Large Japanese Banks",
+ "UNIT":"",
+ "FREQUENCY":"",
+ "CATEGORY":"",
+ "LAYER1":1,
+ "LAYER2":0,
+ "LAYER3":0,
+ "LAYER4":0,
+ "LAYER5":0,
+ "START_OF_THE_TIME_SERIES":"",
+ "END_OF_THE_TIME_SERIES":"",
+ "LAST_UPDATE":"",
+ "NOTES":""
+}
+,{
+ "SERIES_CODE":"DLLSDLPB",
+ "NAME_OF_TIME_SERIES":"DI for Demand for Loans/Firms",
+ "UNIT":"",
+ "FREQUENCY":"QUARTERLY",
+ "CATEGORY":"Senior Loan Officer Opinion Survey on Bank Lending Practices at Large Japanese Banks",
+ "LAYER1":1,
+ "LAYER2":1,
+ "LAYER3":0,
+ "LAYER4":0,
+ "LAYER5":0,
+ "START_OF_THE_TIME_SERIES":"200002",
+ "END_OF_THE_TIME_SERIES":"202604",
+ "LAST_UPDATE":"20261022",
+ "NOTES":"See note(a)."
+}
+,{
+ "SERIES_CODE":"DLLSDLPLG",
+ "NAME_OF_TIME_SERIES":"DI for Demand for Loans/Local Governments",
+ "UNIT":"",
+ "FREQUENCY":"QUARTERLY",
+ "CATEGORY":"Senior Loan Officer Opinion Survey on Bank Lending Practices at Large Japanese Banks",
+ "LAYER1":1,
+ "LAYER2":2,
+ "LAYER3":0,
+ "LAYER4":0,
+ "LAYER5":0,
+ "START_OF_THE_TIME_SERIES":"200002",
+ "END_OF_THE_TIME_SERIES":"202604",
+ "LAST_UPDATE":"20261022",
+ "NOTES":"See note(a)."
+}
+,{
+ "SERIES_CODE":"DLLSDLPH",
+ "NAME_OF_TIME_SERIES":"DI for Demand for Loans/Households",
+ "UNIT":"",
+ "FREQUENCY":"QUARTERLY",
+ "CATEGORY":"Senior Loan Officer Opinion Survey on Bank Lending Practices at Large Japanese Banks",
+ "LAYER1":1,
+ "LAYER2":3,
+ "LAYER3":0,
+ "LAYER4":0,
+ "LAYER5":0,
+ "START_OF_THE_TIME_SERIES":"200002",
+ "END_OF_THE_TIME_SERIES":"202604",
+ "LAST_UPDATE":"20261022",
+ "NOTES":"See note(a)."
+}
+,{
+ "SERIES_CODE":"DLLSDLPBB",
+ "NAME_OF_TIME_SERIES":"DI for Demand for Loans/By Firm Size/Large Firms",
+ "UNIT":"",
+ "FREQUENCY":"QUARTERLY",
+ "CATEGORY":"Senior Loan Officer Opinion Survey on Bank Lending Practices at Large Japanese Banks",
+ "LAYER1":1,
+ "LAYER2":4,
+ "LAYER3":0,
+ "LAYER4":0,
+ "LAYER5":0,
+ "START_OF_THE_TIME_SERIES":"200002",
+ "END_OF_THE_TIME_SERIES":"202604",
+ "LAST_UPDATE":"20261022",
+ "NOTES":"See note(a)."
+}
+,{
+ "SERIES_CODE":"DLLSDLPBM",
+ "NAME_OF_TIME_SERIES":"DI for Demand for Loans/By Firm Size/Medium-sized Firms",
+ "UNIT":"",
+ "FREQUENCY":"QUARTERLY",
+ "CATEGORY":"Senior Loan Officer Opinion Survey on Bank Lending Practices at Large Japanese Banks",
+ "LAYER1":1,
+ "LAYER2":5,
+ "LAYER3":0,
+ "LAYER4":0,
+ "LAYER5":0,
+ "START_OF_THE_TIME_SERIES":"200002",
+ "END_OF_THE_TIME_SERIES":"202604",
+ "LAST_UPDATE":"20261022",
+ "NOTES":"See note(a)."
+}
+,{
+ "SERIES_CODE":"DLLSDLPBS",
+ "NAME_OF_TIME_SERIES":"DI for Demand for Loans/By Firm Size/Small Firms",
+ "UNIT":"",
+ "FREQUENCY":"QUARTERLY",
+ "CATEGORY":"Senior Loan Officer Opinion Survey on Bank Lending Practices at Large Japanese Banks",
+ "LAYER1":1,
+ "LAYER2":6,
+ "LAYER3":0,
+ "LAYER4":0,
+ "LAYER5":0,
+ "START_OF_THE_TIME_SERIES":"200002",
+ "END_OF_THE_TIME_SERIES":"202604",
+ "LAST_UPDATE":"20261022",
+ "NOTES":"See note(a)."
+}
+,{
+ "SERIES_CODE":"DLLSDLPHHL",
+ "NAME_OF_TIME_SERIES":"DI for Demand for Loans/Households/Housing Loans",
+ "UNIT":"",
+ "FREQUENCY":"QUARTERLY",
+ "CATEGORY":"Senior Loan Officer Opinion Survey on Bank Lending Practices at Large Japanese Banks",
+ "LAYER1":1,
+ "LAYER2":7,
+ "LAYER3":0,
+ "LAYER4":0,
+ "LAYER5":0,
+ "START_OF_THE_TIME_SERIES":"200002",
+ "END_OF_THE_TIME_SERIES":"202604",
+ "LAST_UPDATE":"20261022",
+ "NOTES":"See note(a)."
+}
+,{
+ "SERIES_CODE":"DLLSDLPHCL",
+ "NAME_OF_TIME_SERIES":"DI for Demand for Loans/Households/Consumer Loans",
+ "UNIT":"",
+ "FREQUENCY":"QUARTERLY",
+ "CATEGORY":"Senior Loan Officer Opinion Survey on Bank Lending Practices at Large Japanese Banks",
+ "LAYER1":1,
+ "LAYER2":8,
+ "LAYER3":0,
+ "LAYER4":0,
+ "LAYER5":0,
+ "START_OF_THE_TIME_SERIES":"200002",
+ "END_OF_THE_TIME_SERIES":"202604",
+ "LAST_UPDATE":"20261022",
+ "NOTES":"See note(a)."
+}
+,{
+ "SERIES_CODE":"DLLSLPPB",
+ "NAME_OF_TIME_SERIES":"DI for Credit Standards/Large Firms",
+ "UNIT":"",
+ "FREQUENCY":"QUARTERLY",
+ "CATEGORY":"Senior Loan Officer Opinion Survey on Bank Lending Practices at Large Japanese Banks",
+ "LAYER1":1,
+ "LAYER2":9,
+ "LAYER3":0,
+ "LAYER4":0,
+ "LAYER5":0,
+ "START_OF_THE_TIME_SERIES":"200002",
+ "END_OF_THE_TIME_SERIES":"202604",
+ "LAST_UPDATE":"20261022",
+ "NOTES":"See note(b)."
+}
+,{
+ "SERIES_CODE":"DLLSLPPM",
+ "NAME_OF_TIME_SERIES":"DI for Credit Standards/Medium-sized Firms",
+ "UNIT":"",
+ "FREQUENCY":"QUARTERLY",
+ "CATEGORY":"Senior Loan Officer Opinion Survey on Bank Lending Practices at Large Japanese Banks",
+ "LAYER1":1,
+ "LAYER2":10,
+ "LAYER3":0,
+ "LAYER4":0,
+ "LAYER5":0,
+ "START_OF_THE_TIME_SERIES":"200002",
+ "END_OF_THE_TIME_SERIES":"202604",
+ "LAST_UPDATE":"20261022",
+ "NOTES":"See note(b)."
+}
+,{
+ "SERIES_CODE":"DLLSLPPS",
+ "NAME_OF_TIME_SERIES":"DI for Credit Standards/Small Firms",
+ "UNIT":"",
+ "FREQUENCY":"QUARTERLY",
+ "CATEGORY":"Senior Loan Officer Opinion Survey on Bank Lending Practices at Large Japanese Banks",
+ "LAYER1":1,
+ "LAYER2":11,
+ "LAYER3":0,
+ "LAYER4":0,
+ "LAYER5":0,
+ "START_OF_THE_TIME_SERIES":"200002",
+ "END_OF_THE_TIME_SERIES":"202604",
+ "LAST_UPDATE":"20261022",
+ "NOTES":"See note(b)."
+}
+,{
+ "SERIES_CODE":"DLLSLPPH",
+ "NAME_OF_TIME_SERIES":"DI for Credit Standards/Households",
+ "UNIT":"",
+ "FREQUENCY":"QUARTERLY",
+ "CATEGORY":"Senior Loan Officer Opinion Survey on Bank Lending Practices at Large Japanese Banks",
+ "LAYER1":1,
+ "LAYER2":12,
+ "LAYER3":0,
+ "LAYER4":0,
+ "LAYER5":0,
+ "START_OF_THE_TIME_SERIES":"200002",
+ "END_OF_THE_TIME_SERIES":"202604",
+ "LAST_UPDATE":"20261022",
+ "NOTES":"See note(b)."
+}
+ ]
+}
