@@ -1,0 +1,35 @@
+name: Econ Vitals Japan discovery (one-off lookups)
+
+# Downloads catalogue files and pages listed in discover/targets.json into discover/out/
+# so new series can be chosen from real metadata. Safe to run any time; touches nothing else.
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['discover/targets.json', 'discover/discover.py']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fetch
+  cancel-in-progress: false
+
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: rm -rf discover/out && python3 discover/discover.py discover/targets.json discover/out
+      - name: Commit
+        run: |
+          git config user.name 'econ-vitals-bot'
+          git config user.email 'actions@users.noreply.github.com'
+          git add discover/out
+          git commit -m "Discovery $(date -u +%FT%H%MZ)" || echo 'nothing to commit'
+          git pull --rebase origin main && git push
