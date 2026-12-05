@@ -90,7 +90,7 @@
   
     
 
-      <ul class="links"><li hreflang="en" data-drupal-link-query="{&quot;endDay&quot;:&quot;17&quot;,&quot;endMonth&quot;:&quot;1&quot;,&quot;endYear&quot;:&quot;2027&quot;,&quot;page&quot;:&quot;1&quot;,&quot;startDay&quot;:&quot;28&quot;,&quot;startMonth&quot;:&quot;11&quot;,&quot;startYear&quot;:&quot;2026&quot;}" data-drupal-link-system-path="release-calendar" class="en"><a href="/en/release-calendar?endDay=17&amp;endMonth=1&amp;endYear=2027&amp;page=1&amp;startDay=28&amp;startMonth=11&amp;startYear=2026" class="language-link" hreflang="en" data-drupal-link-query="{&quot;endDay&quot;:&quot;17&quot;,&quot;endMonth&quot;:&quot;1&quot;,&quot;endYear&quot;:&quot;2027&quot;,&quot;page&quot;:&quot;1&quot;,&quot;startDay&quot;:&quot;28&quot;,&quot;startMonth&quot;:&quot;11&quot;,&quot;startYear&quot;:&quot;2026&quot;}" data-drupal-link-system-path="release-calendar">English</a></li><li hreflang="ja" data-drupal-link-query="{&quot;endDay&quot;:&quot;17&quot;,&quot;endMonth&quot;:&quot;1&quot;,&quot;endYear&quot;:&quot;2027&quot;,&quot;page&quot;:&quot;1&quot;,&quot;startDay&quot;:&quot;28&quot;,&quot;startMonth&quot;:&quot;11&quot;,&quot;startYear&quot;:&quot;2026&quot;}" data-drupal-link-system-path="release-calendar" class="ja is-active" aria-current="page"><a href="/release-calendar?endDay=17&amp;endMonth=1&amp;endYear=2027&amp;page=1&amp;startDay=28&amp;startMonth=11&amp;startYear=2026" class="language-link is-active" hreflang="ja" data-drupal-link-query="{&quot;endDay&quot;:&quot;17&quot;,&quot;endMonth&quot;:&quot;1&quot;,&quot;endYear&quot;:&quot;2027&quot;,&quot;page&quot;:&quot;1&quot;,&quot;startDay&quot;:&quot;28&quot;,&quot;startMonth&quot;:&quot;11&quot;,&quot;startYear&quot;:&quot;2026&quot;}" data-drupal-link-system-path="release-calendar" aria-current="page">Japanese</a></li></ul>
+      <ul class="links"><li hreflang="en" data-drupal-link-query="{&quot;endDay&quot;:&quot;24&quot;,&quot;endMonth&quot;:&quot;1&quot;,&quot;endYear&quot;:&quot;2027&quot;,&quot;page&quot;:&quot;1&quot;,&quot;startDay&quot;:&quot;5&quot;,&quot;startMonth&quot;:&quot;12&quot;,&quot;startYear&quot;:&quot;2026&quot;}" data-drupal-link-system-path="release-calendar" class="en"><a href="/en/release-calendar?endDay=24&amp;endMonth=1&amp;endYear=2027&amp;page=1&amp;startDay=5&amp;startMonth=12&amp;startYear=2026" class="language-link" hreflang="en" data-drupal-link-query="{&quot;endDay&quot;:&quot;24&quot;,&quot;endMonth&quot;:&quot;1&quot;,&quot;endYear&quot;:&quot;2027&quot;,&quot;page&quot;:&quot;1&quot;,&quot;startDay&quot;:&quot;5&quot;,&quot;startMonth&quot;:&quot;12&quot;,&quot;startYear&quot;:&quot;2026&quot;}" data-drupal-link-system-path="release-calendar">English</a></li><li hreflang="ja" data-drupal-link-query="{&quot;endDay&quot;:&quot;24&quot;,&quot;endMonth&quot;:&quot;1&quot;,&quot;endYear&quot;:&quot;2027&quot;,&quot;page&quot;:&quot;1&quot;,&quot;startDay&quot;:&quot;5&quot;,&quot;startMonth&quot;:&quot;12&quot;,&quot;startYear&quot;:&quot;2026&quot;}" data-drupal-link-system-path="release-calendar" class="ja is-active" aria-current="page"><a href="/release-calendar?endDay=24&amp;endMonth=1&amp;endYear=2027&amp;page=1&amp;startDay=5&amp;startMonth=12&amp;startYear=2026" class="language-link is-active" hreflang="ja" data-drupal-link-query="{&quot;endDay&quot;:&quot;24&quot;,&quot;endMonth&quot;:&quot;1&quot;,&quot;endYear&quot;:&quot;2027&quot;,&quot;page&quot;:&quot;1&quot;,&quot;startDay&quot;:&quot;5&quot;,&quot;startMonth&quot;:&quot;12&quot;,&quot;startYear&quot;:&quot;2026&quot;}" data-drupal-link-system-path="release-calendar" aria-current="page">Japanese</a></li></ul>
   </section>
 
 <section id="block-hetsutayoushangnahikeshiyon" class="block block-block-content block-block-content629e3678-b163-406c-9fa2-ffcc11eb4a7d header_nav clearfix">
@@ -1131,11 +1131,11 @@ window.addEventListener('DOMContentLoaded', function () {
     var firstYear = '2014';
 
     var defaltYear = '2026';
-    var defaltMonth = '11';
-    var defaltDay = '28';
+    var defaltMonth = '12';
+    var defaltDay = '5';
     var enddefaltYear = '2026';
-    var enddefaltMonth = '11';
-    var enddefaltDay = '30';
+    var enddefaltMonth = '12';
+    var enddefaltDay = '31';
     var script_root_url = 'https://www.e-stat.go.jp/modules/custom/stat_common/js/';
 
     //Enter時にクリックイベントを呼び出す
@@ -1389,9 +1389,9 @@ window.addEventListener('DOMContentLoaded', function () {
             <input type="hidden" id="sub_title_link" value="＜@year年@month月の公表予定＞">
 
             <div class="stat-announce-page-jump">
-                <button type="submit" name="page_month" value="202610" class="stat-announce-page-button js-prev-month" tabindex="14">＜前月</button>
-                <button type="submit" name="page_month" data-value="202611" value="202611" class="stat-announce-page-button stat-announce-border js-this-month" tabindex="14">当月</button>
-                <button type="submit" name="page_month" value="202612" class="stat-announce-page-button js-next-month" tabindex="14">次月＞</button>
+                <button type="submit" name="page_month" value="202611" class="stat-announce-page-button js-prev-month" tabindex="14">＜前月</button>
+                <button type="submit" name="page_month" data-value="202612" value="202612" class="stat-announce-page-button stat-announce-border js-this-month" tabindex="14">当月</button>
+                <button type="submit" name="page_month" value="202701" class="stat-announce-page-button js-next-month" tabindex="14">次月＞</button>
             </div>
             
                         <div class="stat-list-header">
@@ -1403,441 +1403,21 @@ window.addEventListener('DOMContentLoaded', function () {
             <p style="margin:0;"></p>
                                         <li class="stat-list-row">
                             <span class="stat-announce-keisaiday">
-                                2026-11-30                                08:50                            </span>
-                            <span class="stat-announce-kikan">経済産業省</span>
-                            <span class="stat-announce-comment" data-toukei_cd="00550030" data-kensakuKouhyou_date="202611300850">
-                                <a tabindex="15" href="./release-calendar/detail/00550030/202611300850" target="_blank">
-                                    商業動態統計調査 2026年10月分(速報)
-                                </a>
-                            </span>
-                        </li>
-                                        <li class="stat-list-row">
-                            <span class="stat-announce-keisaiday">
-                                2026-11-30                                08:50                            </span>
-                            <span class="stat-announce-kikan">経済産業省</span>
-                            <span class="stat-announce-comment" data-toukei_cd="00550200" data-kensakuKouhyou_date="202611300850">
-                                <a tabindex="15" href="./release-calendar/detail/00550200/202611300850" target="_blank">
-                                    経済産業省生産動態統計調査 2026年(10月分 速報)
-                                </a>
-                            </span>
-                        </li>
-                                        <li class="stat-list-row">
-                            <span class="stat-announce-keisaiday">
-                                2026-11-30                                08:50                            </span>
-                            <span class="stat-announce-kikan">経済産業省</span>
-                            <span class="stat-announce-comment" data-toukei_cd="00550300" data-kensakuKouhyou_date="202611300850">
-                                <a tabindex="15" href="./release-calendar/detail/00550300/202611300850" target="_blank">
-                                    鉱工業生産・出荷・在庫指数 2026年(10月分 速報)
-                                </a>
-                            </span>
-                        </li>
-                                        <li class="stat-list-row">
-                            <span class="stat-announce-keisaiday">
-                                2026-11-30                                08:50                            </span>
-                            <span class="stat-announce-kikan">経済産業省</span>
-                            <span class="stat-announce-comment" data-toukei_cd="00550333" data-kensakuKouhyou_date="202611300850">
-                                <a tabindex="15" href="./release-calendar/detail/00550333/202611300850" target="_blank">
-                                    鉱工業出荷内訳表・総供給表 2026年(10月分)
-                                </a>
-                            </span>
-                        </li>
-                                        <li class="stat-list-row">
-                            <span class="stat-announce-keisaiday">
-                                2026-11-30                                14:00                            </span>
-                            <span class="stat-announce-kikan">国土交通省</span>
-                            <span class="stat-announce-comment" data-toukei_cd="00600120" data-kensakuKouhyou_date="202611301400">
-                                <a tabindex="15" href="./release-calendar/detail/00600120/202611301400" target="_blank">
-                                    建築着工統計調査 建築着工統計調査(令和8年10月分)
-                                </a>
-                            </span>
-                        </li>
-                                        <li class="stat-list-row">
-                            <span class="stat-announce-keisaiday">
-                                2026-11-30                                14:00                            </span>
-                            <span class="stat-announce-kikan">国土交通省</span>
-                            <span class="stat-announce-comment" data-toukei_cd="00600130" data-kensakuKouhyou_date="202611301400">
-                                <a tabindex="15" href="./release-calendar/detail/00600130/202611301400" target="_blank">
-                                    建設工事統計調査 建設工事受注動態統計調査(令和8年10月分 大手50社)
-                                </a>
-                            </span>
-                        </li>
-                                        <li class="stat-list-row">
-                            <span class="stat-announce-keisaiday">
-                                2026-11-30                                14:00                            </span>
-                            <span class="stat-announce-kikan">国土交通省</span>
-                            <span class="stat-announce-comment" data-toukei_cd="00600240" data-kensakuKouhyou_date="202611301400">
-                                <a tabindex="15" href="./release-calendar/detail/00600240/202611301400" target="_blank">
-                                    建築物滅失統計調査 建築物滅失統計調査(令和8年8月分)
-                                </a>
-                            </span>
-                        </li>
-                                        <li class="stat-list-row">
-                            <span class="stat-announce-keisaiday">
-                                2026-11-30                                15:00                            </span>
-                            <span class="stat-announce-kikan">農林水産省</span>
-                            <span class="stat-announce-comment" data-toukei_cd="00500215" data-kensakuKouhyou_date="202611301500">
-                                <a tabindex="15" href="./release-calendar/detail/00500215/202611301500" target="_blank">
-                                    作物統計 速報(作況調査（麦） 作物統計調査 令和８年産麦類（子実用）の作付面積及び収穫量)
-                                </a>
-                            </span>
-                        </li>
-                                        <li class="stat-list-row">
-                            <span class="stat-announce-keisaiday">
-                                2026-11-30                                15:00                            </span>
-                            <span class="stat-announce-kikan">農林水産省</span>
-                            <span class="stat-announce-comment" data-toukei_cd="00500227" data-kensakuKouhyou_date="202611301500">
-                                <a tabindex="15" href="./release-calendar/detail/00500227/202611301500" target="_blank">
-                                    畜産物流通調査 速報（月別結果）(食肉流通統計 令和８年10月分)
-                                </a>
-                            </span>
-                        </li>
-                                        <li class="stat-list-row">
-                            <span class="stat-announce-keisaiday">
-                                2026-11-30                                15:00                            </span>
-                            <span class="stat-announce-kikan">農林水産省</span>
-                            <span class="stat-announce-comment" data-toukei_cd="00500228" data-kensakuKouhyou_date="202611301500">
-                                <a tabindex="15" href="./release-calendar/detail/00500228/202611301500" target="_blank">
-                                    水産物流通調査 速報（月別結果）(冷蔵水産物在庫量調査 令和８年９月分)
-                                </a>
-                            </span>
-                        </li>
-                                        <li class="stat-list-row">
-                            <span class="stat-announce-keisaiday">
-                                2026-11-30                                15:00                            </span>
-                            <span class="stat-announce-kikan">農林水産省</span>
-                            <span class="stat-announce-comment" data-toukei_cd="00500304" data-kensakuKouhyou_date="202611301500">
-                                <a tabindex="15" href="./release-calendar/detail/00500304/202611301500" target="_blank">
-                                    油糧生産実績調査 速報（月別結果）(油糧生産実績 令和８年10月分)
-                                </a>
-                            </span>
-                        </li>
-                                        <li class="stat-list-row">
-                            <span class="stat-announce-keisaiday">
-                                2026-11-30                                16:00                            </span>
-                            <span class="stat-announce-kikan">農林水産省</span>
-                            <span class="stat-announce-comment" data-toukei_cd="00500204" data-kensakuKouhyou_date="202611301600">
-                                <a tabindex="15" href="./release-calendar/detail/00500204/202611301600" target="_blank">
-                                    農業物価統計調査 速報（月別結果）(令和８年農業物価指数（令和２年基準） 令和８年10月)
-                                </a>
-                            </span>
-                        </li>
-                                        <li class="stat-list-row">
-                            <span class="stat-announce-keisaiday">
-                                2026-11月末                                                            </span>
-                            <span class="stat-announce-kikan">資源エネルギー庁</span>
-                            <span class="stat-announce-comment" data-toukei_cd="00551130" data-kensakuKouhyou_date="202611300000">
-                                <a tabindex="15" href="./release-calendar/detail/00551130/202611300000" target="_blank">
-                                    ガス事業生産動態統計調査 令和8年9月分(一般ガス,簡易ガス)
-                                </a>
-                            </span>
-                        </li>
-                                        <li class="stat-list-row">
-                            <span class="stat-announce-keisaiday">
-                                2026-11月末                                14:00                            </span>
-                            <span class="stat-announce-kikan">資源エネルギー庁</span>
-                            <span class="stat-announce-comment" data-toukei_cd="00551011" data-kensakuKouhyou_date="202611301400">
-                                <a tabindex="15" href="./release-calendar/detail/00551011/202611301400" target="_blank">
-                                    総合エネルギー統計補足調査（電気事業者の発電量内訳等調査） 令和７年度実績
-                                </a>
-                            </span>
-                        </li>
-                                        <li class="stat-list-row">
-                            <span class="stat-announce-keisaiday">
-                                2026-12                                                            </span>
-                            <span class="stat-announce-kikan">消費者庁</span>
-                            <span class="stat-announce-comment" data-toukei_cd="00160011" data-kensakuKouhyou_date="202612010000">
-                                <a tabindex="15" href="./release-calendar/detail/00160011/202612010000" target="_blank">
-                                    民間事業者等における内部通報制度の実態調査 民間事業者等における内部通報制度の実態調査（2026年度）
-                                </a>
-                            </span>
-                        </li>
-                                        <li class="stat-list-row">
-                            <span class="stat-announce-keisaiday">
-                                2026-12                                                            </span>
-                            <span class="stat-announce-kikan">文部科学省</span>
-                            <span class="stat-announce-comment" data-toukei_cd="00400202" data-kensakuKouhyou_date="202612010000">
-                                <a tabindex="15" href="./release-calendar/detail/00400202/202612010000" target="_blank">
-                                    地方教育費調査 令和7年度結果(地方教育費調査（令和6会計年度） 最終報告)
-                                </a>
-                            </span>
-                        </li>
-                                        <li class="stat-list-row">
-                            <span class="stat-announce-keisaiday">
-                                2026-12                                                            </span>
-                            <span class="stat-announce-kikan">厚生労働省</span>
-                            <span class="stat-announce-comment" data-toukei_cd="00450101" data-kensakuKouhyou_date="202612010000">
-                                <a tabindex="15" href="./release-calendar/detail/00450101/202612010000" target="_blank">
-                                    労使関係総合調査（労働組合基礎調査）
-                                </a>
-                            </span>
-                        </li>
-                                        <li class="stat-list-row">
-                            <span class="stat-announce-keisaiday">
-                                2026-12                                                            </span>
-                            <span class="stat-announce-kikan">農林水産省</span>
-                            <span class="stat-announce-comment" data-toukei_cd="00500100" data-kensakuKouhyou_date="202612010000">
-                                <a tabindex="15" href="./release-calendar/detail/00500100/202612010000" target="_blank">
-                                    農林水産物輸出入統計 速報(農林水産物輸出入情報（令和８年１０月分）)
-                                </a>
-                            </span>
-                        </li>
-                                        <li class="stat-list-row">
-                            <span class="stat-announce-keisaiday">
-                                2026-12                                                            </span>
-                            <span class="stat-announce-kikan">農林水産省</span>
-                            <span class="stat-announce-comment" data-toukei_cd="00500201" data-kensakuKouhyou_date="202612010000">
-                                <a tabindex="15" href="./release-calendar/detail/00500201/202612010000" target="_blank">
-                                    農業経営統計調査 速報(畜産物生産費統計,農業経営統計調査（営農類型別経営統計）令和７年農業経営体の経営収支)
-                                </a>
-                            </span>
-                        </li>
-                                        <li class="stat-list-row">
-                            <span class="stat-announce-keisaiday">
-                                2026-12                                                            </span>
-                            <span class="stat-announce-kikan">農林水産省</span>
-                            <span class="stat-announce-comment" data-toukei_cd="00500204" data-kensakuKouhyou_date="202612010000">
-                                <a tabindex="15" href="./release-calendar/detail/00500204/202612010000" target="_blank">
-                                    農業物価統計調査 速報（月別結果）(令和８年農業物価指数（令和２年基準） 令和８年11月)
-                                </a>
-                            </span>
-                        </li>
-                                        <li class="stat-list-row">
-                            <span class="stat-announce-keisaiday">
-                                2026-12                                                            </span>
-                            <span class="stat-announce-kikan">農林水産省</span>
-                            <span class="stat-announce-comment" data-toukei_cd="00500206" data-kensakuKouhyou_date="202612010000">
-                                <a tabindex="15" href="./release-calendar/detail/00500206/202612010000" target="_blank">
-                                    生産農業所得統計 速報(令和７年農業産出額及び生産農業所得（都道府県別）,令和７年農業総産出額及び生産農業所得（全国）)
-                                </a>
-                            </span>
-                        </li>
-                                        <li class="stat-list-row">
-                            <span class="stat-announce-keisaiday">
-                                2026-12                                                            </span>
-                            <span class="stat-announce-kikan">農林水産省</span>
-                            <span class="stat-announce-comment" data-toukei_cd="00500211" data-kensakuKouhyou_date="202612010000">
-                                <a tabindex="15" href="./release-calendar/detail/00500211/202612010000" target="_blank">
-                                    農業構造動態調査 確報(令和８年農業構造動態調査結果)
-                                </a>
-                            </span>
-                        </li>
-                                        <li class="stat-list-row">
-                            <span class="stat-announce-keisaiday">
-                                2026-12                                                            </span>
-                            <span class="stat-announce-kikan">農林水産省</span>
-                            <span class="stat-announce-comment" data-toukei_cd="00500213" data-kensakuKouhyou_date="202612010000">
-                                <a tabindex="15" href="./release-calendar/detail/00500213/202612010000" target="_blank">
-                                    漁業構造動態調査 確報(令和７年漁業構造動態調査結果)
-                                </a>
-                            </span>
-                        </li>
-                                        <li class="stat-list-row">
-                            <span class="stat-announce-keisaiday">
-                                2026-12                                                            </span>
-                            <span class="stat-announce-kikan">農林水産省</span>
-                            <span class="stat-announce-comment" data-toukei_cd="00500225" data-kensakuKouhyou_date="202612010000">
-                                <a tabindex="15" href="./release-calendar/detail/00500225/202612010000" target="_blank">
-                                    牛乳乳製品統計調査 速報（月別結果）(牛乳乳製品統計 令和８年11月分)
-                                </a>
-                            </span>
-                        </li>
-                                        <li class="stat-list-row">
-                            <span class="stat-announce-keisaiday">
-                                2026-12                                                            </span>
-                            <span class="stat-announce-kikan">農林水産省</span>
-                            <span class="stat-announce-comment" data-toukei_cd="00500227" data-kensakuKouhyou_date="202612010000">
-                                <a tabindex="15" href="./release-calendar/detail/00500227/202612010000" target="_blank">
-                                    畜産物流通調査 速報（月別結果）(食肉流通統計 令和８年11月分)
-                                </a>
-                            </span>
-                        </li>
-                                        <li class="stat-list-row">
-                            <span class="stat-announce-keisaiday">
-                                2026-12                                                            </span>
-                            <span class="stat-announce-kikan">農林水産省</span>
-                            <span class="stat-announce-comment" data-toukei_cd="00500228" data-kensakuKouhyou_date="202612010000">
-                                <a tabindex="15" href="./release-calendar/detail/00500228/202612010000" target="_blank">
-                                    水産物流通調査 速報（月別結果）(冷蔵水産物在庫量調査 令和８年10月分)
-                                </a>
-                            </span>
-                        </li>
-                                        <li class="stat-list-row">
-                            <span class="stat-announce-keisaiday">
-                                2026-12                                                            </span>
-                            <span class="stat-announce-kikan">農林水産省</span>
-                            <span class="stat-announce-comment" data-toukei_cd="00500228" data-kensakuKouhyou_date="202612010000">
-                                <a tabindex="15" href="./release-calendar/detail/00500228/202612010000" target="_blank">
-                                    水産物流通調査 令和７年産地水産物用途別出荷量調査結果
-                                </a>
-                            </span>
-                        </li>
-                                        <li class="stat-list-row">
-                            <span class="stat-announce-keisaiday">
-                                2026-12                                                            </span>
-                            <span class="stat-announce-kikan">農林水産省</span>
-                            <span class="stat-announce-comment" data-toukei_cd="00500508" data-kensakuKouhyou_date="202612010000">
-                                <a tabindex="15" href="./release-calendar/detail/00500508/202612010000" target="_blank">
-                                    牛乳乳製品の生産動向 牛乳乳製品の生産動向（令和８年１１月分）
-                                </a>
-                            </span>
-                        </li>
-                                        <li class="stat-list-row">
-                            <span class="stat-announce-keisaiday">
-                                2026-12                                                            </span>
-                            <span class="stat-announce-kikan">農林水産省</span>
-                            <span class="stat-announce-comment" data-toukei_cd="00500600" data-kensakuKouhyou_date="202612010000">
-                                <a tabindex="15" href="./release-calendar/detail/00500600/202612010000" target="_blank">
-                                    農業経営改善計画の認定状況 農業経営改善計画の営農類型別等の認定状況（令和８年３月末現在）
-                                </a>
-                            </span>
-                        </li>
-                                        <li class="stat-list-row">
-                            <span class="stat-announce-keisaiday">
-                                2026-12                                                            </span>
-                            <span class="stat-announce-kikan">林野庁</span>
-                            <span class="stat-announce-comment" data-toukei_cd="00501008" data-kensakuKouhyou_date="202612010000">
-                                <a tabindex="15" href="./release-calendar/detail/00501008/202612010000" target="_blank">
-                                    木質バイオマスエネルギー利用動向調査 確報(令和７年木質バイオマスエネルギー利用動向調査)
-                                </a>
-                            </span>
-                        </li>
-                                        <li class="stat-list-row">
-                            <span class="stat-announce-keisaiday">
-                                2026-12月上旬                                                            </span>
-                            <span class="stat-announce-kikan">厚生労働省</span>
-                            <span class="stat-announce-comment" data-toukei_cd="00450011" data-kensakuKouhyou_date="202612010000">
-                                <a tabindex="15" href="./release-calendar/detail/00450011/202612010000" target="_blank">
-                                    人口動態調査 令和８年(　７月分 月報（概数）)
-                                </a>
-                            </span>
-                        </li>
-                                        <li class="stat-list-row">
-                            <span class="stat-announce-keisaiday">
-                                2026-12月上旬                                                            </span>
-                            <span class="stat-announce-kikan">厚生労働省</span>
-                            <span class="stat-announce-comment" data-toukei_cd="00450312" data-kensakuKouhyou_date="202612010000">
-                                <a tabindex="15" href="./release-calendar/detail/00450312/202612010000" target="_blank">
-                                    被保護者調査 令和８年度(月次調査（概数） 令和8年9月分)
-                                </a>
-                            </span>
-                        </li>
-                                        <li class="stat-list-row">
-                            <span class="stat-announce-keisaiday">
-                                2026-12月上旬                                                            </span>
-                            <span class="stat-announce-kikan">農林水産省</span>
-                            <span class="stat-announce-comment" data-toukei_cd="00500215" data-kensakuKouhyou_date="202612010000">
-                                <a tabindex="15" href="./release-calendar/detail/00500215/202612010000" target="_blank">
-                                    作物統計 速報(作況調査（水陸稲） 作物統計調査 令和８年産水陸稲の収穫量)
-                                </a>
-                            </span>
-                        </li>
-                                        <li class="stat-list-row">
-                            <span class="stat-announce-keisaiday">
-                                2026-12月上旬                                                            </span>
-                            <span class="stat-announce-kikan">農林水産省</span>
-                            <span class="stat-announce-comment" data-toukei_cd="00500219" data-kensakuKouhyou_date="202612010000">
-                                <a tabindex="15" href="./release-calendar/detail/00500219/202612010000" target="_blank">
-                                    木材流通統計調査 速報（月別結果）(木材価格 令和８年11月)
-                                </a>
-                            </span>
-                        </li>
-                                        <li class="stat-list-row">
-                            <span class="stat-announce-keisaiday">
-                                2026-12月頃                                                            </span>
-                            <span class="stat-announce-kikan">文部科学省</span>
-                            <span class="stat-announce-comment" data-toukei_cd="00400001" data-kensakuKouhyou_date="202612010000">
-                                <a tabindex="15" href="./release-calendar/detail/00400001/202612010000" target="_blank">
-                                    学校基本調査 令和8年度　確定値(高等教育機関,初等中等教育機関、専修学校・各種学校)
-                                </a>
-                            </span>
-                        </li>
-                                        <li class="stat-list-row">
-                            <span class="stat-announce-keisaiday">
-                                2026-12月頃                                                            </span>
-                            <span class="stat-announce-kikan">文部科学省</span>
-                            <span class="stat-announce-comment" data-toukei_cd="00400201" data-kensakuKouhyou_date="202612010000">
-                                <a tabindex="15" href="./release-calendar/detail/00400201/202612010000" target="_blank">
-                                    子供の学習費調査 令和7年度結果
-                                </a>
-                            </span>
-                        </li>
-                                        <li class="stat-list-row">
-                            <span class="stat-announce-keisaiday">
-                                2026-12月頃                                                            </span>
-                            <span class="stat-announce-kikan">文部科学省</span>
-                            <span class="stat-announce-comment" data-toukei_cd="00400303" data-kensakuKouhyou_date="202612010000">
-                                <a tabindex="15" href="./release-calendar/detail/00400303/202612010000" target="_blank">
-                                    高等学校卒業（予定）者の就職（内定）状況に関する調査 令和8年度結果(令和8年10月末現在)
-                                </a>
-                            </span>
-                        </li>
-                                        <li class="stat-list-row">
-                            <span class="stat-announce-keisaiday">
-                                2026-12月頃                                                            </span>
-                            <span class="stat-announce-kikan">厚生労働省</span>
-                            <span class="stat-announce-comment" data-toukei_cd="00450212" data-kensakuKouhyou_date="202612010000">
-                                <a tabindex="15" href="./release-calendar/detail/00450212/202612010000" target="_blank">
-                                    労務費率調査 令和８年
-                                </a>
-                            </span>
-                        </li>
-                                        <li class="stat-list-row">
-                            <span class="stat-announce-keisaiday">
-                                2026-12-01                                08:30                            </span>
-                            <span class="stat-announce-kikan">総務省</span>
-                            <span class="stat-announce-comment" data-toukei_cd="00200531" data-kensakuKouhyou_date="202612010830">
-                                <a tabindex="15" href="./release-calendar/detail/00200531/202612010830" target="_blank">
-                                    労働力調査 2026年10月分(基本集計（2026年10月分）)
-                                </a>
-                            </span>
-                        </li>
-                                        <li class="stat-list-row">
-                            <span class="stat-announce-keisaiday">
-                                2026-12-01                                08:30                            </span>
-                            <span class="stat-announce-kikan">厚生労働省</span>
-                            <span class="stat-announce-comment" data-toukei_cd="00450222" data-kensakuKouhyou_date="202612010830">
-                                <a tabindex="15" href="./release-calendar/detail/00450222/202612010830" target="_blank">
-                                    一般職業紹介状況（職業安定業務統計） 一般職業紹介状況(令和8年10月分)
-                                </a>
-                            </span>
-                        </li>
-                                        <li class="stat-list-row">
-                            <span class="stat-announce-keisaiday">
-                                2026-12-01                                08:30                            </span>
-                            <span class="stat-announce-kikan">厚生労働省</span>
-                            <span class="stat-announce-comment" data-toukei_cd="00450223" data-kensakuKouhyou_date="202612010830">
-                                <a tabindex="15" href="./release-calendar/detail/00450223/202612010830" target="_blank">
-                                    雇用保険事業統計 令和8年10月分
-                                </a>
-                            </span>
-                        </li>
-                                        <li class="stat-list-row">
-                            <span class="stat-announce-keisaiday">
-                                2026-12-01                                14:00                            </span>
-                            <span class="stat-announce-kikan">総務省</span>
-                            <span class="stat-announce-comment" data-toukei_cd="00200521" data-kensakuKouhyou_date="202612011400">
-                                <a tabindex="15" href="./release-calendar/detail/00200521/202612011400" target="_blank">
-                                    令和7年国勢調査 小地域集計(人口等基本集計に関する集計)
-                                </a>
-                            </span>
-                        </li>
-                                        <li class="stat-list-row">
-                            <span class="stat-announce-keisaiday">
-                                2026-12-02                                14:00                            </span>
-                            <span class="stat-announce-kikan">内閣府</span>
-                            <span class="stat-announce-comment" data-toukei_cd="00100405" data-kensakuKouhyou_date="202612021400">
-                                <a tabindex="15" href="./release-calendar/detail/00100405/202612021400" target="_blank">
-                                    消費動向調査 令和8年（2026年）(11月調査)
-                                </a>
-                            </span>
-                        </li>
-                                        <li class="stat-list-row">
-                            <span class="stat-announce-keisaiday">
                                 2026-12-07                                14:00                            </span>
                             <span class="stat-announce-kikan">内閣府</span>
                             <span class="stat-announce-comment" data-toukei_cd="00100406" data-kensakuKouhyou_date="202612071400">
                                 <a tabindex="15" href="./release-calendar/detail/00100406/202612071400" target="_blank">
                                     景気動向指数 令和8年(10月分 速報)
+                                </a>
+                            </span>
+                        </li>
+                                        <li class="stat-list-row">
+                            <span class="stat-announce-keisaiday">
+                                2026-12-07                                15:00                            </span>
+                            <span class="stat-announce-kikan">農林水産省</span>
+                            <span class="stat-announce-comment" data-toukei_cd="00500219" data-kensakuKouhyou_date="202612071500">
+                                <a tabindex="15" href="./release-calendar/detail/00500219/202612071500" target="_blank">
+                                    木材流通統計調査 速報（月別結果）(木材価格 令和８年11月)
                                 </a>
                             </span>
                         </li>
@@ -1948,6 +1528,16 @@ window.addEventListener('DOMContentLoaded', function () {
                             <span class="stat-announce-comment" data-toukei_cd="00600260" data-kensakuKouhyou_date="202612110000">
                                 <a tabindex="15" href="./release-calendar/detail/00600260/202612110000" target="_blank">
                                     建設総合統計 令和8年10月分
+                                </a>
+                            </span>
+                        </li>
+                                        <li class="stat-list-row">
+                            <span class="stat-announce-keisaiday">
+                                2026-12-11                                15:00                            </span>
+                            <span class="stat-announce-kikan">農林水産省</span>
+                            <span class="stat-announce-comment" data-toukei_cd="00500228" data-kensakuKouhyou_date="202612111500">
+                                <a tabindex="15" href="./release-calendar/detail/00500228/202612111500" target="_blank">
+                                    水産物流通調査 令和７年産地水産物用途別出荷量調査結果
                                 </a>
                             </span>
                         </li>
@@ -2383,6 +1973,16 @@ window.addEventListener('DOMContentLoaded', function () {
                         </li>
                                         <li class="stat-list-row">
                             <span class="stat-announce-keisaiday">
+                                2026-12-28                                                            </span>
+                            <span class="stat-announce-kikan">厚生労働省</span>
+                            <span class="stat-announce-comment" data-toukei_cd="00450463" data-kensakuKouhyou_date="202612280000">
+                                <a tabindex="15" href="./release-calendar/detail/00450463/202612280000" target="_blank">
+                                    厚生年金保険・国民年金事業統計 事業月報(令和８年８月分)
+                                </a>
+                            </span>
+                        </li>
+                                        <li class="stat-list-row">
+                            <span class="stat-announce-keisaiday">
                                 2026-12-28                                08:50                            </span>
                             <span class="stat-announce-kikan">経済産業省</span>
                             <span class="stat-announce-comment" data-toukei_cd="00550030" data-kensakuKouhyou_date="202612280850">
@@ -2781,6 +2381,196 @@ window.addEventListener('DOMContentLoaded', function () {
                                 </a>
                             </span>
                         </li>
+                                        <li class="stat-list-row">
+                            <span class="stat-announce-keisaiday">
+                                2027-01-18                                08:50                            </span>
+                            <span class="stat-announce-kikan">内閣府</span>
+                            <span class="stat-announce-comment" data-toukei_cd="00100401" data-kensakuKouhyou_date="202701180850">
+                                <a tabindex="15" href="./release-calendar/detail/00100401/202701180850" target="_blank">
+                                    機械受注統計調査 令和8年(11月実績)
+                                </a>
+                            </span>
+                        </li>
+                                        <li class="stat-list-row">
+                            <span class="stat-announce-keisaiday">
+                                2027-01-18                                13:30                            </span>
+                            <span class="stat-announce-kikan">経済産業省</span>
+                            <span class="stat-announce-comment" data-toukei_cd="00550030" data-kensakuKouhyou_date="202701181330">
+                                <a tabindex="15" href="./release-calendar/detail/00550030/202701181330" target="_blank">
+                                    商業動態統計調査 2026年11月分(確報)
+                                </a>
+                            </span>
+                        </li>
+                                        <li class="stat-list-row">
+                            <span class="stat-announce-keisaiday">
+                                2027-01-18                                13:30                            </span>
+                            <span class="stat-announce-kikan">経済産業省</span>
+                            <span class="stat-announce-comment" data-toukei_cd="00550200" data-kensakuKouhyou_date="202701181330">
+                                <a tabindex="15" href="./release-calendar/detail/00550200/202701181330" target="_blank">
+                                    経済産業省生産動態統計調査 2026年(11月分 確報)
+                                </a>
+                            </span>
+                        </li>
+                                        <li class="stat-list-row">
+                            <span class="stat-announce-keisaiday">
+                                2027-01-18                                13:30                            </span>
+                            <span class="stat-announce-kikan">経済産業省</span>
+                            <span class="stat-announce-comment" data-toukei_cd="00550300" data-kensakuKouhyou_date="202701181330">
+                                <a tabindex="15" href="./release-calendar/detail/00550300/202701181330" target="_blank">
+                                    鉱工業生産・出荷・在庫指数 2026年(11月分 確報)
+                                </a>
+                            </span>
+                        </li>
+                                        <li class="stat-list-row">
+                            <span class="stat-announce-keisaiday">
+                                2027-01-18                                13:30                            </span>
+                            <span class="stat-announce-kikan">経済産業省</span>
+                            <span class="stat-announce-comment" data-toukei_cd="00550360" data-kensakuKouhyou_date="202701181330">
+                                <a tabindex="15" href="./release-calendar/detail/00550360/202701181330" target="_blank">
+                                    第3次産業活動指数 2026年(11月分)
+                                </a>
+                            </span>
+                        </li>
+                                        <li class="stat-list-row">
+                            <span class="stat-announce-keisaiday">
+                                2027-01-19                                13:30                            </span>
+                            <span class="stat-announce-kikan">資源エネルギー庁</span>
+                            <span class="stat-announce-comment" data-toukei_cd="00551180" data-kensakuKouhyou_date="202701191330">
+                                <a tabindex="15" href="./release-calendar/detail/00551180/202701191330" target="_blank">
+                                    経済産業省特定業種石油等消費統計調査 2026年(11月分)
+                                </a>
+                            </span>
+                        </li>
+                                        <li class="stat-list-row">
+                            <span class="stat-announce-keisaiday">
+                                2027-01月下旬                                                            </span>
+                            <span class="stat-announce-kikan">総務省</span>
+                            <span class="stat-announce-comment" data-toukei_cd="00200524" data-kensakuKouhyou_date="202701210000">
+                                <a tabindex="15" href="./release-calendar/detail/00200524/202701210000" target="_blank">
+                                    人口推計 2027年１月分(2026年８月確定値、2027年１月概算値)
+                                </a>
+                            </span>
+                        </li>
+                                        <li class="stat-list-row">
+                            <span class="stat-announce-keisaiday">
+                                2027-01月下旬                                                            </span>
+                            <span class="stat-announce-kikan">厚生労働省</span>
+                            <span class="stat-announce-comment" data-toukei_cd="00450011" data-kensakuKouhyou_date="202701210000">
+                                <a tabindex="15" href="./release-calendar/detail/00450011/202701210000" target="_blank">
+                                    人口動態調査 令和８年(１１月分 速報)
+                                </a>
+                            </span>
+                        </li>
+                                        <li class="stat-list-row">
+                            <span class="stat-announce-keisaiday">
+                                2027-01月下旬                                                            </span>
+                            <span class="stat-announce-kikan">厚生労働省</span>
+                            <span class="stat-announce-comment" data-toukei_cd="00450021" data-kensakuKouhyou_date="202701210000">
+                                <a tabindex="15" href="./release-calendar/detail/00450021/202701210000" target="_blank">
+                                    医療施設調査 医療施設動態調査(概数)(令和８年 11月分)
+                                </a>
+                            </span>
+                        </li>
+                                        <li class="stat-list-row">
+                            <span class="stat-announce-keisaiday">
+                                2027-01月下旬                                                            </span>
+                            <span class="stat-announce-kikan">厚生労働省</span>
+                            <span class="stat-announce-comment" data-toukei_cd="00450071" data-kensakuKouhyou_date="202701210000">
+                                <a tabindex="15" href="./release-calendar/detail/00450071/202701210000" target="_blank">
+                                    毎月勤労統計調査 特別調査(2026（令和８）年)
+                                </a>
+                            </span>
+                        </li>
+                                        <li class="stat-list-row">
+                            <span class="stat-announce-keisaiday">
+                                2027-01月下旬                                                            </span>
+                            <span class="stat-announce-kikan">農林水産省</span>
+                            <span class="stat-announce-comment" data-toukei_cd="00500215" data-kensakuKouhyou_date="202701210000">
+                                <a tabindex="15" href="./release-calendar/detail/00500215/202701210000" target="_blank">
+                                    作物統計 速報(作況調査（果樹）,作況調査（工芸農作物）)
+                                </a>
+                            </span>
+                        </li>
+                                        <li class="stat-list-row">
+                            <span class="stat-announce-keisaiday">
+                                2027-01月下旬                                                            </span>
+                            <span class="stat-announce-kikan">農林水産省</span>
+                            <span class="stat-announce-comment" data-toukei_cd="00500217" data-kensakuKouhyou_date="202701210000">
+                                <a tabindex="15" href="./release-calendar/detail/00500217/202701210000" target="_blank">
+                                    木材統計調査 速報（月別結果）(合板統計,製材統計)
+                                </a>
+                            </span>
+                        </li>
+                                        <li class="stat-list-row">
+                            <span class="stat-announce-keisaiday">
+                                2027-01月下旬                                                            </span>
+                            <span class="stat-announce-kikan">農林水産省</span>
+                            <span class="stat-announce-comment" data-toukei_cd="00500304" data-kensakuKouhyou_date="202701210000">
+                                <a tabindex="15" href="./release-calendar/detail/00500304/202701210000" target="_blank">
+                                    油糧生産実績調査 速報（月別結果）(油糧生産実績 令和８年12月分)
+                                </a>
+                            </span>
+                        </li>
+                                        <li class="stat-list-row">
+                            <span class="stat-announce-keisaiday">
+                                2027-01-22                                08:30                            </span>
+                            <span class="stat-announce-kikan">総務省</span>
+                            <span class="stat-announce-comment" data-toukei_cd="00200546" data-kensakuKouhyou_date="202701220830">
+                                <a tabindex="15" href="./release-calendar/detail/00200546/202701220830" target="_blank">
+                                    サービス産業動態統計調査 2026年11月分(速報)
+                                </a>
+                            </span>
+                        </li>
+                                        <li class="stat-list-row">
+                            <span class="stat-announce-keisaiday">
+                                2027-01-22                                08:30                            </span>
+                            <span class="stat-announce-kikan">総務省</span>
+                            <span class="stat-announce-comment" data-toukei_cd="00200546" data-kensakuKouhyou_date="202701220830">
+                                <a tabindex="15" href="./release-calendar/detail/00200546/202701220830" target="_blank">
+                                    サービス産業動態統計調査 2026年8月分(確報)
+                                </a>
+                            </span>
+                        </li>
+                                        <li class="stat-list-row">
+                            <span class="stat-announce-keisaiday">
+                                2027-01-22                                08:30                            </span>
+                            <span class="stat-announce-kikan">総務省</span>
+                            <span class="stat-announce-comment" data-toukei_cd="00200571" data-kensakuKouhyou_date="202701220830">
+                                <a tabindex="15" href="./release-calendar/detail/00200571/202701220830" target="_blank">
+                                    小売物価統計調査 【動向編】主要品目の都市別小売価格（都道府県庁所在市及び人口15万以上の市）(2026年12月分)
+                                </a>
+                            </span>
+                        </li>
+                                        <li class="stat-list-row">
+                            <span class="stat-announce-keisaiday">
+                                2027-01-22                                08:30                            </span>
+                            <span class="stat-announce-kikan">総務省</span>
+                            <span class="stat-announce-comment" data-toukei_cd="00200573" data-kensakuKouhyou_date="202701220830">
+                                <a tabindex="15" href="./release-calendar/detail/00200573/202701220830" target="_blank">
+                                    消費者物価指数 全国(2026年12月分,2026年平均)
+                                </a>
+                            </span>
+                        </li>
+                                        <li class="stat-list-row">
+                            <span class="stat-announce-keisaiday">
+                                2027-01-22                                08:30                            </span>
+                            <span class="stat-announce-kikan">厚生労働省</span>
+                            <span class="stat-announce-comment" data-toukei_cd="00450071" data-kensakuKouhyou_date="202701220830">
+                                <a tabindex="15" href="./release-calendar/detail/00450071/202701220830" target="_blank">
+                                    毎月勤労統計調査 全国調査(2026（令和８）年 11月分 確報)
+                                </a>
+                            </span>
+                        </li>
+                                        <li class="stat-list-row">
+                            <span class="stat-announce-keisaiday">
+                                2027-01-22                                14:00                            </span>
+                            <span class="stat-announce-kikan">総務省</span>
+                            <span class="stat-announce-comment" data-toukei_cd="00200561" data-kensakuKouhyou_date="202701221400">
+                                <a tabindex="15" href="./release-calendar/detail/00200561/202701221400" target="_blank">
+                                    家計調査 貯蓄・負債編 (2026年7～9月期 二人以上の世帯)
+                                </a>
+                            </span>
+                        </li>
                 
             </ul>
             
@@ -3115,8 +2905,8 @@ window.addEventListener('DOMContentLoaded', function () {
                                                                                                                                             <option value=8>8月</option>
                                                                                                                                             <option value=9>9月</option>
                                                                                                                                             <option value=10>10月</option>
-                                                                                                                                                                                                                        <option value=11 selected=&#039;selected&#039;>11月</option>
-                                                                                                                                            <option value=12>12月</option>
+                                                                                                                                            <option value=11>11月</option>
+                                                                                                                                                                                                                        <option value=12 selected=&#039;selected&#039;>12月</option>
                                                             </select>
                             <select name="startDay" class="stat-piker-day-start js-piker-day-start" data-alias="dp_day1" id="stat-piker-date-start" tabindex="9">
                                 <option value="">----</option>
@@ -3124,7 +2914,7 @@ window.addEventListener('DOMContentLoaded', function () {
                                                                                                                                             <option value=2>2日</option>
                                                                                                                                             <option value=3>3日</option>
                                                                                                                                             <option value=4>4日</option>
-                                                                                                                                            <option value=5>5日</option>
+                                                                                                                                                                                                                        <option value=5 selected=&#039;selected&#039;>5日</option>
                                                                                                                                             <option value=6>6日</option>
                                                                                                                                             <option value=7>7日</option>
                                                                                                                                             <option value=8>8日</option>
@@ -3147,7 +2937,7 @@ window.addEventListener('DOMContentLoaded', function () {
                                                                                                                                             <option value=25>25日</option>
                                                                                                                                             <option value=26>26日</option>
                                                                                                                                             <option value=27>27日</option>
-                                                                                                                                                                                                                        <option value=28 selected=&#039;selected&#039;>28日</option>
+                                                                                                                                            <option value=28>28日</option>
                                                                                                                                             <option value=29>29日</option>
                                                                                                                                             <option value=30>30日</option>
                                                                                                                                             <option value=31>31日</option>
@@ -3208,14 +2998,14 @@ window.addEventListener('DOMContentLoaded', function () {
                                                                                                                                             <option value=14>14日</option>
                                                                                                                                             <option value=15>15日</option>
                                                                                                                                             <option value=16>16日</option>
-                                                                                                                                                                                                                        <option value=17 selected=&#039;selected&#039;>17日</option>
+                                                                                                                                            <option value=17>17日</option>
                                                                                                                                             <option value=18>18日</option>
                                                                                                                                             <option value=19>19日</option>
                                                                                                                                             <option value=20>20日</option>
                                                                                                                                             <option value=21>21日</option>
                                                                                                                                             <option value=22>22日</option>
                                                                                                                                             <option value=23>23日</option>
-                                                                                                                                            <option value=24>24日</option>
+                                                                                                                                                                                                                        <option value=24 selected=&#039;selected&#039;>24日</option>
                                                                                                                                             <option value=25>25日</option>
                                                                                                                                             <option value=26>26日</option>
                                                                                                                                             <option value=27>27日</option>
@@ -5341,7 +5131,7 @@ window.addEventListener('DOMContentLoaded', function () {
   </div>
 
     
-    <script type="application/json" data-drupal-selector="drupal-settings-json">{"path":{"baseUrl":"\/","pathPrefix":"","currentPath":"release-calendar","currentPathIsAdmin":false,"isFront":false,"currentLanguage":"ja","currentQuery":{"endDay":"17","endMonth":"1","endYear":"2027","page":"1","startDay":"28","startMonth":"11","startYear":"2026"}},"pluralDelimiter":"\u0003","suppressDeprecationErrors":true,"matomo":{"disableCookies":false,"trackColorbox":false,"trackMailto":true},"bootstrap":{"forms_has_error_value_toggle":1,"modal_animation":1,"modal_backdrop":"true","modal_focus_input":1,"modal_keyboard":1,"modal_select_text":1,"modal_show":1,"modal_size":"","popover_enabled":1,"popover_animation":1,"popover_auto_close":1,"popover_container":"body","popover_content":"","popover_delay":"0","popover_html":0,"popover_placement":"right","popover_selector":"","popover_title":"","popover_trigger":"click"},"user":{"uid":0,"permissionsHash":"1536d9d4247482a79691617aa14f3fc22d9a8087226025a949cd59b71f61d614"}}</script>
+    <script type="application/json" data-drupal-selector="drupal-settings-json">{"path":{"baseUrl":"\/","pathPrefix":"","currentPath":"release-calendar","currentPathIsAdmin":false,"isFront":false,"currentLanguage":"ja","currentQuery":{"endDay":"24","endMonth":"1","endYear":"2027","page":"1","startDay":"5","startMonth":"12","startYear":"2026"}},"pluralDelimiter":"\u0003","suppressDeprecationErrors":true,"matomo":{"disableCookies":false,"trackColorbox":false,"trackMailto":true},"bootstrap":{"forms_has_error_value_toggle":1,"modal_animation":1,"modal_backdrop":"true","modal_focus_input":1,"modal_keyboard":1,"modal_select_text":1,"modal_show":1,"modal_size":"","popover_enabled":1,"popover_animation":1,"popover_auto_close":1,"popover_container":"body","popover_content":"","popover_delay":"0","popover_html":0,"popover_placement":"right","popover_selector":"","popover_title":"","popover_trigger":"click"},"user":{"uid":0,"permissionsHash":"1536d9d4247482a79691617aa14f3fc22d9a8087226025a949cd59b71f61d614"}}</script>
 <script src="/core/assets/vendor/underscore/underscore-min.js?v=1.13.8"></script>
 <script src="/sites/default/files/languages/ja_aT0DThoJCkaLHQSeMpSdaRwuESs0RiaWKaObbv1TNmQ.js?tmwpp8"></script>
 <script src="/core/misc/drupalSettingsLoader.js?v=10.6.19"></script>
