@@ -1,12 +1,12 @@
 name: Econ Vitals Japan fetch
 
 # Downloads the raw files for the Econ Vitals Japan dashboard from the official
-# sources and commits them to data/. The Claude scheduled task (Saturdays 11:23 JST)
-# pulls this repo, builds the datasets and publishes them to the dashboard.
+# sources and commits them to data/ every morning. theimbalance.net's deploy (daily,
+# 13:17 JST) clones this repo and builds the Japan vitals page from it.
 
 on:
   schedule:
-    - cron: '7 1 * * 6'        # Saturdays 10:07 JST (01:07 UTC)
+    - cron: '7 1 * * *'        # every day 10:07 JST (01:07 UTC), after the 08:30-08:50 JST releases
   workflow_dispatch:            # "Run workflow" button on the Actions tab
   push:
     branches: [main]
@@ -52,7 +52,7 @@ jobs:
         run: |
           python3 - "${{ steps.fetch.outputs.today }}" <<'PY'
           # A source that returned nothing keeps last week's files (marked stale) so one
-          # outage doesn't freeze the whole dashboard. Data is replaced only if every
+          # outage doesn't freeze the whole page. Data is replaced only if every
           # source is either fresh or has a previous copy to fall back on.
           import hashlib, json, os, shutil, sys, datetime
           today = sys.argv[1]
