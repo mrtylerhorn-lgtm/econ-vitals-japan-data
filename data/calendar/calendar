@@ -90,7 +90,7 @@
   
     
 
-      <ul class="links"><li hreflang="en" data-drupal-link-query="{&quot;endDay&quot;:&quot;24&quot;,&quot;endMonth&quot;:&quot;1&quot;,&quot;endYear&quot;:&quot;2027&quot;,&quot;page&quot;:&quot;1&quot;,&quot;startDay&quot;:&quot;5&quot;,&quot;startMonth&quot;:&quot;12&quot;,&quot;startYear&quot;:&quot;2026&quot;}" data-drupal-link-system-path="release-calendar" class="en"><a href="/en/release-calendar?endDay=24&amp;endMonth=1&amp;endYear=2027&amp;page=1&amp;startDay=5&amp;startMonth=12&amp;startYear=2026" class="language-link" hreflang="en" data-drupal-link-query="{&quot;endDay&quot;:&quot;24&quot;,&quot;endMonth&quot;:&quot;1&quot;,&quot;endYear&quot;:&quot;2027&quot;,&quot;page&quot;:&quot;1&quot;,&quot;startDay&quot;:&quot;5&quot;,&quot;startMonth&quot;:&quot;12&quot;,&quot;startYear&quot;:&quot;2026&quot;}" data-drupal-link-system-path="release-calendar">English</a></li><li hreflang="ja" data-drupal-link-query="{&quot;endDay&quot;:&quot;24&quot;,&quot;endMonth&quot;:&quot;1&quot;,&quot;endYear&quot;:&quot;2027&quot;,&quot;page&quot;:&quot;1&quot;,&quot;startDay&quot;:&quot;5&quot;,&quot;startMonth&quot;:&quot;12&quot;,&quot;startYear&quot;:&quot;2026&quot;}" data-drupal-link-system-path="release-calendar" class="ja is-active" aria-current="page"><a href="/release-calendar?endDay=24&amp;endMonth=1&amp;endYear=2027&amp;page=1&amp;startDay=5&amp;startMonth=12&amp;startYear=2026" class="language-link is-active" hreflang="ja" data-drupal-link-query="{&quot;endDay&quot;:&quot;24&quot;,&quot;endMonth&quot;:&quot;1&quot;,&quot;endYear&quot;:&quot;2027&quot;,&quot;page&quot;:&quot;1&quot;,&quot;startDay&quot;:&quot;5&quot;,&quot;startMonth&quot;:&quot;12&quot;,&quot;startYear&quot;:&quot;2026&quot;}" data-drupal-link-system-path="release-calendar" aria-current="page">Japanese</a></li></ul>
+      <ul class="links"><li hreflang="en" data-drupal-link-query="{&quot;endDay&quot;:&quot;26&quot;,&quot;endMonth&quot;:&quot;1&quot;,&quot;endYear&quot;:&quot;2027&quot;,&quot;page&quot;:&quot;1&quot;,&quot;startDay&quot;:&quot;7&quot;,&quot;startMonth&quot;:&quot;12&quot;,&quot;startYear&quot;:&quot;2026&quot;}" data-drupal-link-system-path="release-calendar" class="en"><a href="/en/release-calendar?endDay=26&amp;endMonth=1&amp;endYear=2027&amp;page=1&amp;startDay=7&amp;startMonth=12&amp;startYear=2026" class="language-link" hreflang="en" data-drupal-link-query="{&quot;endDay&quot;:&quot;26&quot;,&quot;endMonth&quot;:&quot;1&quot;,&quot;endYear&quot;:&quot;2027&quot;,&quot;page&quot;:&quot;1&quot;,&quot;startDay&quot;:&quot;7&quot;,&quot;startMonth&quot;:&quot;12&quot;,&quot;startYear&quot;:&quot;2026&quot;}" data-drupal-link-system-path="release-calendar">English</a></li><li hreflang="ja" data-drupal-link-query="{&quot;endDay&quot;:&quot;26&quot;,&quot;endMonth&quot;:&quot;1&quot;,&quot;endYear&quot;:&quot;2027&quot;,&quot;page&quot;:&quot;1&quot;,&quot;startDay&quot;:&quot;7&quot;,&quot;startMonth&quot;:&quot;12&quot;,&quot;startYear&quot;:&quot;2026&quot;}" data-drupal-link-system-path="release-calendar" class="ja is-active" aria-current="page"><a href="/release-calendar?endDay=26&amp;endMonth=1&amp;endYear=2027&amp;page=1&amp;startDay=7&amp;startMonth=12&amp;startYear=2026" class="language-link is-active" hreflang="ja" data-drupal-link-query="{&quot;endDay&quot;:&quot;26&quot;,&quot;endMonth&quot;:&quot;1&quot;,&quot;endYear&quot;:&quot;2027&quot;,&quot;page&quot;:&quot;1&quot;,&quot;startDay&quot;:&quot;7&quot;,&quot;startMonth&quot;:&quot;12&quot;,&quot;startYear&quot;:&quot;2026&quot;}" data-drupal-link-system-path="release-calendar" aria-current="page">Japanese</a></li></ul>
   </section>
 
 <section id="block-hetsutayoushangnahikeshiyon" class="block block-block-content block-block-content629e3678-b163-406c-9fa2-ffcc11eb4a7d header_nav clearfix">
@@ -1132,7 +1132,7 @@ window.addEventListener('DOMContentLoaded', function () {
 
     var defaltYear = '2026';
     var defaltMonth = '12';
-    var defaltDay = '5';
+    var defaltDay = '7';
     var enddefaltYear = '2026';
     var enddefaltMonth = '12';
     var enddefaltDay = '31';
@@ -2571,6 +2571,16 @@ window.addEventListener('DOMContentLoaded', function () {
                                 </a>
                             </span>
                         </li>
+                                        <li class="stat-list-row">
+                            <span class="stat-announce-keisaiday">
+                                2027-01-25                                14:00                            </span>
+                            <span class="stat-announce-kikan">内閣府</span>
+                            <span class="stat-announce-comment" data-toukei_cd="00100406" data-kensakuKouhyou_date="202701251400">
+                                <a tabindex="15" href="./release-calendar/detail/00100406/202701251400" target="_blank">
+                                    景気動向指数 令和8年(11月分 速報からの改訂状況)
+                                </a>
+                            </span>
+                        </li>
                 
             </ul>
             
@@ -2914,9 +2924,9 @@ window.addEventListener('DOMContentLoaded', function () {
                                                                                                                                             <option value=2>2日</option>
                                                                                                                                             <option value=3>3日</option>
                                                                                                                                             <option value=4>4日</option>
-                                                                                                                                                                                                                        <option value=5 selected=&#039;selected&#039;>5日</option>
+                                                                                                                                            <option value=5>5日</option>
                                                                                                                                             <option value=6>6日</option>
-                                                                                                                                            <option value=7>7日</option>
+                                                                                                                                                                                                                        <option value=7 selected=&#039;selected&#039;>7日</option>
                                                                                                                                             <option value=8>8日</option>
                                                                                                                                             <option value=9>9日</option>
                                                                                                                                             <option value=10>10日</option>
@@ -3005,9 +3015,9 @@ window.addEventListener('DOMContentLoaded', function () {
                                                                                                                                             <option value=21>21日</option>
                                                                                                                                             <option value=22>22日</option>
                                                                                                                                             <option value=23>23日</option>
-                                                                                                                                                                                                                        <option value=24 selected=&#039;selected&#039;>24日</option>
+                                                                                                                                            <option value=24>24日</option>
                                                                                                                                             <option value=25>25日</option>
-                                                                                                                                            <option value=26>26日</option>
+                                                                                                                                                                                                                        <option value=26 selected=&#039;selected&#039;>26日</option>
                                                                                                                                             <option value=27>27日</option>
                                                                                                                                             <option value=28>28日</option>
                                                                                                                                             <option value=29>29日</option>
@@ -5131,7 +5141,7 @@ window.addEventListener('DOMContentLoaded', function () {
   </div>
 
     
-    <script type="application/json" data-drupal-selector="drupal-settings-json">{"path":{"baseUrl":"\/","pathPrefix":"","currentPath":"release-calendar","currentPathIsAdmin":false,"isFront":false,"currentLanguage":"ja","currentQuery":{"endDay":"24","endMonth":"1","endYear":"2027","page":"1","startDay":"5","startMonth":"12","startYear":"2026"}},"pluralDelimiter":"\u0003","suppressDeprecationErrors":true,"matomo":{"disableCookies":false,"trackColorbox":false,"trackMailto":true},"bootstrap":{"forms_has_error_value_toggle":1,"modal_animation":1,"modal_backdrop":"true","modal_focus_input":1,"modal_keyboard":1,"modal_select_text":1,"modal_show":1,"modal_size":"","popover_enabled":1,"popover_animation":1,"popover_auto_close":1,"popover_container":"body","popover_content":"","popover_delay":"0","popover_html":0,"popover_placement":"right","popover_selector":"","popover_title":"","popover_trigger":"click"},"user":{"uid":0,"permissionsHash":"1536d9d4247482a79691617aa14f3fc22d9a8087226025a949cd59b71f61d614"}}</script>
+    <script type="application/json" data-drupal-selector="drupal-settings-json">{"path":{"baseUrl":"\/","pathPrefix":"","currentPath":"release-calendar","currentPathIsAdmin":false,"isFront":false,"currentLanguage":"ja","currentQuery":{"endDay":"26","endMonth":"1","endYear":"2027","page":"1","startDay":"7","startMonth":"12","startYear":"2026"}},"pluralDelimiter":"\u0003","suppressDeprecationErrors":true,"matomo":{"disableCookies":false,"trackColorbox":false,"trackMailto":true},"bootstrap":{"forms_has_error_value_toggle":1,"modal_animation":1,"modal_backdrop":"true","modal_focus_input":1,"modal_keyboard":1,"modal_select_text":1,"modal_show":1,"modal_size":"","popover_enabled":1,"popover_animation":1,"popover_auto_close":1,"popover_container":"body","popover_content":"","popover_delay":"0","popover_html":0,"popover_placement":"right","popover_selector":"","popover_title":"","popover_trigger":"click"},"user":{"uid":0,"permissionsHash":"1536d9d4247482a79691617aa14f3fc22d9a8087226025a949cd59b71f61d614"}}</script>
 <script src="/core/assets/vendor/underscore/underscore-min.js?v=1.13.8"></script>
 <script src="/sites/default/files/languages/ja_aT0DThoJCkaLHQSeMpSdaRwuESs0RiaWKaObbv1TNmQ.js?tmwpp8"></script>
 <script src="/core/misc/drupalSettingsLoader.js?v=10.6.19"></script>
