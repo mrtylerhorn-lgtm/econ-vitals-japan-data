@@ -1,6 +1,6 @@
 {
- "run_date_jst": "2026-12-07",
- "finished_utc": "2026-12-07T12:10:07+00:00",
+ "run_date_jst": "2026-12-08",
+ "finished_utc": "2026-12-08T11:51:15+00:00",
  "ok": true,
  "data_replaced": true,
  "stale_sources": [],
@@ -15,11 +15,7 @@
   },
   "esri": {
    "ok": 3,
-   "missing": [
-    "gaku-jk2632.csv@qe263_2:404",
-    "gaku-mk2632.csv@qe263_2:404",
-    "kshotoku-q2632.csv@qe263_2:404"
-   ]
+   "missing": []
   },
   "statjp": {
    "ok": 2,
