@@ -33,31 +33,31 @@
 <meta name="twitter:description" content="各府省の統計調査の公表予定を日付別、府省別に表示します。公表予定は指定条件に合った情報だけを表示することができます。また、新着情報配信サービスを利用することで指定した統計の公表予定を受信することができます。" />
 
     <title>公表予定一覧 | 政府統計の総合窓口</title>
-    <link rel="stylesheet" media="all" href="/core/modules/system/css/components/align.module.css?tpsdgh" />
-<link rel="stylesheet" media="all" href="/core/modules/system/css/components/fieldgroup.module.css?tpsdgh" />
-<link rel="stylesheet" media="all" href="/core/modules/system/css/components/container-inline.module.css?tpsdgh" />
-<link rel="stylesheet" media="all" href="/core/modules/system/css/components/clearfix.module.css?tpsdgh" />
-<link rel="stylesheet" media="all" href="/core/modules/system/css/components/details.module.css?tpsdgh" />
-<link rel="stylesheet" media="all" href="/core/modules/system/css/components/hidden.module.css?tpsdgh" />
-<link rel="stylesheet" media="all" href="/core/modules/system/css/components/item-list.module.css?tpsdgh" />
-<link rel="stylesheet" media="all" href="/core/modules/system/css/components/js.module.css?tpsdgh" />
-<link rel="stylesheet" media="all" href="/core/modules/system/css/components/nowrap.module.css?tpsdgh" />
-<link rel="stylesheet" media="all" href="/core/modules/system/css/components/position-container.module.css?tpsdgh" />
-<link rel="stylesheet" media="all" href="/core/modules/system/css/components/reset-appearance.module.css?tpsdgh" />
-<link rel="stylesheet" media="all" href="/core/modules/system/css/components/resize.module.css?tpsdgh" />
-<link rel="stylesheet" media="all" href="/core/modules/system/css/components/system-status-counter.css?tpsdgh" />
-<link rel="stylesheet" media="all" href="/core/modules/system/css/components/system-status-report-counters.css?tpsdgh" />
-<link rel="stylesheet" media="all" href="/core/modules/system/css/components/system-status-report-general-info.css?tpsdgh" />
-<link rel="stylesheet" media="all" href="/core/modules/system/css/components/tablesort.module.css?tpsdgh" />
-<link rel="stylesheet" media="all" href="/themes/custom/estat/bootstrap/css/bootstrap.min.css?tpsdgh" />
-<link rel="stylesheet" media="all" href="/themes/custom/estat/css/3.3.7/overrides.min.css?tpsdgh" />
-<link rel="stylesheet" media="all" href="/themes/custom/estat/css/custom_style.css?tpsdgh" />
+    <link rel="stylesheet" media="all" href="/core/modules/system/css/components/align.module.css?tpu8cr" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/fieldgroup.module.css?tpu8cr" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/container-inline.module.css?tpu8cr" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/clearfix.module.css?tpu8cr" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/details.module.css?tpu8cr" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/hidden.module.css?tpu8cr" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/item-list.module.css?tpu8cr" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/js.module.css?tpu8cr" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/nowrap.module.css?tpu8cr" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/position-container.module.css?tpu8cr" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/reset-appearance.module.css?tpu8cr" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/resize.module.css?tpu8cr" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/system-status-counter.css?tpu8cr" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/system-status-report-counters.css?tpu8cr" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/system-status-report-general-info.css?tpu8cr" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/tablesort.module.css?tpu8cr" />
+<link rel="stylesheet" media="all" href="/themes/custom/estat/bootstrap/css/bootstrap.min.css?tpu8cr" />
+<link rel="stylesheet" media="all" href="/themes/custom/estat/css/3.3.7/overrides.min.css?tpu8cr" />
+<link rel="stylesheet" media="all" href="/themes/custom/estat/css/custom_style.css?tpu8cr" />
 
     <script src="/core/assets/vendor/jquery/jquery.min.js?v=3.7.1"></script>
 <script src="/core/assets/vendor/once/once.min.js?v=1.0.1"></script>
 <script src="/themes/custom/estat/js/jquery.matchHeight-min.js?v=0.7.2"></script>
 <script src="/themes/custom/estat/js/slick.min.js?v=1.6.0"></script>
-<script src="/themes/custom/estat/bootstrap/js/bootstrap.min.js?tpsdgh"></script>
+<script src="/themes/custom/estat/bootstrap/js/bootstrap.min.js?tpu8cr"></script>
 
   </head>
   <body class="path-release-calendar has-glyphicons">
@@ -90,7 +90,7 @@
   
     
 
-      <ul class="links"><li hreflang="en" data-drupal-link-query="{&quot;endDay&quot;:&quot;30&quot;,&quot;endMonth&quot;:&quot;1&quot;,&quot;endYear&quot;:&quot;2027&quot;,&quot;page&quot;:&quot;1&quot;,&quot;startDay&quot;:&quot;11&quot;,&quot;startMonth&quot;:&quot;12&quot;,&quot;startYear&quot;:&quot;2026&quot;}" data-drupal-link-system-path="release-calendar" class="en"><a href="/en/release-calendar?endDay=30&amp;endMonth=1&amp;endYear=2027&amp;page=1&amp;startDay=11&amp;startMonth=12&amp;startYear=2026" class="language-link" hreflang="en" data-drupal-link-query="{&quot;endDay&quot;:&quot;30&quot;,&quot;endMonth&quot;:&quot;1&quot;,&quot;endYear&quot;:&quot;2027&quot;,&quot;page&quot;:&quot;1&quot;,&quot;startDay&quot;:&quot;11&quot;,&quot;startMonth&quot;:&quot;12&quot;,&quot;startYear&quot;:&quot;2026&quot;}" data-drupal-link-system-path="release-calendar">English</a></li><li hreflang="ja" data-drupal-link-query="{&quot;endDay&quot;:&quot;30&quot;,&quot;endMonth&quot;:&quot;1&quot;,&quot;endYear&quot;:&quot;2027&quot;,&quot;page&quot;:&quot;1&quot;,&quot;startDay&quot;:&quot;11&quot;,&quot;startMonth&quot;:&quot;12&quot;,&quot;startYear&quot;:&quot;2026&quot;}" data-drupal-link-system-path="release-calendar" class="ja is-active" aria-current="page"><a href="/release-calendar?endDay=30&amp;endMonth=1&amp;endYear=2027&amp;page=1&amp;startDay=11&amp;startMonth=12&amp;startYear=2026" class="language-link is-active" hreflang="ja" data-drupal-link-query="{&quot;endDay&quot;:&quot;30&quot;,&quot;endMonth&quot;:&quot;1&quot;,&quot;endYear&quot;:&quot;2027&quot;,&quot;page&quot;:&quot;1&quot;,&quot;startDay&quot;:&quot;11&quot;,&quot;startMonth&quot;:&quot;12&quot;,&quot;startYear&quot;:&quot;2026&quot;}" data-drupal-link-system-path="release-calendar" aria-current="page">Japanese</a></li></ul>
+      <ul class="links"><li hreflang="en" data-drupal-link-query="{&quot;endDay&quot;:&quot;31&quot;,&quot;endMonth&quot;:&quot;1&quot;,&quot;endYear&quot;:&quot;2027&quot;,&quot;page&quot;:&quot;1&quot;,&quot;startDay&quot;:&quot;12&quot;,&quot;startMonth&quot;:&quot;12&quot;,&quot;startYear&quot;:&quot;2026&quot;}" data-drupal-link-system-path="release-calendar" class="en"><a href="/en/release-calendar?endDay=31&amp;endMonth=1&amp;endYear=2027&amp;page=1&amp;startDay=12&amp;startMonth=12&amp;startYear=2026" class="language-link" hreflang="en" data-drupal-link-query="{&quot;endDay&quot;:&quot;31&quot;,&quot;endMonth&quot;:&quot;1&quot;,&quot;endYear&quot;:&quot;2027&quot;,&quot;page&quot;:&quot;1&quot;,&quot;startDay&quot;:&quot;12&quot;,&quot;startMonth&quot;:&quot;12&quot;,&quot;startYear&quot;:&quot;2026&quot;}" data-drupal-link-system-path="release-calendar">English</a></li><li hreflang="ja" data-drupal-link-query="{&quot;endDay&quot;:&quot;31&quot;,&quot;endMonth&quot;:&quot;1&quot;,&quot;endYear&quot;:&quot;2027&quot;,&quot;page&quot;:&quot;1&quot;,&quot;startDay&quot;:&quot;12&quot;,&quot;startMonth&quot;:&quot;12&quot;,&quot;startYear&quot;:&quot;2026&quot;}" data-drupal-link-system-path="release-calendar" class="ja is-active" aria-current="page"><a href="/release-calendar?endDay=31&amp;endMonth=1&amp;endYear=2027&amp;page=1&amp;startDay=12&amp;startMonth=12&amp;startYear=2026" class="language-link is-active" hreflang="ja" data-drupal-link-query="{&quot;endDay&quot;:&quot;31&quot;,&quot;endMonth&quot;:&quot;1&quot;,&quot;endYear&quot;:&quot;2027&quot;,&quot;page&quot;:&quot;1&quot;,&quot;startDay&quot;:&quot;12&quot;,&quot;startMonth&quot;:&quot;12&quot;,&quot;startYear&quot;:&quot;2026&quot;}" data-drupal-link-system-path="release-calendar" aria-current="page">Japanese</a></li></ul>
   </section>
 
 <section id="block-hetsutayoushangnahikeshiyon" class="block block-block-content block-block-content629e3678-b163-406c-9fa2-ffcc11eb4a7d header_nav clearfix">
@@ -1132,7 +1132,7 @@ window.addEventListener('DOMContentLoaded', function () {
 
     var defaltYear = '2026';
     var defaltMonth = '12';
-    var defaltDay = '11';
+    var defaltDay = '12';
     var enddefaltYear = '2026';
     var enddefaltMonth = '12';
     var enddefaltDay = '31';
@@ -1401,56 +1401,6 @@ window.addEventListener('DOMContentLoaded', function () {
             </div>
             <ul class="stat-list-body js-items">
             <p style="margin:0;"></p>
-                                        <li class="stat-list-row">
-                            <span class="stat-announce-keisaiday">
-                                2026-12月中旬                                                            </span>
-                            <span class="stat-announce-kikan">警察庁</span>
-                            <span class="stat-announce-comment" data-toukei_cd="00130002" data-kensakuKouhyou_date="202612110000">
-                                <a tabindex="15" href="./release-calendar/detail/00130002/202612110000" target="_blank">
-                                    道路の交通に関する統計 交通事故統計月報(令和８年11月末)
-                                </a>
-                            </span>
-                        </li>
-                                        <li class="stat-list-row">
-                            <span class="stat-announce-keisaiday">
-                                2026-12月中旬                                                            </span>
-                            <span class="stat-announce-kikan">国土交通省</span>
-                            <span class="stat-announce-comment" data-toukei_cd="00600260" data-kensakuKouhyou_date="202612110000">
-                                <a tabindex="15" href="./release-calendar/detail/00600260/202612110000" target="_blank">
-                                    建設総合統計 令和8年10月分
-                                </a>
-                            </span>
-                        </li>
-                                        <li class="stat-list-row">
-                            <span class="stat-announce-keisaiday">
-                                2026-12-11                                                            </span>
-                            <span class="stat-announce-kikan">法務省</span>
-                            <span class="stat-announce-comment" data-toukei_cd="00250012" data-kensakuKouhyou_date="202612110000">
-                                <a tabindex="15" href="./release-calendar/detail/00250012/202612110000" target="_blank">
-                                    在留外国人統計（旧登録外国人統計） 在留外国人統計(令和8年6月末)
-                                </a>
-                            </span>
-                        </li>
-                                        <li class="stat-list-row">
-                            <span class="stat-announce-keisaiday">
-                                2026-12-11                                15:00                            </span>
-                            <span class="stat-announce-kikan">農林水産省</span>
-                            <span class="stat-announce-comment" data-toukei_cd="00500228" data-kensakuKouhyou_date="202612111500">
-                                <a tabindex="15" href="./release-calendar/detail/00500228/202612111500" target="_blank">
-                                    水産物流通調査 令和７年産地水産物用途別出荷量調査結果
-                                </a>
-                            </span>
-                        </li>
-                                        <li class="stat-list-row">
-                            <span class="stat-announce-keisaiday">
-                                2026-12-11                                16:00                            </span>
-                            <span class="stat-announce-kikan">農林水産省</span>
-                            <span class="stat-announce-comment" data-toukei_cd="00500215" data-kensakuKouhyou_date="202612111600">
-                                <a tabindex="15" href="./release-calendar/detail/00500215/202612111600" target="_blank">
-                                    作物統計 速報(作況調査（水陸稲） 作物統計調査 令和８年産水陸稲の収穫量)
-                                </a>
-                            </span>
-                        </li>
                                         <li class="stat-list-row">
                             <span class="stat-announce-keisaiday">
                                 2026-12-14                                13:30                            </span>
@@ -2701,6 +2651,116 @@ window.addEventListener('DOMContentLoaded', function () {
                                 </a>
                             </span>
                         </li>
+                                        <li class="stat-list-row">
+                            <span class="stat-announce-keisaiday">
+                                2027-01月末                                                            </span>
+                            <span class="stat-announce-kikan">内閣府</span>
+                            <span class="stat-announce-comment" data-toukei_cd="00100407" data-kensakuKouhyou_date="202701310000">
+                                <a tabindex="15" href="./release-calendar/detail/00100407/202701310000" target="_blank">
+                                    民間非営利団体実態調査 令和7年度調査結果
+                                </a>
+                            </span>
+                        </li>
+                                        <li class="stat-list-row">
+                            <span class="stat-announce-keisaiday">
+                                2027-01月末                                                            </span>
+                            <span class="stat-announce-kikan">内閣府</span>
+                            <span class="stat-announce-comment" data-toukei_cd="00100408" data-kensakuKouhyou_date="202701310000">
+                                <a tabindex="15" href="./release-calendar/detail/00100408/202701310000" target="_blank">
+                                    地方公共団体消費状況等調査 2026年9月末時点現計予算額及び2026年4-6月期収入・支出済額調査結果
+                                </a>
+                            </span>
+                        </li>
+                                        <li class="stat-list-row">
+                            <span class="stat-announce-keisaiday">
+                                2027-01月末                                                            </span>
+                            <span class="stat-announce-kikan">法務省</span>
+                            <span class="stat-announce-comment" data-toukei_cd="00250001" data-kensakuKouhyou_date="202701310000">
+                                <a tabindex="15" href="./release-calendar/detail/00250001/202701310000" target="_blank">
+                                    訟務事件統計 月報(令和8年11月)
+                                </a>
+                            </span>
+                        </li>
+                                        <li class="stat-list-row">
+                            <span class="stat-announce-keisaiday">
+                                2027-01月末                                                            </span>
+                            <span class="stat-announce-kikan">法務省</span>
+                            <span class="stat-announce-comment" data-toukei_cd="00250002" data-kensakuKouhyou_date="202701310000">
+                                <a tabindex="15" href="./release-calendar/detail/00250002/202701310000" target="_blank">
+                                    登記統計 月報(令和8年11月 商業・法人,総括・不動産・その他)
+                                </a>
+                            </span>
+                        </li>
+                                        <li class="stat-list-row">
+                            <span class="stat-announce-keisaiday">
+                                2027-01月末                                                            </span>
+                            <span class="stat-announce-kikan">法務省</span>
+                            <span class="stat-announce-comment" data-toukei_cd="00250003" data-kensakuKouhyou_date="202701310000">
+                                <a tabindex="15" href="./release-calendar/detail/00250003/202701310000" target="_blank">
+                                    検察統計調査 月報(令和8年11月)
+                                </a>
+                            </span>
+                        </li>
+                                        <li class="stat-list-row">
+                            <span class="stat-announce-keisaiday">
+                                2027-01月末                                                            </span>
+                            <span class="stat-announce-kikan">法務省</span>
+                            <span class="stat-announce-comment" data-toukei_cd="00250005" data-kensakuKouhyou_date="202701310000">
+                                <a tabindex="15" href="./release-calendar/detail/00250005/202701310000" target="_blank">
+                                    矯正統計調査 月報(令和8年11月)
+                                </a>
+                            </span>
+                        </li>
+                                        <li class="stat-list-row">
+                            <span class="stat-announce-keisaiday">
+                                2027-01月末                                                            </span>
+                            <span class="stat-announce-kikan">法務省</span>
+                            <span class="stat-announce-comment" data-toukei_cd="00250006" data-kensakuKouhyou_date="202701310000">
+                                <a tabindex="15" href="./release-calendar/detail/00250006/202701310000" target="_blank">
+                                    少年矯正統計調査 月報(令和8年11月 少年院,少年鑑別所)
+                                </a>
+                            </span>
+                        </li>
+                                        <li class="stat-list-row">
+                            <span class="stat-announce-keisaiday">
+                                2027-01月末                                                            </span>
+                            <span class="stat-announce-kikan">法務省</span>
+                            <span class="stat-announce-comment" data-toukei_cd="00250007" data-kensakuKouhyou_date="202701310000">
+                                <a tabindex="15" href="./release-calendar/detail/00250007/202701310000" target="_blank">
+                                    保護統計調査 月報(令和8年11月 地方更生保護委員会,保護観察所)
+                                </a>
+                            </span>
+                        </li>
+                                        <li class="stat-list-row">
+                            <span class="stat-announce-keisaiday">
+                                2027-01月末                                                            </span>
+                            <span class="stat-announce-kikan">法務省</span>
+                            <span class="stat-announce-comment" data-toukei_cd="00250010" data-kensakuKouhyou_date="202701310000">
+                                <a tabindex="15" href="./release-calendar/detail/00250010/202701310000" target="_blank">
+                                    人権侵犯事件統計 月報(令和8年11月)
+                                </a>
+                            </span>
+                        </li>
+                                        <li class="stat-list-row">
+                            <span class="stat-announce-keisaiday">
+                                2027-01月末                                                            </span>
+                            <span class="stat-announce-kikan">文部科学省</span>
+                            <span class="stat-announce-comment" data-toukei_cd="00400504" data-kensakuKouhyou_date="202701310000">
+                                <a tabindex="15" href="./release-calendar/detail/00400504/202701310000" target="_blank">
+                                    ポストドクター等の雇用・進路に関する調査 令和６年度ポストドクター等の雇用・進路に関する調査
+                                </a>
+                            </span>
+                        </li>
+                                        <li class="stat-list-row">
+                            <span class="stat-announce-keisaiday">
+                                2027-01月末                                                            </span>
+                            <span class="stat-announce-kikan">資源エネルギー庁</span>
+                            <span class="stat-announce-comment" data-toukei_cd="00551130" data-kensakuKouhyou_date="202701310000">
+                                <a tabindex="15" href="./release-calendar/detail/00551130/202701310000" target="_blank">
+                                    ガス事業生産動態統計調査 令和8年11月分(一般ガス,簡易ガス)
+                                </a>
+                            </span>
+                        </li>
                 
             </ul>
             
@@ -3050,8 +3110,8 @@ window.addEventListener('DOMContentLoaded', function () {
                                                                                                                                             <option value=8>8日</option>
                                                                                                                                             <option value=9>9日</option>
                                                                                                                                             <option value=10>10日</option>
-                                                                                                                                                                                                                        <option value=11 selected=&#039;selected&#039;>11日</option>
-                                                                                                                                            <option value=12>12日</option>
+                                                                                                                                            <option value=11>11日</option>
+                                                                                                                                                                                                                        <option value=12 selected=&#039;selected&#039;>12日</option>
                                                                                                                                             <option value=13>13日</option>
                                                                                                                                             <option value=14>14日</option>
                                                                                                                                             <option value=15>15日</option>
@@ -3141,8 +3201,8 @@ window.addEventListener('DOMContentLoaded', function () {
                                                                                                                                             <option value=27>27日</option>
                                                                                                                                             <option value=28>28日</option>
                                                                                                                                             <option value=29>29日</option>
-                                                                                                                                                                                                                        <option value=30 selected=&#039;selected&#039;>30日</option>
-                                                                                                                                            <option value=31>31日</option>
+                                                                                                                                            <option value=30>30日</option>
+                                                                                                                                                                                                                        <option value=31 selected=&#039;selected&#039;>31日</option>
                                                             </select>
                             <span class="stat-piker-open-start js-piker-open-start">
                                 <i aria-hidden="true" class="fa fa-calendar stat-cursor-pointer" data-alias="an-calender-end" tabindex="10"></i>
@@ -5266,19 +5326,19 @@ window.addEventListener('DOMContentLoaded', function () {
   </div>
 
     
-    <script type="application/json" data-drupal-selector="drupal-settings-json">{"path":{"baseUrl":"\/","pathPrefix":"","currentPath":"release-calendar","currentPathIsAdmin":false,"isFront":false,"currentLanguage":"ja","currentQuery":{"endDay":"30","endMonth":"1","endYear":"2027","page":"1","startDay":"11","startMonth":"12","startYear":"2026"}},"pluralDelimiter":"\u0003","suppressDeprecationErrors":true,"matomo":{"disableCookies":false,"trackColorbox":false,"trackMailto":true},"bootstrap":{"forms_has_error_value_toggle":1,"modal_animation":1,"modal_backdrop":"true","modal_focus_input":1,"modal_keyboard":1,"modal_select_text":1,"modal_show":1,"modal_size":"","popover_enabled":1,"popover_animation":1,"popover_auto_close":1,"popover_container":"body","popover_content":"","popover_delay":"0","popover_html":0,"popover_placement":"right","popover_selector":"","popover_title":"","popover_trigger":"click"},"user":{"uid":0,"permissionsHash":"1536d9d4247482a79691617aa14f3fc22d9a8087226025a949cd59b71f61d614"}}</script>
+    <script type="application/json" data-drupal-selector="drupal-settings-json">{"path":{"baseUrl":"\/","pathPrefix":"","currentPath":"release-calendar","currentPathIsAdmin":false,"isFront":false,"currentLanguage":"ja","currentQuery":{"endDay":"31","endMonth":"1","endYear":"2027","page":"1","startDay":"12","startMonth":"12","startYear":"2026"}},"pluralDelimiter":"\u0003","suppressDeprecationErrors":true,"matomo":{"disableCookies":false,"trackColorbox":false,"trackMailto":true},"bootstrap":{"forms_has_error_value_toggle":1,"modal_animation":1,"modal_backdrop":"true","modal_focus_input":1,"modal_keyboard":1,"modal_select_text":1,"modal_show":1,"modal_size":"","popover_enabled":1,"popover_animation":1,"popover_auto_close":1,"popover_container":"body","popover_content":"","popover_delay":"0","popover_html":0,"popover_placement":"right","popover_selector":"","popover_title":"","popover_trigger":"click"},"user":{"uid":0,"permissionsHash":"1536d9d4247482a79691617aa14f3fc22d9a8087226025a949cd59b71f61d614"}}</script>
 <script src="/core/assets/vendor/underscore/underscore-min.js?v=1.13.8"></script>
-<script src="/sites/default/files/languages/ja_aT0DThoJCkaLHQSeMpSdaRwuESs0RiaWKaObbv1TNmQ.js?tpsdgh"></script>
+<script src="/sites/default/files/languages/ja_aT0DThoJCkaLHQSeMpSdaRwuESs0RiaWKaObbv1TNmQ.js?tpu8cr"></script>
 <script src="/core/misc/drupalSettingsLoader.js?v=10.6.19"></script>
 <script src="/core/misc/drupal.js?v=10.6.19"></script>
 <script src="/core/misc/drupal.init.js?v=10.6.19"></script>
-<script src="/themes/contrib/bootstrap/js/bootstrap-pre-init.js?tpsdgh"></script>
-<script src="/themes/contrib/bootstrap/js/drupal.bootstrap.js?tpsdgh"></script>
-<script src="/themes/contrib/bootstrap/js/attributes.js?tpsdgh"></script>
-<script src="/themes/contrib/bootstrap/js/theme.js?tpsdgh"></script>
-<script src="/themes/contrib/bootstrap/js/popover.js?tpsdgh"></script>
-<script src="/themes/custom/estat/js/custom_script.js?tpsdgh"></script>
-<script src="/modules/contrib/matomo/js/matomo.js?tpsdgh"></script>
+<script src="/themes/contrib/bootstrap/js/bootstrap-pre-init.js?tpu8cr"></script>
+<script src="/themes/contrib/bootstrap/js/drupal.bootstrap.js?tpu8cr"></script>
+<script src="/themes/contrib/bootstrap/js/attributes.js?tpu8cr"></script>
+<script src="/themes/contrib/bootstrap/js/theme.js?tpu8cr"></script>
+<script src="/themes/contrib/bootstrap/js/popover.js?tpu8cr"></script>
+<script src="/themes/custom/estat/js/custom_script.js?tpu8cr"></script>
+<script src="/modules/contrib/matomo/js/matomo.js?tpu8cr"></script>
 
     <p id="page-top" class="tokei-pagetop"><a href="" tabindex="9995" data-role="osv-scroll"><span class="glyphicon glyphicon-chevron-up" aria-hidden="true"></span><span class="sr-only"></span></a></p>
     <div></div>
