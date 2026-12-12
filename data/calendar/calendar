@@ -90,7 +90,7 @@
   
     
 
-      <ul class="links"><li hreflang="en" data-drupal-link-query="{&quot;endDay&quot;:&quot;31&quot;,&quot;endMonth&quot;:&quot;1&quot;,&quot;endYear&quot;:&quot;2027&quot;,&quot;page&quot;:&quot;1&quot;,&quot;startDay&quot;:&quot;12&quot;,&quot;startMonth&quot;:&quot;12&quot;,&quot;startYear&quot;:&quot;2026&quot;}" data-drupal-link-system-path="release-calendar" class="en"><a href="/en/release-calendar?endDay=31&amp;endMonth=1&amp;endYear=2027&amp;page=1&amp;startDay=12&amp;startMonth=12&amp;startYear=2026" class="language-link" hreflang="en" data-drupal-link-query="{&quot;endDay&quot;:&quot;31&quot;,&quot;endMonth&quot;:&quot;1&quot;,&quot;endYear&quot;:&quot;2027&quot;,&quot;page&quot;:&quot;1&quot;,&quot;startDay&quot;:&quot;12&quot;,&quot;startMonth&quot;:&quot;12&quot;,&quot;startYear&quot;:&quot;2026&quot;}" data-drupal-link-system-path="release-calendar">English</a></li><li hreflang="ja" data-drupal-link-query="{&quot;endDay&quot;:&quot;31&quot;,&quot;endMonth&quot;:&quot;1&quot;,&quot;endYear&quot;:&quot;2027&quot;,&quot;page&quot;:&quot;1&quot;,&quot;startDay&quot;:&quot;12&quot;,&quot;startMonth&quot;:&quot;12&quot;,&quot;startYear&quot;:&quot;2026&quot;}" data-drupal-link-system-path="release-calendar" class="ja is-active" aria-current="page"><a href="/release-calendar?endDay=31&amp;endMonth=1&amp;endYear=2027&amp;page=1&amp;startDay=12&amp;startMonth=12&amp;startYear=2026" class="language-link is-active" hreflang="ja" data-drupal-link-query="{&quot;endDay&quot;:&quot;31&quot;,&quot;endMonth&quot;:&quot;1&quot;,&quot;endYear&quot;:&quot;2027&quot;,&quot;page&quot;:&quot;1&quot;,&quot;startDay&quot;:&quot;12&quot;,&quot;startMonth&quot;:&quot;12&quot;,&quot;startYear&quot;:&quot;2026&quot;}" data-drupal-link-system-path="release-calendar" aria-current="page">Japanese</a></li></ul>
+      <ul class="links"><li hreflang="en" data-drupal-link-query="{&quot;endDay&quot;:&quot;1&quot;,&quot;endMonth&quot;:&quot;2&quot;,&quot;endYear&quot;:&quot;2027&quot;,&quot;page&quot;:&quot;1&quot;,&quot;startDay&quot;:&quot;13&quot;,&quot;startMonth&quot;:&quot;12&quot;,&quot;startYear&quot;:&quot;2026&quot;}" data-drupal-link-system-path="release-calendar" class="en"><a href="/en/release-calendar?endDay=1&amp;endMonth=2&amp;endYear=2027&amp;page=1&amp;startDay=13&amp;startMonth=12&amp;startYear=2026" class="language-link" hreflang="en" data-drupal-link-query="{&quot;endDay&quot;:&quot;1&quot;,&quot;endMonth&quot;:&quot;2&quot;,&quot;endYear&quot;:&quot;2027&quot;,&quot;page&quot;:&quot;1&quot;,&quot;startDay&quot;:&quot;13&quot;,&quot;startMonth&quot;:&quot;12&quot;,&quot;startYear&quot;:&quot;2026&quot;}" data-drupal-link-system-path="release-calendar">English</a></li><li hreflang="ja" data-drupal-link-query="{&quot;endDay&quot;:&quot;1&quot;,&quot;endMonth&quot;:&quot;2&quot;,&quot;endYear&quot;:&quot;2027&quot;,&quot;page&quot;:&quot;1&quot;,&quot;startDay&quot;:&quot;13&quot;,&quot;startMonth&quot;:&quot;12&quot;,&quot;startYear&quot;:&quot;2026&quot;}" data-drupal-link-system-path="release-calendar" class="ja is-active" aria-current="page"><a href="/release-calendar?endDay=1&amp;endMonth=2&amp;endYear=2027&amp;page=1&amp;startDay=13&amp;startMonth=12&amp;startYear=2026" class="language-link is-active" hreflang="ja" data-drupal-link-query="{&quot;endDay&quot;:&quot;1&quot;,&quot;endMonth&quot;:&quot;2&quot;,&quot;endYear&quot;:&quot;2027&quot;,&quot;page&quot;:&quot;1&quot;,&quot;startDay&quot;:&quot;13&quot;,&quot;startMonth&quot;:&quot;12&quot;,&quot;startYear&quot;:&quot;2026&quot;}" data-drupal-link-system-path="release-calendar" aria-current="page">Japanese</a></li></ul>
   </section>
 
 <section id="block-hetsutayoushangnahikeshiyon" class="block block-block-content block-block-content629e3678-b163-406c-9fa2-ffcc11eb4a7d header_nav clearfix">
@@ -1132,7 +1132,7 @@ window.addEventListener('DOMContentLoaded', function () {
 
     var defaltYear = '2026';
     var defaltMonth = '12';
-    var defaltDay = '12';
+    var defaltDay = '13';
     var enddefaltYear = '2026';
     var enddefaltMonth = '12';
     var enddefaltDay = '31';
@@ -2761,6 +2761,206 @@ window.addEventListener('DOMContentLoaded', function () {
                                 </a>
                             </span>
                         </li>
+                                        <li class="stat-list-row">
+                            <span class="stat-announce-keisaiday">
+                                2027-02                                                            </span>
+                            <span class="stat-announce-kikan">農林水産省</span>
+                            <span class="stat-announce-comment" data-toukei_cd="00500100" data-kensakuKouhyou_date="202702010000">
+                                <a tabindex="15" href="./release-calendar/detail/00500100/202702010000" target="_blank">
+                                    農林水産物輸出入統計 速報(農林水産物輸出入情報（令和８年１２月分）)
+                                </a>
+                            </span>
+                        </li>
+                                        <li class="stat-list-row">
+                            <span class="stat-announce-keisaiday">
+                                2027-02                                                            </span>
+                            <span class="stat-announce-kikan">農林水産省</span>
+                            <span class="stat-announce-comment" data-toukei_cd="00500204" data-kensakuKouhyou_date="202702010000">
+                                <a tabindex="15" href="./release-calendar/detail/00500204/202702010000" target="_blank">
+                                    農業物価統計調査 速報（月別結果）(令和８年農業物価指数（令和２年基準） 令和９年１月)
+                                </a>
+                            </span>
+                        </li>
+                                        <li class="stat-list-row">
+                            <span class="stat-announce-keisaiday">
+                                2027-02                                                            </span>
+                            <span class="stat-announce-kikan">農林水産省</span>
+                            <span class="stat-announce-comment" data-toukei_cd="00500207" data-kensakuKouhyou_date="202702010000">
+                                <a tabindex="15" href="./release-calendar/detail/00500207/202702010000" target="_blank">
+                                    林業産出額 令和７年林業産出額
+                                </a>
+                            </span>
+                        </li>
+                                        <li class="stat-list-row">
+                            <span class="stat-announce-keisaiday">
+                                2027-02                                                            </span>
+                            <span class="stat-announce-kikan">農林水産省</span>
+                            <span class="stat-announce-comment" data-toukei_cd="00500216" data-kensakuKouhyou_date="202702010000">
+                                <a tabindex="15" href="./release-calendar/detail/00500216/202702010000" target="_blank">
+                                    海面漁業生産統計 確報(令和７年漁業・養殖業生産統計)
+                                </a>
+                            </span>
+                        </li>
+                                        <li class="stat-list-row">
+                            <span class="stat-announce-keisaiday">
+                                2027-02                                                            </span>
+                            <span class="stat-announce-kikan">農林水産省</span>
+                            <span class="stat-announce-comment" data-toukei_cd="00500217" data-kensakuKouhyou_date="202702010000">
+                                <a tabindex="15" href="./release-calendar/detail/00500217/202702010000" target="_blank">
+                                    木材統計調査 確報(令和７年木材需給報告書)
+                                </a>
+                            </span>
+                        </li>
+                                        <li class="stat-list-row">
+                            <span class="stat-announce-keisaiday">
+                                2027-02                                                            </span>
+                            <span class="stat-announce-kikan">農林水産省</span>
+                            <span class="stat-announce-comment" data-toukei_cd="00500225" data-kensakuKouhyou_date="202702010000">
+                                <a tabindex="15" href="./release-calendar/detail/00500225/202702010000" target="_blank">
+                                    牛乳乳製品統計調査 速報（月別結果）(牛乳乳製品統計 令和９年１月分)
+                                </a>
+                            </span>
+                        </li>
+                                        <li class="stat-list-row">
+                            <span class="stat-announce-keisaiday">
+                                2027-02                                                            </span>
+                            <span class="stat-announce-kikan">農林水産省</span>
+                            <span class="stat-announce-comment" data-toukei_cd="00500227" data-kensakuKouhyou_date="202702010000">
+                                <a tabindex="15" href="./release-calendar/detail/00500227/202702010000" target="_blank">
+                                    畜産物流通調査 速報（月別結果）(食肉流通統計 令和９年１月分)
+                                </a>
+                            </span>
+                        </li>
+                                        <li class="stat-list-row">
+                            <span class="stat-announce-keisaiday">
+                                2027-02                                                            </span>
+                            <span class="stat-announce-kikan">農林水産省</span>
+                            <span class="stat-announce-comment" data-toukei_cd="00500228" data-kensakuKouhyou_date="202702010000">
+                                <a tabindex="15" href="./release-calendar/detail/00500228/202702010000" target="_blank">
+                                    水産物流通調査 速報（月別結果）(冷蔵水産物在庫量調査 令和８年12月分)
+                                </a>
+                            </span>
+                        </li>
+                                        <li class="stat-list-row">
+                            <span class="stat-announce-keisaiday">
+                                2027-02                                                            </span>
+                            <span class="stat-announce-kikan">農林水産省</span>
+                            <span class="stat-announce-comment" data-toukei_cd="00500503" data-kensakuKouhyou_date="202702010000">
+                                <a tabindex="15" href="./release-calendar/detail/00500503/202702010000" target="_blank">
+                                    特産果樹生産動態等調査 令和６年産特産果樹生産動態等調査
+                                </a>
+                            </span>
+                        </li>
+                                        <li class="stat-list-row">
+                            <span class="stat-announce-keisaiday">
+                                2027-02                                                            </span>
+                            <span class="stat-announce-kikan">農林水産省</span>
+                            <span class="stat-announce-comment" data-toukei_cd="00500508" data-kensakuKouhyou_date="202702010000">
+                                <a tabindex="15" href="./release-calendar/detail/00500508/202702010000" target="_blank">
+                                    牛乳乳製品の生産動向 牛乳乳製品の生産動向（令和９年１月分）
+                                </a>
+                            </span>
+                        </li>
+                                        <li class="stat-list-row">
+                            <span class="stat-announce-keisaiday">
+                                2027-02                                                            </span>
+                            <span class="stat-announce-kikan">農林水産省</span>
+                            <span class="stat-announce-comment" data-toukei_cd="00500609" data-kensakuKouhyou_date="202702010000">
+                                <a tabindex="15" href="./release-calendar/detail/00500609/202702010000" target="_blank">
+                                    農地の権利移動・借賃等調査 令和６年農地の移動と転用（農地の権利移動・借賃等調査結果）
+                                </a>
+                            </span>
+                        </li>
+                                        <li class="stat-list-row">
+                            <span class="stat-announce-keisaiday">
+                                2027-02月上旬                                                            </span>
+                            <span class="stat-announce-kikan">厚生労働省</span>
+                            <span class="stat-announce-comment" data-toukei_cd="00450011" data-kensakuKouhyou_date="202702010000">
+                                <a tabindex="15" href="./release-calendar/detail/00450011/202702010000" target="_blank">
+                                    人口動態調査 令和８年(　９月分 月報（概数）)
+                                </a>
+                            </span>
+                        </li>
+                                        <li class="stat-list-row">
+                            <span class="stat-announce-keisaiday">
+                                2027-02月上旬                                                            </span>
+                            <span class="stat-announce-kikan">厚生労働省</span>
+                            <span class="stat-announce-comment" data-toukei_cd="00450049" data-kensakuKouhyou_date="202702010000">
+                                <a tabindex="15" href="./release-calendar/detail/00450049/202702010000" target="_blank">
+                                    介護給付費等実態統計 介護給付費等実態統計　月報(令和8年9月審査分)
+                                </a>
+                            </span>
+                        </li>
+                                        <li class="stat-list-row">
+                            <span class="stat-announce-keisaiday">
+                                2027-02月上旬                                                            </span>
+                            <span class="stat-announce-kikan">厚生労働省</span>
+                            <span class="stat-announce-comment" data-toukei_cd="00450312" data-kensakuKouhyou_date="202702010000">
+                                <a tabindex="15" href="./release-calendar/detail/00450312/202702010000" target="_blank">
+                                    被保護者調査 令和８年度(月次調査（概数） 令和8年11月分)
+                                </a>
+                            </span>
+                        </li>
+                                        <li class="stat-list-row">
+                            <span class="stat-announce-keisaiday">
+                                2027-02月上旬                                                            </span>
+                            <span class="stat-announce-kikan">農林水産省</span>
+                            <span class="stat-announce-comment" data-toukei_cd="00500215" data-kensakuKouhyou_date="202702010000">
+                                <a tabindex="15" href="./release-calendar/detail/00500215/202702010000" target="_blank">
+                                    作物統計 速報(作況調査（かんしょ）,作況調査（野菜）)
+                                </a>
+                            </span>
+                        </li>
+                                        <li class="stat-list-row">
+                            <span class="stat-announce-keisaiday">
+                                2027-02月上旬                                                            </span>
+                            <span class="stat-announce-kikan">農林水産省</span>
+                            <span class="stat-announce-comment" data-toukei_cd="00500219" data-kensakuKouhyou_date="202702010000">
+                                <a tabindex="15" href="./release-calendar/detail/00500219/202702010000" target="_blank">
+                                    木材流通統計調査 速報（月別結果）(木材価格 令和９年１月)
+                                </a>
+                            </span>
+                        </li>
+                                        <li class="stat-list-row">
+                            <span class="stat-announce-keisaiday">
+                                2027-02月頃                                                            </span>
+                            <span class="stat-announce-kikan">財務省</span>
+                            <span class="stat-announce-comment" data-toukei_cd="00350320" data-kensakuKouhyou_date="202702010000">
+                                <a tabindex="15" href="./release-calendar/detail/00350320/202702010000" target="_blank">
+                                    船舶・航空機統計 令和8年(確定)
+                                </a>
+                            </span>
+                        </li>
+                                        <li class="stat-list-row">
+                            <span class="stat-announce-keisaiday">
+                                2027-02月頃                                                            </span>
+                            <span class="stat-announce-kikan">文部科学省</span>
+                            <span class="stat-announce-comment" data-toukei_cd="00400002" data-kensakuKouhyou_date="202702010000">
+                                <a tabindex="15" href="./release-calendar/detail/00400002/202702010000" target="_blank">
+                                    学校保健統計調査 令和8年度(確定値)
+                                </a>
+                            </span>
+                        </li>
+                                        <li class="stat-list-row">
+                            <span class="stat-announce-keisaiday">
+                                2027-02月頃                                                            </span>
+                            <span class="stat-announce-kikan">文部科学省</span>
+                            <span class="stat-announce-comment" data-toukei_cd="00400303" data-kensakuKouhyou_date="202702010000">
+                                <a tabindex="15" href="./release-calendar/detail/00400303/202702010000" target="_blank">
+                                    高等学校卒業（予定）者の就職（内定）状況に関する調査 令和8年度結果(令和8年12月末現在)
+                                </a>
+                            </span>
+                        </li>
+                                        <li class="stat-list-row">
+                            <span class="stat-announce-keisaiday">
+                                2027-02月頃                                                            </span>
+                            <span class="stat-announce-kikan">文化庁</span>
+                            <span class="stat-announce-comment" data-toukei_cd="00401101" data-kensakuKouhyou_date="202702010000">
+                                <a tabindex="15" href="./release-calendar/detail/00401101/202702010000" target="_blank">
+                                    宗教統計調査 令和8年度結果
+                                </a>
+                            </span>
+                        </li>
                 
             </ul>
             
@@ -3111,8 +3311,8 @@ window.addEventListener('DOMContentLoaded', function () {
                                                                                                                                             <option value=9>9日</option>
                                                                                                                                             <option value=10>10日</option>
                                                                                                                                             <option value=11>11日</option>
-                                                                                                                                                                                                                        <option value=12 selected=&#039;selected&#039;>12日</option>
-                                                                                                                                            <option value=13>13日</option>
+                                                                                                                                            <option value=12>12日</option>
+                                                                                                                                                                                                                        <option value=13 selected=&#039;selected&#039;>13日</option>
                                                                                                                                             <option value=14>14日</option>
                                                                                                                                             <option value=15>15日</option>
                                                                                                                                             <option value=16>16日</option>
@@ -3157,8 +3357,8 @@ window.addEventListener('DOMContentLoaded', function () {
                                                             </select>
                             <select name="endMonth" class="stat-piker-month-start js-piker-month-end" data-alias="dp_month2" id="stat-piker-month-end" tabindex="10">
                                 <option value="">----</option>
-                                                                                                                                                                                                                        <option value=1 selected=&#039;selected&#039;>1月</option>
-                                                                                                                                            <option value=2>2月</option>
+                                                                                                                                            <option value=1>1月</option>
+                                                                                                                                                                                                                        <option value=2 selected=&#039;selected&#039;>2月</option>
                                                                                                                                             <option value=3>3月</option>
                                                                                                                                             <option value=4>4月</option>
                                                                                                                                             <option value=5>5月</option>
@@ -3172,7 +3372,7 @@ window.addEventListener('DOMContentLoaded', function () {
                                                             </select>
                             <select name="endDay" class="stat-piker-day-start js-piker-day-end" data-alias="dp_day2" id="stat-piker-date-end" tabindex="10">
                                 <option value="">----</option>
-                                                                                                                                            <option value=1>1日</option>
+                                                                                                                                                                                                                        <option value=1 selected=&#039;selected&#039;>1日</option>
                                                                                                                                             <option value=2>2日</option>
                                                                                                                                             <option value=3>3日</option>
                                                                                                                                             <option value=4>4日</option>
@@ -3202,7 +3402,7 @@ window.addEventListener('DOMContentLoaded', function () {
                                                                                                                                             <option value=28>28日</option>
                                                                                                                                             <option value=29>29日</option>
                                                                                                                                             <option value=30>30日</option>
-                                                                                                                                                                                                                        <option value=31 selected=&#039;selected&#039;>31日</option>
+                                                                                                                                            <option value=31>31日</option>
                                                             </select>
                             <span class="stat-piker-open-start js-piker-open-start">
                                 <i aria-hidden="true" class="fa fa-calendar stat-cursor-pointer" data-alias="an-calender-end" tabindex="10"></i>
@@ -5326,7 +5526,7 @@ window.addEventListener('DOMContentLoaded', function () {
   </div>
 
     
-    <script type="application/json" data-drupal-selector="drupal-settings-json">{"path":{"baseUrl":"\/","pathPrefix":"","currentPath":"release-calendar","currentPathIsAdmin":false,"isFront":false,"currentLanguage":"ja","currentQuery":{"endDay":"31","endMonth":"1","endYear":"2027","page":"1","startDay":"12","startMonth":"12","startYear":"2026"}},"pluralDelimiter":"\u0003","suppressDeprecationErrors":true,"matomo":{"disableCookies":false,"trackColorbox":false,"trackMailto":true},"bootstrap":{"forms_has_error_value_toggle":1,"modal_animation":1,"modal_backdrop":"true","modal_focus_input":1,"modal_keyboard":1,"modal_select_text":1,"modal_show":1,"modal_size":"","popover_enabled":1,"popover_animation":1,"popover_auto_close":1,"popover_container":"body","popover_content":"","popover_delay":"0","popover_html":0,"popover_placement":"right","popover_selector":"","popover_title":"","popover_trigger":"click"},"user":{"uid":0,"permissionsHash":"1536d9d4247482a79691617aa14f3fc22d9a8087226025a949cd59b71f61d614"}}</script>
+    <script type="application/json" data-drupal-selector="drupal-settings-json">{"path":{"baseUrl":"\/","pathPrefix":"","currentPath":"release-calendar","currentPathIsAdmin":false,"isFront":false,"currentLanguage":"ja","currentQuery":{"endDay":"1","endMonth":"2","endYear":"2027","page":"1","startDay":"13","startMonth":"12","startYear":"2026"}},"pluralDelimiter":"\u0003","suppressDeprecationErrors":true,"matomo":{"disableCookies":false,"trackColorbox":false,"trackMailto":true},"bootstrap":{"forms_has_error_value_toggle":1,"modal_animation":1,"modal_backdrop":"true","modal_focus_input":1,"modal_keyboard":1,"modal_select_text":1,"modal_show":1,"modal_size":"","popover_enabled":1,"popover_animation":1,"popover_auto_close":1,"popover_container":"body","popover_content":"","popover_delay":"0","popover_html":0,"popover_placement":"right","popover_selector":"","popover_title":"","popover_trigger":"click"},"user":{"uid":0,"permissionsHash":"1536d9d4247482a79691617aa14f3fc22d9a8087226025a949cd59b71f61d614"}}</script>
 <script src="/core/assets/vendor/underscore/underscore-min.js?v=1.13.8"></script>
 <script src="/sites/default/files/languages/ja_aT0DThoJCkaLHQSeMpSdaRwuESs0RiaWKaObbv1TNmQ.js?tpu8cr"></script>
 <script src="/core/misc/drupalSettingsLoader.js?v=10.6.19"></script>
