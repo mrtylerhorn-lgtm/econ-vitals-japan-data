@@ -90,7 +90,7 @@
   
     
 
-      <ul class="links"><li hreflang="en" data-drupal-link-query="{&quot;endDay&quot;:&quot;8&quot;,&quot;endMonth&quot;:&quot;2&quot;,&quot;endYear&quot;:&quot;2027&quot;,&quot;page&quot;:&quot;1&quot;,&quot;startDay&quot;:&quot;20&quot;,&quot;startMonth&quot;:&quot;12&quot;,&quot;startYear&quot;:&quot;2026&quot;}" data-drupal-link-system-path="release-calendar" class="en"><a href="/en/release-calendar?endDay=8&amp;endMonth=2&amp;endYear=2027&amp;page=1&amp;startDay=20&amp;startMonth=12&amp;startYear=2026" class="language-link" hreflang="en" data-drupal-link-query="{&quot;endDay&quot;:&quot;8&quot;,&quot;endMonth&quot;:&quot;2&quot;,&quot;endYear&quot;:&quot;2027&quot;,&quot;page&quot;:&quot;1&quot;,&quot;startDay&quot;:&quot;20&quot;,&quot;startMonth&quot;:&quot;12&quot;,&quot;startYear&quot;:&quot;2026&quot;}" data-drupal-link-system-path="release-calendar">English</a></li><li hreflang="ja" data-drupal-link-query="{&quot;endDay&quot;:&quot;8&quot;,&quot;endMonth&quot;:&quot;2&quot;,&quot;endYear&quot;:&quot;2027&quot;,&quot;page&quot;:&quot;1&quot;,&quot;startDay&quot;:&quot;20&quot;,&quot;startMonth&quot;:&quot;12&quot;,&quot;startYear&quot;:&quot;2026&quot;}" data-drupal-link-system-path="release-calendar" class="ja is-active" aria-current="page"><a href="/release-calendar?endDay=8&amp;endMonth=2&amp;endYear=2027&amp;page=1&amp;startDay=20&amp;startMonth=12&amp;startYear=2026" class="language-link is-active" hreflang="ja" data-drupal-link-query="{&quot;endDay&quot;:&quot;8&quot;,&quot;endMonth&quot;:&quot;2&quot;,&quot;endYear&quot;:&quot;2027&quot;,&quot;page&quot;:&quot;1&quot;,&quot;startDay&quot;:&quot;20&quot;,&quot;startMonth&quot;:&quot;12&quot;,&quot;startYear&quot;:&quot;2026&quot;}" data-drupal-link-system-path="release-calendar" aria-current="page">Japanese</a></li></ul>
+      <ul class="links"><li hreflang="en" data-drupal-link-query="{&quot;endDay&quot;:&quot;9&quot;,&quot;endMonth&quot;:&quot;2&quot;,&quot;endYear&quot;:&quot;2027&quot;,&quot;page&quot;:&quot;1&quot;,&quot;startDay&quot;:&quot;21&quot;,&quot;startMonth&quot;:&quot;12&quot;,&quot;startYear&quot;:&quot;2026&quot;}" data-drupal-link-system-path="release-calendar" class="en"><a href="/en/release-calendar?endDay=9&amp;endMonth=2&amp;endYear=2027&amp;page=1&amp;startDay=21&amp;startMonth=12&amp;startYear=2026" class="language-link" hreflang="en" data-drupal-link-query="{&quot;endDay&quot;:&quot;9&quot;,&quot;endMonth&quot;:&quot;2&quot;,&quot;endYear&quot;:&quot;2027&quot;,&quot;page&quot;:&quot;1&quot;,&quot;startDay&quot;:&quot;21&quot;,&quot;startMonth&quot;:&quot;12&quot;,&quot;startYear&quot;:&quot;2026&quot;}" data-drupal-link-system-path="release-calendar">English</a></li><li hreflang="ja" data-drupal-link-query="{&quot;endDay&quot;:&quot;9&quot;,&quot;endMonth&quot;:&quot;2&quot;,&quot;endYear&quot;:&quot;2027&quot;,&quot;page&quot;:&quot;1&quot;,&quot;startDay&quot;:&quot;21&quot;,&quot;startMonth&quot;:&quot;12&quot;,&quot;startYear&quot;:&quot;2026&quot;}" data-drupal-link-system-path="release-calendar" class="ja is-active" aria-current="page"><a href="/release-calendar?endDay=9&amp;endMonth=2&amp;endYear=2027&amp;page=1&amp;startDay=21&amp;startMonth=12&amp;startYear=2026" class="language-link is-active" hreflang="ja" data-drupal-link-query="{&quot;endDay&quot;:&quot;9&quot;,&quot;endMonth&quot;:&quot;2&quot;,&quot;endYear&quot;:&quot;2027&quot;,&quot;page&quot;:&quot;1&quot;,&quot;startDay&quot;:&quot;21&quot;,&quot;startMonth&quot;:&quot;12&quot;,&quot;startYear&quot;:&quot;2026&quot;}" data-drupal-link-system-path="release-calendar" aria-current="page">Japanese</a></li></ul>
   </section>
 
 <section id="block-hetsutayoushangnahikeshiyon" class="block block-block-content block-block-content629e3678-b163-406c-9fa2-ffcc11eb4a7d header_nav clearfix">
@@ -1132,7 +1132,7 @@ window.addEventListener('DOMContentLoaded', function () {
 
     var defaltYear = '2026';
     var defaltMonth = '12';
-    var defaltDay = '20';
+    var defaltDay = '21';
     var enddefaltYear = '2026';
     var enddefaltMonth = '12';
     var enddefaltDay = '31';
@@ -1453,6 +1453,16 @@ window.addEventListener('DOMContentLoaded', function () {
                         </li>
                                         <li class="stat-list-row">
                             <span class="stat-announce-keisaiday">
+                                2026-12月下旬                                                            </span>
+                            <span class="stat-announce-kikan">国土交通省</span>
+                            <span class="stat-announce-comment" data-toukei_cd="00600270" data-kensakuKouhyou_date="202612210000">
+                                <a tabindex="15" href="./release-calendar/detail/00600270/202612210000" target="_blank">
+                                    建設工事費デフレーター 令和8年10月分
+                                </a>
+                            </span>
+                        </li>
+                                        <li class="stat-list-row">
+                            <span class="stat-announce-keisaiday">
                                 2026-12-21                                08:30                            </span>
                             <span class="stat-announce-kikan">総務省</span>
                             <span class="stat-announce-comment" data-toukei_cd="00200546" data-kensakuKouhyou_date="202612210830">
@@ -1718,6 +1728,36 @@ window.addEventListener('DOMContentLoaded', function () {
                             <span class="stat-announce-comment" data-toukei_cd="00250011" data-kensakuKouhyou_date="202612251000">
                                 <a tabindex="15" href="./release-calendar/detail/00250011/202612251000" target="_blank">
                                     出入国管理統計 月報(令和8年10月 出入（帰）国者数,入国審査・在留資格審査・退去強制手続等)
+                                </a>
+                            </span>
+                        </li>
+                                        <li class="stat-list-row">
+                            <span class="stat-announce-keisaiday">
+                                2026-12-25                                14:00                            </span>
+                            <span class="stat-announce-kikan">国土交通省</span>
+                            <span class="stat-announce-comment" data-toukei_cd="00600120" data-kensakuKouhyou_date="202612251400">
+                                <a tabindex="15" href="./release-calendar/detail/00600120/202612251400" target="_blank">
+                                    建築着工統計調査 建築着工統計調査(令和8年11月分)
+                                </a>
+                            </span>
+                        </li>
+                                        <li class="stat-list-row">
+                            <span class="stat-announce-keisaiday">
+                                2026-12-25                                14:00                            </span>
+                            <span class="stat-announce-kikan">国土交通省</span>
+                            <span class="stat-announce-comment" data-toukei_cd="00600130" data-kensakuKouhyou_date="202612251400">
+                                <a tabindex="15" href="./release-calendar/detail/00600130/202612251400" target="_blank">
+                                    建設工事統計調査 建設工事受注動態統計調査(令和8年11月分 大手50社)
+                                </a>
+                            </span>
+                        </li>
+                                        <li class="stat-list-row">
+                            <span class="stat-announce-keisaiday">
+                                2026-12-25                                14:00                            </span>
+                            <span class="stat-announce-kikan">国土交通省</span>
+                            <span class="stat-announce-comment" data-toukei_cd="00600240" data-kensakuKouhyou_date="202612251400">
+                                <a tabindex="15" href="./release-calendar/detail/00600240/202612251400" target="_blank">
+                                    建築物滅失統計調査 建築物滅失統計調査(令和8年9月分)
                                 </a>
                             </span>
                         </li>
@@ -2123,6 +2163,16 @@ window.addEventListener('DOMContentLoaded', function () {
                         </li>
                                         <li class="stat-list-row">
                             <span class="stat-announce-keisaiday">
+                                2027-01-12                                14:00                            </span>
+                            <span class="stat-announce-kikan">国土交通省</span>
+                            <span class="stat-announce-comment" data-toukei_cd="00600130" data-kensakuKouhyou_date="202701121400">
+                                <a tabindex="15" href="./release-calendar/detail/00600130/202701121400" target="_blank">
+                                    建設工事統計調査 建設工事受注動態統計調査(令和8年11月分)
+                                </a>
+                            </span>
+                        </li>
+                                        <li class="stat-list-row">
+                            <span class="stat-announce-keisaiday">
                                 2027-01-15                                10:00                            </span>
                             <span class="stat-announce-kikan">法務省</span>
                             <span class="stat-announce-comment" data-toukei_cd="00250011" data-kensakuKouhyou_date="202701151000">
@@ -2503,6 +2553,36 @@ window.addEventListener('DOMContentLoaded', function () {
                         </li>
                                         <li class="stat-list-row">
                             <span class="stat-announce-keisaiday">
+                                2027-01-29                                14:00                            </span>
+                            <span class="stat-announce-kikan">国土交通省</span>
+                            <span class="stat-announce-comment" data-toukei_cd="00600120" data-kensakuKouhyou_date="202701291400">
+                                <a tabindex="15" href="./release-calendar/detail/00600120/202701291400" target="_blank">
+                                    建築着工統計調査 建築着工統計調査(令和8年12月分及び令和8年計)
+                                </a>
+                            </span>
+                        </li>
+                                        <li class="stat-list-row">
+                            <span class="stat-announce-keisaiday">
+                                2027-01-29                                14:00                            </span>
+                            <span class="stat-announce-kikan">国土交通省</span>
+                            <span class="stat-announce-comment" data-toukei_cd="00600130" data-kensakuKouhyou_date="202701291400">
+                                <a tabindex="15" href="./release-calendar/detail/00600130/202701291400" target="_blank">
+                                    建設工事統計調査 建設工事受注動態統計調査(令和8年12月分及び令和8年計分 大手50社)
+                                </a>
+                            </span>
+                        </li>
+                                        <li class="stat-list-row">
+                            <span class="stat-announce-keisaiday">
+                                2027-01-29                                14:00                            </span>
+                            <span class="stat-announce-kikan">国土交通省</span>
+                            <span class="stat-announce-comment" data-toukei_cd="00600240" data-kensakuKouhyou_date="202701291400">
+                                <a tabindex="15" href="./release-calendar/detail/00600240/202701291400" target="_blank">
+                                    建築物滅失統計調査 建築物滅失統計調査(令和8年10月分)
+                                </a>
+                            </span>
+                        </li>
+                                        <li class="stat-list-row">
+                            <span class="stat-announce-keisaiday">
                                 2027-01月末                                                            </span>
                             <span class="stat-announce-kikan">内閣府</span>
                             <span class="stat-announce-comment" data-toukei_cd="00100407" data-kensakuKouhyou_date="202701310000">
@@ -2871,6 +2951,16 @@ window.addEventListener('DOMContentLoaded', function () {
                                 </a>
                             </span>
                         </li>
+                                        <li class="stat-list-row">
+                            <span class="stat-announce-keisaiday">
+                                2027-02-09                                08:30                            </span>
+                            <span class="stat-announce-kikan">厚生労働省</span>
+                            <span class="stat-announce-comment" data-toukei_cd="00450071" data-kensakuKouhyou_date="202702090830">
+                                <a tabindex="15" href="./release-calendar/detail/00450071/202702090830" target="_blank">
+                                    毎月勤労統計調査 全国調査(2026（令和８）年 12月分,年平均)
+                                </a>
+                            </span>
+                        </li>
                 
             </ul>
             
@@ -3229,8 +3319,8 @@ window.addEventListener('DOMContentLoaded', function () {
                                                                                                                                             <option value=17>17日</option>
                                                                                                                                             <option value=18>18日</option>
                                                                                                                                             <option value=19>19日</option>
-                                                                                                                                                                                                                        <option value=20 selected=&#039;selected&#039;>20日</option>
-                                                                                                                                            <option value=21>21日</option>
+                                                                                                                                            <option value=20>20日</option>
+                                                                                                                                                                                                                        <option value=21 selected=&#039;selected&#039;>21日</option>
                                                                                                                                             <option value=22>22日</option>
                                                                                                                                             <option value=23>23日</option>
                                                                                                                                             <option value=24>24日</option>
@@ -3289,8 +3379,8 @@ window.addEventListener('DOMContentLoaded', function () {
                                                                                                                                             <option value=5>5日</option>
                                                                                                                                             <option value=6>6日</option>
                                                                                                                                             <option value=7>7日</option>
-                                                                                                                                                                                                                        <option value=8 selected=&#039;selected&#039;>8日</option>
-                                                                                                                                            <option value=9>9日</option>
+                                                                                                                                            <option value=8>8日</option>
+                                                                                                                                                                                                                        <option value=9 selected=&#039;selected&#039;>9日</option>
                                                                                                                                             <option value=10>10日</option>
                                                                                                                                             <option value=11>11日</option>
                                                                                                                                             <option value=12>12日</option>
@@ -3750,11 +3840,6 @@ window.addEventListener('DOMContentLoaded', function () {
                         data-key="toukeiCd"
                         data-value="00200543" tabindex="13">
                         <span class="filter-list-cont-item-title">科学技術研究調査</span>
-                    </li>
-                                    <li class="filter-list-cont-item js-list-cont-item js-toukei fix"
-                        data-key="toukeiCd"
-                        data-value="00200544" tabindex="13">
-                        <span class="filter-list-cont-item-title">サービス産業動向調査</span>
                     </li>
                                     <li class="filter-list-cont-item js-list-cont-item js-toukei fix"
                         data-key="toukeiCd"
@@ -5233,6 +5318,46 @@ window.addEventListener('DOMContentLoaded', function () {
                     </li>
                                     <li class="filter-list-cont-item js-list-cont-item js-toukei fix"
                         data-key="toukeiCd"
+                        data-value="00600120" tabindex="13">
+                        <span class="filter-list-cont-item-title">建築着工統計調査</span>
+                    </li>
+                                    <li class="filter-list-cont-item js-list-cont-item js-toukei fix"
+                        data-key="toukeiCd"
+                        data-value="00600130" tabindex="13">
+                        <span class="filter-list-cont-item-title">建設工事受注動態統計調査</span>
+                    </li>
+                                    <li class="filter-list-cont-item js-list-cont-item js-toukei fix"
+                        data-key="toukeiCd"
+                        data-value="00600140" tabindex="13">
+                        <span class="filter-list-cont-item-title">建設関連業等の動態統計調査</span>
+                    </li>
+                                    <li class="filter-list-cont-item js-list-cont-item js-toukei fix"
+                        data-key="toukeiCd"
+                        data-value="00600240" tabindex="13">
+                        <span class="filter-list-cont-item-title">建築物滅失統計調査</span>
+                    </li>
+                                    <li class="filter-list-cont-item js-list-cont-item js-toukei fix"
+                        data-key="toukeiCd"
+                        data-value="00600260" tabindex="13">
+                        <span class="filter-list-cont-item-title">建設総合統計</span>
+                    </li>
+                                    <li class="filter-list-cont-item js-list-cont-item js-toukei fix"
+                        data-key="toukeiCd"
+                        data-value="00600270" tabindex="13">
+                        <span class="filter-list-cont-item-title">建設工事費デフレーター</span>
+                    </li>
+                                    <li class="filter-list-cont-item js-list-cont-item js-toukei fix"
+                        data-key="toukeiCd"
+                        data-value="00600470" tabindex="13">
+                        <span class="filter-list-cont-item-title">法人土地・建物基本調査</span>
+                    </li>
+                                    <li class="filter-list-cont-item js-list-cont-item js-toukei fix"
+                        data-key="toukeiCd"
+                        data-value="00600880" tabindex="13">
+                        <span class="filter-list-cont-item-title">設備工事業に係る受注高調査</span>
+                    </li>
+                                    <li class="filter-list-cont-item js-list-cont-item js-toukei fix"
+                        data-key="toukeiCd"
                         data-value="00600970" tabindex="13">
                         <span class="filter-list-cont-item-title">建設工事進捗率調査</span>
                     </li>
@@ -5396,7 +5521,7 @@ window.addEventListener('DOMContentLoaded', function () {
   </div>
 
     
-    <script type="application/json" data-drupal-selector="drupal-settings-json">{"path":{"baseUrl":"\/","pathPrefix":"","currentPath":"release-calendar","currentPathIsAdmin":false,"isFront":false,"currentLanguage":"ja","currentQuery":{"endDay":"8","endMonth":"2","endYear":"2027","page":"1","startDay":"20","startMonth":"12","startYear":"2026"}},"pluralDelimiter":"\u0003","suppressDeprecationErrors":true,"matomo":{"disableCookies":false,"trackColorbox":false,"trackMailto":true},"bootstrap":{"forms_has_error_value_toggle":1,"modal_animation":1,"modal_backdrop":"true","modal_focus_input":1,"modal_keyboard":1,"modal_select_text":1,"modal_show":1,"modal_size":"","popover_enabled":1,"popover_animation":1,"popover_auto_close":1,"popover_container":"body","popover_content":"","popover_delay":"0","popover_html":0,"popover_placement":"right","popover_selector":"","popover_title":"","popover_trigger":"click"},"user":{"uid":0,"permissionsHash":"1536d9d4247482a79691617aa14f3fc22d9a8087226025a949cd59b71f61d614"}}</script>
+    <script type="application/json" data-drupal-selector="drupal-settings-json">{"path":{"baseUrl":"\/","pathPrefix":"","currentPath":"release-calendar","currentPathIsAdmin":false,"isFront":false,"currentLanguage":"ja","currentQuery":{"endDay":"9","endMonth":"2","endYear":"2027","page":"1","startDay":"21","startMonth":"12","startYear":"2026"}},"pluralDelimiter":"\u0003","suppressDeprecationErrors":true,"matomo":{"disableCookies":false,"trackColorbox":false,"trackMailto":true},"bootstrap":{"forms_has_error_value_toggle":1,"modal_animation":1,"modal_backdrop":"true","modal_focus_input":1,"modal_keyboard":1,"modal_select_text":1,"modal_show":1,"modal_size":"","popover_enabled":1,"popover_animation":1,"popover_auto_close":1,"popover_container":"body","popover_content":"","popover_delay":"0","popover_html":0,"popover_placement":"right","popover_selector":"","popover_title":"","popover_trigger":"click"},"user":{"uid":0,"permissionsHash":"1536d9d4247482a79691617aa14f3fc22d9a8087226025a949cd59b71f61d614"}}</script>
 <script src="/core/assets/vendor/underscore/underscore-min.js?v=1.13.8"></script>
 <script src="/sites/default/files/languages/ja_aT0DThoJCkaLHQSeMpSdaRwuESs0RiaWKaObbv1TNmQ.js?tpu8cr"></script>
 <script src="/core/misc/drupalSettingsLoader.js?v=10.6.19"></script>
