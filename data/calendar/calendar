@@ -23,7 +23,7 @@
 <meta name="twitter:image" content="https://www.e-stat.go.jp/themes/custom/estat/images/estat-ogp-for-twitter.jpg" />
 <meta name="twitter:image:alt" content="e-Stat" />
 <meta name="msapplication-config" content="/browserconfig.xml" />
-<meta name="Generator" content="Drupal 10 (https://www.drupal.org)" />
+<meta name="Generator" content="Drupal 11 (https://www.drupal.org)" />
 <meta name="MobileOptimized" content="width" />
 <meta name="HandheldFriendly" content="true" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -33,31 +33,26 @@
 <meta name="twitter:description" content="各府省の統計調査の公表予定を日付別、府省別に表示します。公表予定は指定条件に合った情報だけを表示することができます。また、新着情報配信サービスを利用することで指定した統計の公表予定を受信することができます。" />
 
     <title>公表予定一覧 | 政府統計の総合窓口</title>
-    <link rel="stylesheet" media="all" href="/core/modules/system/css/components/align.module.css?tpu8cr" />
-<link rel="stylesheet" media="all" href="/core/modules/system/css/components/fieldgroup.module.css?tpu8cr" />
-<link rel="stylesheet" media="all" href="/core/modules/system/css/components/container-inline.module.css?tpu8cr" />
-<link rel="stylesheet" media="all" href="/core/modules/system/css/components/clearfix.module.css?tpu8cr" />
-<link rel="stylesheet" media="all" href="/core/modules/system/css/components/details.module.css?tpu8cr" />
-<link rel="stylesheet" media="all" href="/core/modules/system/css/components/hidden.module.css?tpu8cr" />
-<link rel="stylesheet" media="all" href="/core/modules/system/css/components/item-list.module.css?tpu8cr" />
-<link rel="stylesheet" media="all" href="/core/modules/system/css/components/js.module.css?tpu8cr" />
-<link rel="stylesheet" media="all" href="/core/modules/system/css/components/nowrap.module.css?tpu8cr" />
-<link rel="stylesheet" media="all" href="/core/modules/system/css/components/position-container.module.css?tpu8cr" />
-<link rel="stylesheet" media="all" href="/core/modules/system/css/components/reset-appearance.module.css?tpu8cr" />
-<link rel="stylesheet" media="all" href="/core/modules/system/css/components/resize.module.css?tpu8cr" />
-<link rel="stylesheet" media="all" href="/core/modules/system/css/components/system-status-counter.css?tpu8cr" />
-<link rel="stylesheet" media="all" href="/core/modules/system/css/components/system-status-report-counters.css?tpu8cr" />
-<link rel="stylesheet" media="all" href="/core/modules/system/css/components/system-status-report-general-info.css?tpu8cr" />
-<link rel="stylesheet" media="all" href="/core/modules/system/css/components/tablesort.module.css?tpu8cr" />
-<link rel="stylesheet" media="all" href="/themes/custom/estat/bootstrap/css/bootstrap.min.css?tpu8cr" />
-<link rel="stylesheet" media="all" href="/themes/custom/estat/css/3.3.7/overrides.min.css?tpu8cr" />
-<link rel="stylesheet" media="all" href="/themes/custom/estat/css/custom_style.css?tpu8cr" />
+    <link rel="stylesheet" media="all" href="/core/modules/system/css/components/align.module.css?tqjxts" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/container-inline.module.css?tqjxts" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/clearfix.module.css?tqjxts" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/hidden.module.css?tqjxts" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/js.module.css?tqjxts" />
+<link rel="stylesheet" media="all" href="/themes/custom/estat/bootstrap/css/bootstrap.min.css?tqjxts" />
+<link rel="stylesheet" media="all" href="/themes/custom/estat/css/3.3.7/overrides.min.css?tqjxts" />
+<link rel="stylesheet" media="all" href="/themes/custom/estat/css/custom_style.css?tqjxts" />
 
-    <script src="/core/assets/vendor/jquery/jquery.min.js?v=3.7.1"></script>
+    <script type="application/json" data-drupal-selector="drupal-settings-json">{"path":{"baseUrl":"\/","pathPrefix":"","currentPath":"release-calendar","currentPathIsAdmin":false,"isFront":false,"currentLanguage":"ja","currentQuery":{"endDay":"13","endMonth":"2","endYear":"2027","page":"1","startDay":"25","startMonth":"12","startYear":"2026"}},"pluralDelimiter":"\u0003","suppressDeprecationErrors":true,"matomo":{"disableCookies":false,"trackColorbox":false,"trackMailto":true},"bootstrap":{"forms_has_error_value_toggle":1,"modal_animation":1,"modal_backdrop":"true","modal_focus_input":1,"modal_keyboard":1,"modal_select_text":1,"modal_show":1,"modal_size":"","popover_enabled":1,"popover_animation":1,"popover_auto_close":1,"popover_container":"body","popover_content":"","popover_delay":"0","popover_html":0,"popover_placement":"right","popover_selector":"","popover_title":"","popover_trigger":"click"},"user":{"uid":0,"permissionsHash":"1536d9d4247482a79691617aa14f3fc22d9a8087226025a949cd59b71f61d614"}}</script>
+<script src="/core/assets/vendor/jquery/jquery.min.js?v=4.1.0"></script>
+<script src="/core/misc/drupalSettingsLoader.js?v=11.5.1"></script>
+<script src="/sites/default/files/languages/ja_xpBXTYAsVDXAuwTohKXQgcRQjj9I5nh6-7hxEKVzisQ.js?tqjxts"></script>
+<script src="/core/misc/drupal.js?v=11.5.1"></script>
+<script src="/core/misc/drupal.init.js?v=11.5.1"></script>
 <script src="/core/assets/vendor/once/once.min.js?v=1.0.1"></script>
+<script src="/modules/contrib/jquery/js/jquery.min.js?v=3.8.0"></script>
 <script src="/themes/custom/estat/js/jquery.matchHeight-min.js?v=0.7.2"></script>
-<script src="/themes/custom/estat/js/slick.min.js?v=1.6.0"></script>
-<script src="/themes/custom/estat/bootstrap/js/bootstrap.min.js?tpu8cr"></script>
+<script src="/themes/custom/estat/js/slick.min.js?v=2.0.1"></script>
+<script src="/themes/custom/estat/bootstrap/js/bootstrap.min.js?tqjxts"></script>
 
   </head>
   <body class="path-release-calendar has-glyphicons">
@@ -90,7 +85,7 @@
   
     
 
-      <ul class="links"><li hreflang="en" data-drupal-link-query="{&quot;endDay&quot;:&quot;12&quot;,&quot;endMonth&quot;:&quot;2&quot;,&quot;endYear&quot;:&quot;2027&quot;,&quot;page&quot;:&quot;1&quot;,&quot;startDay&quot;:&quot;24&quot;,&quot;startMonth&quot;:&quot;12&quot;,&quot;startYear&quot;:&quot;2026&quot;}" data-drupal-link-system-path="release-calendar" class="en"><a href="/en/release-calendar?endDay=12&amp;endMonth=2&amp;endYear=2027&amp;page=1&amp;startDay=24&amp;startMonth=12&amp;startYear=2026" class="language-link" hreflang="en" data-drupal-link-query="{&quot;endDay&quot;:&quot;12&quot;,&quot;endMonth&quot;:&quot;2&quot;,&quot;endYear&quot;:&quot;2027&quot;,&quot;page&quot;:&quot;1&quot;,&quot;startDay&quot;:&quot;24&quot;,&quot;startMonth&quot;:&quot;12&quot;,&quot;startYear&quot;:&quot;2026&quot;}" data-drupal-link-system-path="release-calendar">English</a></li><li hreflang="ja" data-drupal-link-query="{&quot;endDay&quot;:&quot;12&quot;,&quot;endMonth&quot;:&quot;2&quot;,&quot;endYear&quot;:&quot;2027&quot;,&quot;page&quot;:&quot;1&quot;,&quot;startDay&quot;:&quot;24&quot;,&quot;startMonth&quot;:&quot;12&quot;,&quot;startYear&quot;:&quot;2026&quot;}" data-drupal-link-system-path="release-calendar" class="ja is-active" aria-current="page"><a href="/release-calendar?endDay=12&amp;endMonth=2&amp;endYear=2027&amp;page=1&amp;startDay=24&amp;startMonth=12&amp;startYear=2026" class="language-link is-active" hreflang="ja" data-drupal-link-query="{&quot;endDay&quot;:&quot;12&quot;,&quot;endMonth&quot;:&quot;2&quot;,&quot;endYear&quot;:&quot;2027&quot;,&quot;page&quot;:&quot;1&quot;,&quot;startDay&quot;:&quot;24&quot;,&quot;startMonth&quot;:&quot;12&quot;,&quot;startYear&quot;:&quot;2026&quot;}" data-drupal-link-system-path="release-calendar" aria-current="page">Japanese</a></li></ul>
+      <ul class="links"><li data-drupal-language="en" data-drupal-link-query="{&quot;endDay&quot;:&quot;13&quot;,&quot;endMonth&quot;:&quot;2&quot;,&quot;endYear&quot;:&quot;2027&quot;,&quot;page&quot;:&quot;1&quot;,&quot;startDay&quot;:&quot;25&quot;,&quot;startMonth&quot;:&quot;12&quot;,&quot;startYear&quot;:&quot;2026&quot;}" data-drupal-link-system-path="release-calendar" class="en"><a href="/en/release-calendar?endDay=13&amp;endMonth=2&amp;endYear=2027&amp;page=1&amp;startDay=25&amp;startMonth=12&amp;startYear=2026" class="language-link" hreflang="en" data-drupal-link-query="{&quot;endDay&quot;:&quot;13&quot;,&quot;endMonth&quot;:&quot;2&quot;,&quot;endYear&quot;:&quot;2027&quot;,&quot;page&quot;:&quot;1&quot;,&quot;startDay&quot;:&quot;25&quot;,&quot;startMonth&quot;:&quot;12&quot;,&quot;startYear&quot;:&quot;2026&quot;}" data-drupal-link-system-path="release-calendar">English</a></li><li data-drupal-language="ja" data-drupal-link-query="{&quot;endDay&quot;:&quot;13&quot;,&quot;endMonth&quot;:&quot;2&quot;,&quot;endYear&quot;:&quot;2027&quot;,&quot;page&quot;:&quot;1&quot;,&quot;startDay&quot;:&quot;25&quot;,&quot;startMonth&quot;:&quot;12&quot;,&quot;startYear&quot;:&quot;2026&quot;}" data-drupal-link-system-path="release-calendar" class="ja is-active" aria-current="page"><a href="/release-calendar?endDay=13&amp;endMonth=2&amp;endYear=2027&amp;page=1&amp;startDay=25&amp;startMonth=12&amp;startYear=2026" class="language-link is-active" hreflang="ja" data-drupal-link-query="{&quot;endDay&quot;:&quot;13&quot;,&quot;endMonth&quot;:&quot;2&quot;,&quot;endYear&quot;:&quot;2027&quot;,&quot;page&quot;:&quot;1&quot;,&quot;startDay&quot;:&quot;25&quot;,&quot;startMonth&quot;:&quot;12&quot;,&quot;startYear&quot;:&quot;2026&quot;}" data-drupal-link-system-path="release-calendar" aria-current="page">Japanese</a></li></ul>
   </section>
 
 <section id="block-hetsutayoushangnahikeshiyon" class="block block-block-content block-block-content629e3678-b163-406c-9fa2-ffcc11eb4a7d header_nav clearfix">
@@ -1133,7 +1128,7 @@ window.addEventListener('DOMContentLoaded', function () {
 
     var defaltYear = '2026';
     var defaltMonth = '12';
-    var defaltDay = '24';
+    var defaltDay = '25';
     var enddefaltYear = '2026';
     var enddefaltMonth = '12';
     var enddefaltDay = '31';
@@ -1402,26 +1397,6 @@ window.addEventListener('DOMContentLoaded', function () {
             </div>
             <ul class="stat-list-body js-items">
             <p style="margin:0;"></p>
-                                        <li class="stat-list-row">
-                            <span class="stat-announce-keisaiday">
-                                2026-12-24                                14:00                            </span>
-                            <span class="stat-announce-kikan">内閣府</span>
-                            <span class="stat-announce-comment" data-toukei_cd="00100406" data-kensakuKouhyou_date="202612241400">
-                                <a tabindex="15" href="./release-calendar/detail/00100406/202612241400" target="_blank">
-                                    景気動向指数 令和8年(10月分 速報からの改訂状況)
-                                </a>
-                            </span>
-                        </li>
-                                        <li class="stat-list-row">
-                            <span class="stat-announce-keisaiday">
-                                2026-12-24                                14:00                            </span>
-                            <span class="stat-announce-kikan">総務省</span>
-                            <span class="stat-announce-comment" data-toukei_cd="00200523" data-kensakuKouhyou_date="202612241400">
-                                <a tabindex="15" href="./release-calendar/detail/00200523/202612241400" target="_blank">
-                                    住民基本台帳人口移動報告 月次結果(2026年11月分)
-                                </a>
-                            </span>
-                        </li>
                                         <li class="stat-list-row">
                             <span class="stat-announce-keisaiday">
                                 2026-12-25                                08:30                            </span>
@@ -3214,8 +3189,8 @@ window.addEventListener('DOMContentLoaded', function () {
                                                                                                                                             <option value=21>21日</option>
                                                                                                                                             <option value=22>22日</option>
                                                                                                                                             <option value=23>23日</option>
-                                                                                                                                                                                                                        <option value=24 selected=&#039;selected&#039;>24日</option>
-                                                                                                                                            <option value=25>25日</option>
+                                                                                                                                            <option value=24>24日</option>
+                                                                                                                                                                                                                        <option value=25 selected=&#039;selected&#039;>25日</option>
                                                                                                                                             <option value=26>26日</option>
                                                                                                                                             <option value=27>27日</option>
                                                                                                                                             <option value=28>28日</option>
@@ -3274,8 +3249,8 @@ window.addEventListener('DOMContentLoaded', function () {
                                                                                                                                             <option value=9>9日</option>
                                                                                                                                             <option value=10>10日</option>
                                                                                                                                             <option value=11>11日</option>
-                                                                                                                                                                                                                        <option value=12 selected=&#039;selected&#039;>12日</option>
-                                                                                                                                            <option value=13>13日</option>
+                                                                                                                                            <option value=12>12日</option>
+                                                                                                                                                                                                                        <option value=13 selected=&#039;selected&#039;>13日</option>
                                                                                                                                             <option value=14>14日</option>
                                                                                                                                             <option value=15>15日</option>
                                                                                                                                             <option value=16>16日</option>
@@ -3320,6 +3295,12 @@ window.addEventListener('DOMContentLoaded', function () {
                         data-value='00020' tabindex="11"
                         >
                         <span class="filter-list-cont-item-title">人事院</span>
+                    </li>
+                                    <li class="filter-list-cont-item js-list-cont-item fix js-kikan"
+                        data-key="kikanCd"
+                        data-value='00030' tabindex="11"
+                        >
+                        <span class="filter-list-cont-item-title">防災庁</span>
                     </li>
                                     <li class="filter-list-cont-item js-list-cont-item fix js-kikan"
                         data-key="kikanCd"
@@ -5407,19 +5388,14 @@ window.addEventListener('DOMContentLoaded', function () {
   </div>
 
     
-    <script type="application/json" data-drupal-selector="drupal-settings-json">{"path":{"baseUrl":"\/","pathPrefix":"","currentPath":"release-calendar","currentPathIsAdmin":false,"isFront":false,"currentLanguage":"ja","currentQuery":{"endDay":"12","endMonth":"2","endYear":"2027","page":"1","startDay":"24","startMonth":"12","startYear":"2026"}},"pluralDelimiter":"\u0003","suppressDeprecationErrors":true,"matomo":{"disableCookies":false,"trackColorbox":false,"trackMailto":true},"bootstrap":{"forms_has_error_value_toggle":1,"modal_animation":1,"modal_backdrop":"true","modal_focus_input":1,"modal_keyboard":1,"modal_select_text":1,"modal_show":1,"modal_size":"","popover_enabled":1,"popover_animation":1,"popover_auto_close":1,"popover_container":"body","popover_content":"","popover_delay":"0","popover_html":0,"popover_placement":"right","popover_selector":"","popover_title":"","popover_trigger":"click"},"user":{"uid":0,"permissionsHash":"1536d9d4247482a79691617aa14f3fc22d9a8087226025a949cd59b71f61d614"}}</script>
+    <script src="/themes/contrib/bootstrap/js/bootstrap-pre-init.js?tqjxts"></script>
 <script src="/core/assets/vendor/underscore/underscore-min.js?v=1.13.8"></script>
-<script src="/sites/default/files/languages/ja_aT0DThoJCkaLHQSeMpSdaRwuESs0RiaWKaObbv1TNmQ.js?tpu8cr"></script>
-<script src="/core/misc/drupalSettingsLoader.js?v=10.6.19"></script>
-<script src="/core/misc/drupal.js?v=10.6.19"></script>
-<script src="/core/misc/drupal.init.js?v=10.6.19"></script>
-<script src="/themes/contrib/bootstrap/js/bootstrap-pre-init.js?tpu8cr"></script>
-<script src="/themes/contrib/bootstrap/js/drupal.bootstrap.js?tpu8cr"></script>
-<script src="/themes/contrib/bootstrap/js/attributes.js?tpu8cr"></script>
-<script src="/themes/contrib/bootstrap/js/theme.js?tpu8cr"></script>
-<script src="/themes/contrib/bootstrap/js/popover.js?tpu8cr"></script>
-<script src="/themes/custom/estat/js/custom_script.js?tpu8cr"></script>
-<script src="/modules/contrib/matomo/js/matomo.js?tpu8cr"></script>
+<script src="/themes/contrib/bootstrap/js/drupal.bootstrap.js?tqjxts"></script>
+<script src="/themes/contrib/bootstrap/js/attributes.js?tqjxts"></script>
+<script src="/themes/contrib/bootstrap/js/theme.js?tqjxts"></script>
+<script src="/themes/contrib/bootstrap/js/popover.js?tqjxts"></script>
+<script src="/themes/custom/estat/js/custom_script.js?tqjxts"></script>
+<script src="/modules/contrib/matomo/js/matomo.js?tqjxts"></script>
 
     <p id="page-top" class="tokei-pagetop"><a href="" tabindex="9995" data-role="osv-scroll"><span class="glyphicon glyphicon-chevron-up" aria-hidden="true"></span><span class="sr-only"></span></a></p>
     <div></div>
