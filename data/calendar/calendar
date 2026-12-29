@@ -42,7 +42,7 @@
 <link rel="stylesheet" media="all" href="/themes/custom/estat/css/3.3.7/overrides.min.css?tqjxts" />
 <link rel="stylesheet" media="all" href="/themes/custom/estat/css/custom_style.css?tqjxts" />
 
-    <script type="application/json" data-drupal-selector="drupal-settings-json">{"path":{"baseUrl":"\/","pathPrefix":"","currentPath":"release-calendar","currentPathIsAdmin":false,"isFront":false,"currentLanguage":"ja","currentQuery":{"endDay":"16","endMonth":"2","endYear":"2027","page":"1","startDay":"28","startMonth":"12","startYear":"2026"}},"pluralDelimiter":"\u0003","suppressDeprecationErrors":true,"matomo":{"disableCookies":false,"trackColorbox":false,"trackMailto":true},"bootstrap":{"forms_has_error_value_toggle":1,"modal_animation":1,"modal_backdrop":"true","modal_focus_input":1,"modal_keyboard":1,"modal_select_text":1,"modal_show":1,"modal_size":"","popover_enabled":1,"popover_animation":1,"popover_auto_close":1,"popover_container":"body","popover_content":"","popover_delay":"0","popover_html":0,"popover_placement":"right","popover_selector":"","popover_title":"","popover_trigger":"click"},"user":{"uid":0,"permissionsHash":"1536d9d4247482a79691617aa14f3fc22d9a8087226025a949cd59b71f61d614"}}</script>
+    <script type="application/json" data-drupal-selector="drupal-settings-json">{"path":{"baseUrl":"\/","pathPrefix":"","currentPath":"release-calendar","currentPathIsAdmin":false,"isFront":false,"currentLanguage":"ja","currentQuery":{"endDay":"17","endMonth":"2","endYear":"2027","page":"1","startDay":"29","startMonth":"12","startYear":"2026"}},"pluralDelimiter":"\u0003","suppressDeprecationErrors":true,"matomo":{"disableCookies":false,"trackColorbox":false,"trackMailto":true},"bootstrap":{"forms_has_error_value_toggle":1,"modal_animation":1,"modal_backdrop":"true","modal_focus_input":1,"modal_keyboard":1,"modal_select_text":1,"modal_show":1,"modal_size":"","popover_enabled":1,"popover_animation":1,"popover_auto_close":1,"popover_container":"body","popover_content":"","popover_delay":"0","popover_html":0,"popover_placement":"right","popover_selector":"","popover_title":"","popover_trigger":"click"},"user":{"uid":0,"permissionsHash":"1536d9d4247482a79691617aa14f3fc22d9a8087226025a949cd59b71f61d614"}}</script>
 <script src="/core/assets/vendor/jquery/jquery.min.js?v=4.1.0"></script>
 <script src="/core/misc/drupalSettingsLoader.js?v=11.5.1"></script>
 <script src="/sites/default/files/languages/ja_xpBXTYAsVDXAuwTohKXQgcRQjj9I5nh6-7hxEKVzisQ.js?tqjxts"></script>
@@ -85,7 +85,7 @@
   
     
 
-      <ul class="links"><li data-drupal-language="en" data-drupal-link-query="{&quot;endDay&quot;:&quot;16&quot;,&quot;endMonth&quot;:&quot;2&quot;,&quot;endYear&quot;:&quot;2027&quot;,&quot;page&quot;:&quot;1&quot;,&quot;startDay&quot;:&quot;28&quot;,&quot;startMonth&quot;:&quot;12&quot;,&quot;startYear&quot;:&quot;2026&quot;}" data-drupal-link-system-path="release-calendar" class="en"><a href="/en/release-calendar?endDay=16&amp;endMonth=2&amp;endYear=2027&amp;page=1&amp;startDay=28&amp;startMonth=12&amp;startYear=2026" class="language-link" hreflang="en" data-drupal-link-query="{&quot;endDay&quot;:&quot;16&quot;,&quot;endMonth&quot;:&quot;2&quot;,&quot;endYear&quot;:&quot;2027&quot;,&quot;page&quot;:&quot;1&quot;,&quot;startDay&quot;:&quot;28&quot;,&quot;startMonth&quot;:&quot;12&quot;,&quot;startYear&quot;:&quot;2026&quot;}" data-drupal-link-system-path="release-calendar">English</a></li><li data-drupal-language="ja" data-drupal-link-query="{&quot;endDay&quot;:&quot;16&quot;,&quot;endMonth&quot;:&quot;2&quot;,&quot;endYear&quot;:&quot;2027&quot;,&quot;page&quot;:&quot;1&quot;,&quot;startDay&quot;:&quot;28&quot;,&quot;startMonth&quot;:&quot;12&quot;,&quot;startYear&quot;:&quot;2026&quot;}" data-drupal-link-system-path="release-calendar" class="ja is-active" aria-current="page"><a href="/release-calendar?endDay=16&amp;endMonth=2&amp;endYear=2027&amp;page=1&amp;startDay=28&amp;startMonth=12&amp;startYear=2026" class="language-link is-active" hreflang="ja" data-drupal-link-query="{&quot;endDay&quot;:&quot;16&quot;,&quot;endMonth&quot;:&quot;2&quot;,&quot;endYear&quot;:&quot;2027&quot;,&quot;page&quot;:&quot;1&quot;,&quot;startDay&quot;:&quot;28&quot;,&quot;startMonth&quot;:&quot;12&quot;,&quot;startYear&quot;:&quot;2026&quot;}" data-drupal-link-system-path="release-calendar" aria-current="page">Japanese</a></li></ul>
+      <ul class="links"><li data-drupal-language="en" data-drupal-link-query="{&quot;endDay&quot;:&quot;17&quot;,&quot;endMonth&quot;:&quot;2&quot;,&quot;endYear&quot;:&quot;2027&quot;,&quot;page&quot;:&quot;1&quot;,&quot;startDay&quot;:&quot;29&quot;,&quot;startMonth&quot;:&quot;12&quot;,&quot;startYear&quot;:&quot;2026&quot;}" data-drupal-link-system-path="release-calendar" class="en"><a href="/en/release-calendar?endDay=17&amp;endMonth=2&amp;endYear=2027&amp;page=1&amp;startDay=29&amp;startMonth=12&amp;startYear=2026" class="language-link" hreflang="en" data-drupal-link-query="{&quot;endDay&quot;:&quot;17&quot;,&quot;endMonth&quot;:&quot;2&quot;,&quot;endYear&quot;:&quot;2027&quot;,&quot;page&quot;:&quot;1&quot;,&quot;startDay&quot;:&quot;29&quot;,&quot;startMonth&quot;:&quot;12&quot;,&quot;startYear&quot;:&quot;2026&quot;}" data-drupal-link-system-path="release-calendar">English</a></li><li data-drupal-language="ja" data-drupal-link-query="{&quot;endDay&quot;:&quot;17&quot;,&quot;endMonth&quot;:&quot;2&quot;,&quot;endYear&quot;:&quot;2027&quot;,&quot;page&quot;:&quot;1&quot;,&quot;startDay&quot;:&quot;29&quot;,&quot;startMonth&quot;:&quot;12&quot;,&quot;startYear&quot;:&quot;2026&quot;}" data-drupal-link-system-path="release-calendar" class="ja is-active" aria-current="page"><a href="/release-calendar?endDay=17&amp;endMonth=2&amp;endYear=2027&amp;page=1&amp;startDay=29&amp;startMonth=12&amp;startYear=2026" class="language-link is-active" hreflang="ja" data-drupal-link-query="{&quot;endDay&quot;:&quot;17&quot;,&quot;endMonth&quot;:&quot;2&quot;,&quot;endYear&quot;:&quot;2027&quot;,&quot;page&quot;:&quot;1&quot;,&quot;startDay&quot;:&quot;29&quot;,&quot;startMonth&quot;:&quot;12&quot;,&quot;startYear&quot;:&quot;2026&quot;}" data-drupal-link-system-path="release-calendar" aria-current="page">Japanese</a></li></ul>
   </section>
 
 <section id="block-hetsutayoushangnahikeshiyon" class="block block-block-content block-block-content629e3678-b163-406c-9fa2-ffcc11eb4a7d header_nav clearfix">
@@ -1128,7 +1128,7 @@ window.addEventListener('DOMContentLoaded', function () {
 
     var defaltYear = '2026';
     var defaltMonth = '12';
-    var defaltDay = '28';
+    var defaltDay = '29';
     var enddefaltYear = '2026';
     var enddefaltMonth = '12';
     var enddefaltDay = '31';
@@ -1397,76 +1397,6 @@ window.addEventListener('DOMContentLoaded', function () {
             </div>
             <ul class="stat-list-body js-items">
             <p style="margin:0;"></p>
-                                        <li class="stat-list-row">
-                            <span class="stat-announce-keisaiday">
-                                2026-12-28                                                            </span>
-                            <span class="stat-announce-kikan">厚生労働省</span>
-                            <span class="stat-announce-comment" data-toukei_cd="00450463" data-kensakuKouhyou_date="202612280000">
-                                <a tabindex="15" href="./release-calendar/detail/00450463/202612280000" target="_blank">
-                                    厚生年金保険・国民年金事業統計 事業月報(令和８年８月分)
-                                </a>
-                            </span>
-                        </li>
-                                        <li class="stat-list-row">
-                            <span class="stat-announce-keisaiday">
-                                2026-12-28                                08:50                            </span>
-                            <span class="stat-announce-kikan">経済産業省</span>
-                            <span class="stat-announce-comment" data-toukei_cd="00550030" data-kensakuKouhyou_date="202612280850">
-                                <a tabindex="15" href="./release-calendar/detail/00550030/202612280850" target="_blank">
-                                    商業動態統計調査 2026年11月分(速報)
-                                </a>
-                            </span>
-                        </li>
-                                        <li class="stat-list-row">
-                            <span class="stat-announce-keisaiday">
-                                2026-12-28                                08:50                            </span>
-                            <span class="stat-announce-kikan">経済産業省</span>
-                            <span class="stat-announce-comment" data-toukei_cd="00550200" data-kensakuKouhyou_date="202612280850">
-                                <a tabindex="15" href="./release-calendar/detail/00550200/202612280850" target="_blank">
-                                    経済産業省生産動態統計調査 2026年(11月分 速報)
-                                </a>
-                            </span>
-                        </li>
-                                        <li class="stat-list-row">
-                            <span class="stat-announce-keisaiday">
-                                2026-12-28                                08:50                            </span>
-                            <span class="stat-announce-kikan">経済産業省</span>
-                            <span class="stat-announce-comment" data-toukei_cd="00550300" data-kensakuKouhyou_date="202612280850">
-                                <a tabindex="15" href="./release-calendar/detail/00550300/202612280850" target="_blank">
-                                    鉱工業生産・出荷・在庫指数 2026年(11月分 速報)
-                                </a>
-                            </span>
-                        </li>
-                                        <li class="stat-list-row">
-                            <span class="stat-announce-keisaiday">
-                                2026-12-28                                08:50                            </span>
-                            <span class="stat-announce-kikan">経済産業省</span>
-                            <span class="stat-announce-comment" data-toukei_cd="00550333" data-kensakuKouhyou_date="202612280850">
-                                <a tabindex="15" href="./release-calendar/detail/00550333/202612280850" target="_blank">
-                                    鉱工業出荷内訳表・総供給表 2026年(11月分)
-                                </a>
-                            </span>
-                        </li>
-                                        <li class="stat-list-row">
-                            <span class="stat-announce-keisaiday">
-                                2026-12-28                                15:00                            </span>
-                            <span class="stat-announce-kikan">農林水産省</span>
-                            <span class="stat-announce-comment" data-toukei_cd="00500227" data-kensakuKouhyou_date="202612281500">
-                                <a tabindex="15" href="./release-calendar/detail/00500227/202612281500" target="_blank">
-                                    畜産物流通調査 速報（月別結果）(食肉流通統計 令和８年11月分)
-                                </a>
-                            </span>
-                        </li>
-                                        <li class="stat-list-row">
-                            <span class="stat-announce-keisaiday">
-                                2026-12-28                                16:00                            </span>
-                            <span class="stat-announce-kikan">農林水産省</span>
-                            <span class="stat-announce-comment" data-toukei_cd="00500204" data-kensakuKouhyou_date="202612281600">
-                                <a tabindex="15" href="./release-calendar/detail/00500204/202612281600" target="_blank">
-                                    農業物価統計調査 速報（月別結果）(令和８年農業物価指数（令和２年基準） 令和８年11月)
-                                </a>
-                            </span>
-                        </li>
                                         <li class="stat-list-row">
                             <span class="stat-announce-keisaiday">
                                 2026-12月末                                                            </span>
@@ -2647,6 +2577,26 @@ window.addEventListener('DOMContentLoaded', function () {
                                 </a>
                             </span>
                         </li>
+                                        <li class="stat-list-row">
+                            <span class="stat-announce-keisaiday">
+                                2027-02-17                                13:30                            </span>
+                            <span class="stat-announce-kikan">経済産業省</span>
+                            <span class="stat-announce-comment" data-toukei_cd="00550360" data-kensakuKouhyou_date="202702171330">
+                                <a tabindex="15" href="./release-calendar/detail/00550360/202702171330" target="_blank">
+                                    第3次産業活動指数 2026年(12月分)
+                                </a>
+                            </span>
+                        </li>
+                                        <li class="stat-list-row">
+                            <span class="stat-announce-keisaiday">
+                                2027-02-17                                13:30                            </span>
+                            <span class="stat-announce-kikan">資源エネルギー庁</span>
+                            <span class="stat-announce-comment" data-toukei_cd="00551180" data-kensakuKouhyou_date="202702171330">
+                                <a tabindex="15" href="./release-calendar/detail/00551180/202702171330" target="_blank">
+                                    経済産業省特定業種石油等消費統計調査 2026年(12月分)
+                                </a>
+                            </span>
+                        </li>
                 
             </ul>
             
@@ -3013,8 +2963,8 @@ window.addEventListener('DOMContentLoaded', function () {
                                                                                                                                             <option value=25>25日</option>
                                                                                                                                             <option value=26>26日</option>
                                                                                                                                             <option value=27>27日</option>
-                                                                                                                                                                                                                        <option value=28 selected=&#039;selected&#039;>28日</option>
-                                                                                                                                            <option value=29>29日</option>
+                                                                                                                                            <option value=28>28日</option>
+                                                                                                                                                                                                                        <option value=29 selected=&#039;selected&#039;>29日</option>
                                                                                                                                             <option value=30>30日</option>
                                                                                                                                             <option value=31>31日</option>
                                                             </select>
@@ -3073,8 +3023,8 @@ window.addEventListener('DOMContentLoaded', function () {
                                                                                                                                             <option value=13>13日</option>
                                                                                                                                             <option value=14>14日</option>
                                                                                                                                             <option value=15>15日</option>
-                                                                                                                                                                                                                        <option value=16 selected=&#039;selected&#039;>16日</option>
-                                                                                                                                            <option value=17>17日</option>
+                                                                                                                                            <option value=16>16日</option>
+                                                                                                                                                                                                                        <option value=17 selected=&#039;selected&#039;>17日</option>
                                                                                                                                             <option value=18>18日</option>
                                                                                                                                             <option value=19>19日</option>
                                                                                                                                             <option value=20>20日</option>
