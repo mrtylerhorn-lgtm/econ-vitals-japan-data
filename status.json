@@ -1,6 +1,6 @@
 {
- "run_date_jst": "2026-12-31",
- "finished_utc": "2026-12-31T07:55:33+00:00",
+ "run_date_jst": "2027-01-01",
+ "finished_utc": "2027-01-01T08:08:41+00:00",
  "ok": true,
  "data_replaced": true,
  "stale_sources": [],
@@ -15,7 +15,14 @@
   },
   "esri": {
    "ok": 3,
-   "missing": []
+   "missing": [
+    "gaku-jk2642.csv@qe264_2:404",
+    "gaku-mk2642.csv@qe264_2:404",
+    "kshotoku-q2642.csv@qe264_2:404",
+    "gaku-jk2641.csv@qe264:404",
+    "gaku-mk2641.csv@qe264:404",
+    "kshotoku-q2641.csv@qe264:404"
+   ]
   },
   "statjp": {
    "ok": 2,
@@ -46,8 +53,10 @@
    "missing": []
   },
   "ust": {
-   "ok": 3,
-   "missing": []
+   "ok": 2,
+   "missing": [
+    "us10y:404"
+   ]
   }
  },
  "code_sha256": {
